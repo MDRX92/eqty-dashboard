@@ -82,6 +82,11 @@
   .tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
   .tabs button { background: none; border: 0; padding: 4px 12px; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
   .tabs button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  button.cp { border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0 3px; font: inherit; font-size: 12px; }
+  button.cp:hover { color: var(--accent); }
+  .csv-row { display: flex; justify-content: flex-end; margin: 0 0 4px; }
+  button.csv { border: 1px solid var(--line); background: none; color: var(--muted); border-radius: 6px; padding: 2px 8px; font: inherit; font-size: 12px; cursor: pointer; }
+  button.csv:hover { color: var(--accent); border-color: var(--accent); }
   .side-buy { color: var(--up); font-weight: 600; } .side-sell { color: var(--down); font-weight: 600; }
   svg.dual rect.buy { fill: var(--up); } svg.dual rect.sell { fill: var(--down); }
   .tag.est { background: none; border: 1px dashed var(--muted); color: var(--muted); }
@@ -253,6 +258,26 @@
       </table>
     </div>
   </section>
+
+  <div id="depth-block" style="display:none">
+  <h3 id="depth">Price performance &amp; market depth</h3>
+  <p class="sectext">How the price developed, and how much it moves when someone trades. Market depth is calculated from the live reserves of the main Uniswap pool (ETH/EQTY 0.3%), where the DAO is the only liquidity provider. Gate.io's order book is not included.</p>
+  <div class="kpis">
+    <div class="card kpi"><div class="label">Price change 24h</div><div class="value" id="d-ch1">–</div><div class="delta">vs. 24 hours ago</div></div>
+    <div class="card kpi"><div class="label">Price change 7 days</div><div class="value" id="d-ch7">–</div><div class="delta" id="d-ch7-d"></div></div>
+    <div class="card kpi"><div class="label">Price change 30 days</div><div class="value" id="d-ch30">–</div><div class="delta" id="d-ch30-d"></div></div>
+    <div class="card kpi"><div class="label">Buy that moves the price +2%</div><div class="value" id="d-b2">–</div><div class="delta">one trade on Uniswap</div></div>
+    <div class="card kpi"><div class="label">Sell that moves the price −2%</div><div class="value" id="d-s2">–</div><div class="delta">one trade on Uniswap</div></div>
+  </div>
+  <section class="card" style="margin-top:16px">
+    <h2>Price impact on Uniswap</h2>
+    <p class="note">Estimate for a single trade of this size right now, including the 0.3% pool fee. <b>Price move</b> = how far the pool price shifts after the trade; <b>cost</b> = how much worse the average price is than the current price. Based on the constant-product formula of the DAO's full-range position; in practice large trades are often split across Uniswap and Gate.io, which lowers the impact. <span id="d-asof"></span></p>
+    <div class="scroll"><table>
+      <thead><tr><th>Trade size</th><th class="num">Buy: price move</th><th class="num">Buy: cost</th><th class="num">Sell: price move</th><th class="num">Sell: cost</th></tr></thead>
+      <tbody id="d-impact"></tbody>
+    </table></div>
+  </section>
+  </div>
 
   <h3>Holders</h3>
   <p class="sectext">Growth and retention of holder wallets since launch (30 Aug 2025). Each holder is a wallet, not a person. A steady upward line suggests growing adoption; spikes in exits can signal sell-offs or wallet consolidation.</p>
@@ -498,6 +523,50 @@ const lpOutcome = k => {
   return Math.abs(net) < tol ? "even" : (net > 0 ? "above" : "below");
 };
 const short = a => a.slice(0, 6) + "…" + a.slice(-4);
+const copyBtn = a => `<button class="cp" data-copy="${esc(a)}" title="Copy address" aria-label="Copy address">⧉</button>`;
+const addrLink = a => `<a href="https://basescan.org/address/${esc(a)}">${short(a)}</a>${copyBtn(a)}`;
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("button.cp");
+  if (!b) return;
+  const done = ok => { b.textContent = ok ? "✓" : "✗"; setTimeout(() => { b.textContent = "⧉"; }, 1200); };
+  try { navigator.clipboard.writeText(b.dataset.copy).then(() => done(true), () => done(false)); } catch (_) { done(false); }
+});
+// CSV export of any table as currently shown; full addresses / tx hashes are taken from the links.
+const csvCell = td => {
+  const c = td.cloneNode(true);
+  c.querySelectorAll("button").forEach(b => b.remove());
+  c.querySelectorAll("a[href*='/address/'], a[href*='/tx/']").forEach(a => { a.textContent = a.getAttribute("href").split("/").pop() + " "; });
+  const t = c.textContent.replace(/\s+/g, " ").trim();
+  return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
+};
+function addCsvButtons() {
+  document.querySelectorAll("table").forEach((tb, i) => {
+    const card = tb.closest("section, details") || document.body;
+    const title = ((card.querySelector("h2") || {}).textContent || "table-" + i).trim();
+    const host = tb.closest(".tablebox, .scroll") || tb;
+    const row = document.createElement("div");
+    row.className = "csv-row";
+    row.innerHTML = `<button class="csv" type="button" title="Download this table as CSV">Download CSV</button>`;
+    host.parentNode.insertBefore(row, host);
+    row.querySelector("button").onclick = () => {
+      const lines = [...tb.querySelectorAll("tr")].map(tr => [...tr.children].map(csvCell).join(","));
+      const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "eqty-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + new Date().toISOString().slice(0, 10) + ".csv";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+  });
+}
+// Uniswap constant-product estimates (full-range position, 0.3% fee taken from the input).
+const FEE = 0.997;
+function impact(Re, Rq, ethUsd, P, usd) {
+  const eb = usd / ethUsd * FEE, out = Rq * eb / (Re + eb);
+  const es = usd / P * FEE, outE = Re * es / (Rq + es);
+  return { buyMove: ((Re + eb) / Re) ** 2 - 1, buyCost: (usd / out) / P - 1,
+           sellMove: (Rq / (Rq + es)) ** 2 - 1, sellCost: 1 - outE * ethUsd / usd };
+}
 const signed = n => (n > 0 ? "+" : "") + fmt(n);
 const get = async name => {
   try { const r = await fetch(`data/${name}.json?t=${Date.now()}`); return r.ok ? r.json() : null; }
@@ -759,7 +828,7 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
         <td class="side-${t.side}">${t.side}</td>
         <td class="num">${fmt(t.eqty)}</td>
         <td class="num">$${fmt(t.usd, t.usd < 10 ? 2 : 0)}</td>
-        <td><a href="https://basescan.org/address/${esc(t.taker)}">${short(t.taker)}</a>${badge(t.taker)}</td>
+        <td>${addrLink(t.taker)}${badge(t.taker)}</td>
       </tr>`).join("");
   }
 
@@ -815,7 +884,7 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
       $("lb-body").innerHTML = b.rows.map((r, i) => `
         <tr>
           <td>${i + 1}</td>
-          <td><a href="https://basescan.org/address/${esc(r.trader)}">${short(r.trader)}</a>${badge(r.trader, r.label)}</td>
+          <td>${addrLink(r.trader)}${badge(r.trader, r.label)}</td>
           <td class="num">${fmt(r.trades)}</td>
           <td class="num">$${fmt(r.volume_usd)}</td>
           <td class="num">$${fmt(r.buy_usd)}</td>
@@ -914,7 +983,7 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
   // Whale tracker
   if (whales) {
     const k = whales.kpis;
-    const addr = (a, label) => `<a href="https://basescan.org/address/${esc(a)}">${short(a)}</a>${badge(a, label)}`;
+    const addr = (a, label) => `${addrLink(a)}${badge(a, label)}`;
     $("w-30").textContent = fmt(k.large_30d);
     $("w-30e").textContent = compact(k.large_30d_eqty) + " EQTY moved";
     if (k.largest_30d) {
@@ -960,12 +1029,38 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
   $("holders").innerHTML = h.map(r => `
     <tr>
       <td>${r.rank}</td>
-      <td><a href="https://basescan.org/address/${esc(r.address)}">${short(r.address)}</a>${badge(r.address, r.label)}</td>
+      <td>${addrLink(r.address)}${badge(r.address, r.label)}</td>
       <td class="num">${fmt(r.balance)}</td>
       <td class="num">${fmt(r.pct_of_supply, 2)}%</td>
       <td class="num">${fmt(r.cumulative_pct, 1)}%</td>
     </tr>`).join("");
   // DAO liquidity (Uniswap LP)
+  if (market && market.kpis && market.kpis.price_usd && lp && lp.kpis && lp.kpis.now_eth > 0 && lp.kpis.now_eqty > 0) {
+    const P = Number(market.kpis.price_usd), Re = Number(lp.kpis.now_eth), Rq = Number(lp.kpis.now_eqty);
+    const ethUsd = P * Rq / Re;               // full-range pool: both sides hold equal value at the pool price
+    const pct = (v, d = 1) => `<span class="${v >= 0 ? "pos" : "neg"}">${v > 0 ? "+" : ""}${fmt(v * 100, d)}%</span>`;
+    const ch1 = market.kpis.change_24h_pct;
+    $("d-ch1").innerHTML = ch1 != null ? pct(ch1 / 100) : "–";
+    const ph = market.price_history || [];
+    const today = new Date().toISOString().slice(0, 10);
+    const ago = n => { const d = new Date(Date.parse(today) - n * 864e5).toISOString().slice(0, 10);
+      return ph.filter(r => r.date <= d).pop(); };
+    [[7, "d-ch7"], [30, "d-ch30"]].forEach(([n, id]) => {
+      const r = ago(n);
+      $(id).innerHTML = r && r.price ? pct(P / r.price - 1) : "–";
+      $(id + "-d").textContent = r ? `vs. daily average on ${r.date}` : "";
+    });
+    $("d-b2").textContent = "$" + fmt(Re * (Math.sqrt(1.02) - 1) / FEE * ethUsd);
+    $("d-s2").textContent = "$" + fmt(Rq * (1 / Math.sqrt(0.98) - 1) / FEE * P);
+    $("d-impact").innerHTML = [100, 500, 1000, 5000].map(usd => {
+      const x = impact(Re, Rq, ethUsd, P, usd);
+      return `<tr><td>$${fmt(usd)}</td><td class="num">${pct(x.buyMove)}</td><td class="num">${fmt(x.buyCost * 100, 1)}%</td>
+        <td class="num">${pct(x.sellMove)}</td><td class="num">${fmt(x.sellCost * 100, 1)}%</td></tr>`;
+    }).join("");
+    $("d-asof").textContent = `Pool: ${fmt(Re, 2)} ETH + ${compact(Rq)} EQTY (${lp.kpis.now_source || "reserves"}, ${String(lp.updated_at || "").slice(0, 10)}).`;
+    $("depth-block").style.display = "";
+  }
+
   if (lp && lp.kpis && lp.series && lp.series.length) {
     const k = lp.kpis, S = lp.series;
     $("lp-kpis").innerHTML = [
@@ -1013,6 +1108,7 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
   [holders, market, whales].forEach(d => d && scanLabels(d));
   renderGuide();
 })();
+addCsvButtons();
 </script>
 </body>
 </html>
