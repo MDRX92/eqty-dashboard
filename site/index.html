@@ -588,6 +588,7 @@ const csvCell = td => {
 };
 function addCsvButtons() {
   document.querySelectorAll("table").forEach((tb, i) => {
+    if (tb.closest("#methodology")) return;     // reference table, not data
     const card = tb.closest("section, details") || document.body;
     const title = ((card.querySelector("h2") || {}).textContent || "table-" + i).trim();
     const host = tb.closest(".tablebox, .scroll") || tb;
