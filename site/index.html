@@ -411,7 +411,7 @@
     </section>
     <section class="card">
       <h2>Fees earned (cumulative)</h2>
-      <p class="note">ETH and EQTY earned as 0.3% fee on every swap in the main pool since the deposit, valued at each day's prices (so the line also moves with the price). Daily amounts are modelled from the swaps<span id="lp-fee-check"></span>. Uniswap only.</p>
+      <p class="note">ETH and EQTY earned as 0.3% fee on every swap in the main pool since the deposit, all valued at today's prices, so the line only rises and ends at the fees read on-chain. The day-by-day build-up is reconstructed from the swaps<span id="lp-fee-check"></span>. Uniswap only.</p>
       <div id="lp-fees"></div>
       <div id="lp-fees-ctl"></div>
     </section>
@@ -1037,7 +1037,8 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
     </tr>`).join("");
   // DAO liquidity (Uniswap LP)
   if (market && market.kpis && market.kpis.price_usd && lp && lp.kpis && lp.kpis.now_eth > 0 && lp.kpis.now_eqty > 0) {
-    const P = Number(market.kpis.price_usd), Re = Number(lp.kpis.now_eth), Rq = Number(lp.kpis.now_eqty);
+    const Re = Number(lp.kpis.now_eth), Rq = Number(lp.kpis.now_eqty);
+    const P = Number(lp.kpis.eqty_usd) || Number(market.kpis.price_usd);   // pool price (on-chain) when available
     const ethUsd = P * Rq / Re;               // full-range pool: both sides hold equal value at the pool price
     const pct = (v, d = 1) => `<span class="${v >= 0 ? "pos" : "neg"}">${v > 0 ? "+" : ""}${fmt(v * 100, d)}%</span>`;
     const ch1 = market.kpis.change_24h_pct;
@@ -1109,8 +1110,10 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
     });
     rangeCtl($("lp-fees-ctl"), S.length, lpPresets, (a, z) => {
       const sl = S.slice(a, z + 1);
-      lineChart($("lp-fees"), sl.map(r => ({ x: r.date, y: r.fees_cum })), v => "$" + compact(v));
-      return `${sl[0].date} &rarr; ${sl[sl.length - 1].date} &middot; fees earned so far worth $${compact(sl[sl.length - 1].fees_cum)} on ${sl[sl.length - 1].date}`;
+      // fee tokens earned so far x today's prices: only rises, ends at the on-chain total
+      const feeVal = r => (r.fee_eth_cum != null && k.eth_usd && k.eqty_usd) ? r.fee_eth_cum * k.eth_usd + r.fee_eqty_cum * k.eqty_usd : r.fees_cum;
+      lineChart($("lp-fees"), sl.map(r => ({ x: r.date, y: feeVal(r) })), v => "$" + compact(v));
+      return `${sl[0].date} &rarr; ${sl[sl.length - 1].date} &middot; +$${compact(feeVal(sl[sl.length - 1]) - feeVal(sl[0]))} in fees in this period`;
     });
     $("lp-cav-mix").innerHTML = `As EQTY fell, the pool automatically traded ETH for EQTY &mdash; from ${fmt(k.deposit_eth, 2)} ETH + ${compact(k.deposit_eqty)} EQTY at launch to ${fmt(k.now_eth, 2)} ETH + ${compact(k.now_eqty)} EQTY now. A liquidity position always ends up holding more of the asset that dropped; this is how an automated market maker works, not a decision. The cost of that shift (impermanent loss) was about $${fmt(Math.abs(k.impermanent_loss_usd))}.`;
     $("lp-cav-src").textContent = "Deposit amounts are the actual on-chain transfers into the pool. Current amounts " +

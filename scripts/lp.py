@@ -293,6 +293,7 @@ def compute(events):
             series.append({"date": ds, "pos_value": round(a0 * et + a1 * eq, 2),
                            "hodl_value": round(dep_eth * et + dep_eqty * eq, 2),
                            "fees_cum": round(cum_eth * et + cum_eqty * eq, 2),   # fee tokens at this day's prices
+                           "fee_eth_cum": cum_eth, "fee_eqty_cum": cum_eqty,      # fee tokens earned so far
                            "eth": round(a0, 6), "eqty": round(a1, 2), "in_range": in_range})
         d += timedelta(days=1)
 
@@ -317,6 +318,13 @@ def compute(events):
             now_eth, now_eqty = last["eth"], last["eqty"]
             now_src = "model"
         fee_eth, fee_eqty, fees_src = cum_eth, cum_eqty, "model"
+    # Calibrate the modelled daily fee build-up to the on-chain totals (model is within ~0.1%),
+    # so the cumulative fee line ends exactly at the fees read on-chain.
+    sc_eth = fee_eth / cum_eth if cum_eth else 1.0
+    sc_eqty = fee_eqty / cum_eqty if cum_eqty else 1.0
+    for r in series:
+        r["fee_eth_cum"] = round(r["fee_eth_cum"] * sc_eth, 6)
+        r["fee_eqty_cum"] = round(r["fee_eqty_cum"] * sc_eqty, 2)
     pos_val = round(now_eth * et_now + now_eqty * eq_now, 2) if (et_now and eq_now) else last["pos_value"]
     fees_now = round(fee_eth * et_now + fee_eqty * eq_now, 2) if (et_now and eq_now) else last["fees_cum"]
     hodl_now = round(dep_eth * et_now + dep_eqty * eq_now, 2) if (et_now and eq_now) else last["hodl_value"]
@@ -353,6 +361,17 @@ def update(now_iso):
     data = compute(events)
     (OUT / "lp.json").write_text(json.dumps({"updated_at": now_iso, **data}, indent=1))
     k = data["kpis"]
+    # The main pool's liquidity is exactly the DAO position (sole LP): replace the GeckoTerminal
+    # estimate in market.json with the on-chain value so every page shows the same number.
+    if str(k.get("now_source", "")).startswith("on-chain"):
+        try:
+            mp = OUT / "market.json"
+            m = json.loads(mp.read_text())
+            m.setdefault("kpis", {})["liquidity_usd"] = k["position_value_usd"]
+            m["kpis"]["liquidity_source"] = "on-chain (Uniswap v4 position)"
+            mp.write_text(json.dumps(m, indent=1))
+        except Exception as exc:
+            print(f"[lp] could not update market.json liquidity: {exc}", file=sys.stderr)
     print(f"[lp] lp.json: value ${k['position_value_usd']:,.0f}, fees ${k['fees_usd']:,.0f} ({k['fees_source']}), "
           f"vs HODL ${k['net_vs_hodl_usd']:,.0f}", flush=True)
     return data
