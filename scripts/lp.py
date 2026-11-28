@@ -5,7 +5,12 @@ The DAO seeded the pool at launch (2025-10-10) with a single full-range position
   - the position's token split (ETH / EQTY) and USD value (liquidity math)
   - the "just HODL" value of the originally deposited tokens
   - impermanent loss = position value - HODL value
-  - estimated fees = pool swap volume x 0.3% x the position's liquidity share, while in range
+  - fees: token amounts (ETH from buys, EQTY from sells) x 0.3% x the position's share,
+    valued at each day's prices; the current totals are read on-chain (uncollected fees)
+
+Current state is read on-chain from Uniswap v4 (StateView, position NFT #367456) via a
+public Base RPC: exact position amounts, pool price and uncollected fees. All "now"
+figures (position, fees, HODL) use one price basis: pool price x latest ETH/USD.
 
 ModifyLiquidity events are stored incrementally in data/lp_modliq.csv so only the
 last two months are re-queried each day. token0 = ETH (native), token1 = EQTY,
@@ -36,6 +41,11 @@ EQTY = "0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29"
 OWNER = "EQTY DAO"
 FEE = 0.003
 START = date(2025, 10, 1)
+# Uniswap v4 on Base: the DAO's position is NFT #367456 in the PositionManager (minted 2025-10-10)
+POSM = "0x7c5f5a4bbd8fd63184577525326123b519429bdc"
+STATE_VIEW = "0xa3c0c9b65bad0b08107aa264b0f3db444b867a71"
+TOKEN_ID = 367456
+RPCS = ["https://mainnet.base.org", "https://base-rpc.publicnode.com"]
 FIELDS = ["ts", "lp", "liq", "tick_lower", "tick_upper", "tx", "li"]
 
 MODLIQ = """
@@ -155,6 +165,52 @@ def live_reserves():
     return None
 
 
+def _i24(n):
+    return format((1 << 256) + n if n < 0 else n, "064x")
+
+
+def onchain_position(tick_lower, tick_upper):
+    """Read the DAO position from Uniswap v4 StateView. Returns dict or None; never raises.
+
+    liquidity, pool price P (EQTY per ETH), principal amounts (ETH, EQTY) and the
+    uncollected fees (ETH, EQTY) = L x (feeGrowthInside now - at last modification) / 2^128.
+    """
+    pool, salt = POOL, format(TOKEN_ID, "064x")
+    tl, tu = _i24(int(tick_lower)), _i24(int(tick_upper))
+    calls = {
+        "slot0": "0xc815641c" + pool,
+        "pos": "0xdacf1d2f" + pool + POSM[2:].rjust(64, "0") + tl + tu + salt,
+        "fgi": "0x53e9c1fb" + pool + tl + tu,
+        "owner": None,
+    }
+    calls["owner"] = "0x6352211e" + salt
+    for url in RPCS:
+        try:
+            out = {}
+            for k, data in calls.items():
+                to = POSM if k == "owner" else STATE_VIEW
+                r = requests.post(url, json={"jsonrpc": "2.0", "id": 1, "method": "eth_call",
+                                             "params": [{"to": to, "data": data}, "latest"]}, timeout=20).json()
+                res = r.get("result")
+                if not res or res == "0x":
+                    raise ValueError(f"{k}: {r.get('error')}")
+                out[k] = [int(res[2 + i:66 + i], 16) for i in range(0, len(res) - 2, 64)]
+            sqrt_p = out["slot0"][0] / 2 ** 96
+            L, f0_last, f1_last = out["pos"][:3]
+            f0_now, f1_now = out["fgi"][:2]
+            mod = 1 << 256
+            fee0 = L * ((f0_now - f0_last) % mod) // (1 << 128)
+            fee1 = L * ((f1_now - f1_last) % mod) // (1 << 128)
+            P = sqrt_p ** 2
+            a0, a1 = amounts(float(L), P, 1.0001 ** tick_lower, 1.0001 ** tick_upper)
+            owner = "0x" + format(out["owner"][0], "040x")
+            return {"L": L, "P": P, "eth": a0 / 1e18, "eqty": a1 / 1e18,
+                    "fee_eth": fee0 / 1e18, "fee_eqty": fee1 / 1e18, "owner": owner, "rpc": url}
+        except Exception as exc:
+            print(f"[lp] on-chain read via {url} failed: {exc}", file=sys.stderr)
+    return None
+
+
 def compute(events):
     pos_L, tlo, thi, first_add = 0.0, None, None, None
     for r in events:
@@ -186,9 +242,16 @@ def compute(events):
     eth = {r["date"]: float(r["eth_usd"]) for r in market.read_csv(DATA / "eth_usd.csv")}
     trades, vwap = market.enrich(swaps, eth, market.load_pools())
     vol_day = defaultdict(float)
+    fee_eth_day, fee_eqty_day = defaultdict(float), defaultdict(float)
     for t in trades:
         if t["main"]:          # fees accrue only in the DAO's own pool (ETH/EQTY 0.3%)
             vol_day[t["day"]] += t["usd"]
+            # the fee is taken from the input token: ETH for buys, EQTY for sells
+            if t["side"] == "buy":
+                if eth.get(t["day"]):
+                    fee_eth_day[t["day"]] += t["usd"] / eth[t["day"]] * FEE
+            else:
+                fee_eqty_day[t["day"]] += t["eqty"] * FEE
 
     vwap_keys, eth_keys = sorted(vwap), sorted(eth)
 
@@ -210,7 +273,7 @@ def compute(events):
     dep_eqty = deposit_eqty_direct() or round(dep_eqty_math, 2)   # prefer the on-chain transfer total
     deposit_usd = dep_eth * h0 + dep_eqty * e0
 
-    series, fees_cum = [], 0.0
+    series, fees_hist, cum_eth, cum_eqty = [], 0.0, 0.0, 0.0
     today = datetime.now(timezone.utc).date()
     d = date.fromisoformat(launch)
     while d <= today:
@@ -223,32 +286,45 @@ def compute(events):
             a1 /= 1e18
             in_range = Pa <= P <= Pb
             if in_range:
-                fees_cum += vol_day.get(ds, 0.0) * FEE * share_on(ds)
+                sh = share_on(ds)
+                fees_hist += vol_day.get(ds, 0.0) * FEE * sh      # USD at the time of each trade
+                cum_eth += fee_eth_day.get(ds, 0.0) * sh
+                cum_eqty += fee_eqty_day.get(ds, 0.0) * sh
             series.append({"date": ds, "pos_value": round(a0 * et + a1 * eq, 2),
                            "hodl_value": round(dep_eth * et + dep_eqty * eq, 2),
-                           "fees_cum": round(fees_cum, 2), "eth": round(a0, 6), "eqty": round(a1, 2),
-                           "in_range": in_range})
+                           "fees_cum": round(cum_eth * et + cum_eqty * eq, 2),   # fee tokens at this day's prices
+                           "eth": round(a0, 6), "eqty": round(a1, 2), "in_range": in_range})
         d += timedelta(days=1)
 
-    # current state: prefer live on-chain pool reserves over the daily model
+    # Current state, one price basis: ETH/USD (latest daily) and EQTY/USD = ETH/USD / pool price.
     et_now = ff(eth, eth_keys, today.isoformat())
     eq_now = ff(vwap, vwap_keys, today.isoformat())
-    live = live_reserves()
     last = series[-1]
-    if live:
-        now_eth, now_eqty, pos_val = live
-        now_src = "live pool reserves"
+    oc = onchain_position(tlo, thi)
+    if oc and oc["owner"].lower() != POSITION:
+        print(f"[lp] WARNING position NFT #{TOKEN_ID} now owned by {oc['owner']}", file=sys.stderr)
+    if oc and et_now:
+        eq_now = et_now / oc["P"]
+        now_eth, now_eqty = oc["eth"], oc["eqty"]
+        now_src = "on-chain (Uniswap v4 position)"
+        fee_eth, fee_eqty, fees_src = oc["fee_eth"], oc["fee_eqty"], "on-chain (uncollected)"
     else:
-        now_eth, now_eqty, pos_val = last["eth"], last["eqty"], last["pos_value"]
-        now_src = "model"
+        live = live_reserves()
+        if live:
+            now_eth, now_eqty, _ = live
+            now_src = "live pool reserves"
+        else:
+            now_eth, now_eqty = last["eth"], last["eqty"]
+            now_src = "model"
+        fee_eth, fee_eqty, fees_src = cum_eth, cum_eqty, "model"
+    pos_val = round(now_eth * et_now + now_eqty * eq_now, 2) if (et_now and eq_now) else last["pos_value"]
+    fees_now = round(fee_eth * et_now + fee_eqty * eq_now, 2) if (et_now and eq_now) else last["fees_cum"]
     hodl_now = round(dep_eth * et_now + dep_eqty * eq_now, 2) if (et_now and eq_now) else last["hodl_value"]
     il = round(pos_val - hodl_now, 2)
 
-    # keep the chart's last point consistent with the live figures
-    last["pos_value"] = round(pos_val, 2)
-    last["hodl_value"] = hodl_now
-    last["eth"] = round(now_eth, 6)
-    last["eqty"] = round(now_eqty, 2)
+    # keep the chart's last point consistent with the current figures
+    last.update({"pos_value": pos_val, "hodl_value": hodl_now, "fees_cum": fees_now,
+                 "eth": round(now_eth, 6), "eqty": round(now_eqty, 2)})
 
     kpis = {
         "owner": OWNER, "wallet": POSITION, "tick_lower": tlo, "tick_upper": thi,
@@ -258,10 +334,14 @@ def compute(events):
         "now_eth": round(now_eth, 4), "now_eqty": round(now_eqty, 2),
         "position_value_usd": round(pos_val, 2), "now_source": now_src,
         "hodl_value_usd": hodl_now, "impermanent_loss_usd": il,
-        "fees_est_usd": round(fees_cum, 2),
-        "net_vs_deposit_usd": round(pos_val + fees_cum - deposit_usd, 2),
-        "net_vs_hodl_usd": round(pos_val + fees_cum - hodl_now, 2),
-        "return_pct": round((pos_val + fees_cum - deposit_usd) / deposit_usd * 100, 1) if deposit_usd else None,
+        "fees_usd": fees_now, "fees_eth": round(fee_eth, 4), "fees_eqty": round(fee_eqty, 0),
+        "fees_source": fees_src, "fees_hist_usd": round(fees_hist, 2),
+        "fees_model_eth": round(cum_eth, 4), "fees_model_eqty": round(cum_eqty, 0),
+        "eth_usd": round(et_now, 2) if et_now else None, "eqty_usd": eq_now,
+        "position_nft": TOKEN_ID,
+        "net_vs_deposit_usd": round(pos_val + fees_now - deposit_usd, 2),
+        "net_vs_hodl_usd": round(pos_val + fees_now - hodl_now, 2),
+        "return_pct": round((pos_val + fees_now - deposit_usd) / deposit_usd * 100, 1) if deposit_usd else None,
         "in_range_now": bool(Pa <= (et_now / eq_now) <= Pb) if (et_now and eq_now) else last["in_range"],
     }
     return {"kpis": kpis, "series": series}
@@ -273,7 +353,7 @@ def update(now_iso):
     data = compute(events)
     (OUT / "lp.json").write_text(json.dumps({"updated_at": now_iso, **data}, indent=1))
     k = data["kpis"]
-    print(f"[lp] lp.json: value ${k['position_value_usd']:,.0f}, fees ${k['fees_est_usd']:,.0f}, "
+    print(f"[lp] lp.json: value ${k['position_value_usd']:,.0f}, fees ${k['fees_usd']:,.0f} ({k['fees_source']}), "
           f"vs HODL ${k['net_vs_hodl_usd']:,.0f}", flush=True)
     return data
 

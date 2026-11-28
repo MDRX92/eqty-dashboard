@@ -404,14 +404,14 @@
   <div class="grid2" style="margin-top:4px">
     <section class="card">
       <h2>Position value vs. just holding</h2>
-      <p class="note">What the position is worth over time, versus simply holding the deposited tokens (HODL). The green line adds estimated fees.</p>
+      <p class="note">What the position is worth over time, versus simply holding the deposited tokens (HODL). The green line adds the fees earned, valued at each day's prices.</p>
       <div id="lp-value"></div>
       <div id="lp-value-ctl"></div>
       <div class="legend"><span><i style="background:var(--up)"></i>position + fees</span><span><i style="background:var(--accent)"></i>position value</span><span><i style="background:var(--muted)"></i>just holding (HODL)</span></div>
     </section>
     <section class="card">
-      <h2>Estimated fees (cumulative)</h2>
-      <p class="note">Main-pool swap volume &times; 0.3% &times; the position's liquidity share, while in range, since the deposit. A model estimate, not collected fees read on-chain; Uniswap only.</p>
+      <h2>Fees earned (cumulative)</h2>
+      <p class="note">ETH and EQTY earned as 0.3% fee on every swap in the main pool since the deposit, valued at each day's prices (so the line also moves with the price). Daily amounts are modelled from the swaps<span id="lp-fee-check"></span>. Uniswap only.</p>
       <div id="lp-fees"></div>
       <div id="lp-fees-ctl"></div>
     </section>
@@ -1064,18 +1064,21 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
 
   if (lp && lp.kpis && lp.series && lp.series.length) {
     const k = lp.kpis, S = lp.series;
+    const onchainFees = String(k.fees_source || "").startsWith("on-chain");
+    const Fees = onchainFees ? "Fees" : "Estimated fees";
     $("lp-kpis").innerHTML = [
       ["Liquidity provided (now)", "$" + fmt(k.position_value_usd), "the DAO's live liquidity in the pool", ""],
-      ["Estimated fees", "$" + fmt(k.fees_est_usd), "since the deposit, model at 0.3% per swap", ""],
-      ["Est. fees minus impermanent loss", (k.net_vs_hodl_usd >= 0 ? "+$" : "-$") + fmt(Math.abs(k.net_vs_hodl_usd)), "providing liquidity vs. simply holding", ""],
+      [onchainFees ? "Fees earned" : "Estimated fees", "$" + fmt(k.fees_usd),
+        `${fmt(k.fees_eth, 2)} ETH + ${compact(k.fees_eqty)} EQTY · ${onchainFees ? "read on-chain, not yet collected" : "model"}`, ""],
+      [onchainFees ? "Fees minus impermanent loss" : "Est. fees minus impermanent loss", (k.net_vs_hodl_usd >= 0 ? "+$" : "-$") + fmt(Math.abs(k.net_vs_hodl_usd)), "providing liquidity vs. simply holding", ""],
     ].map(([l, v, d, cls]) => `<div class="card kpi"><div class="label">${l}</div><div class="value ${cls}">${v}</div><div class="delta">${d}</div></div>`).join("");
     // All comparisons are generated from the figures; "about even" when the gap is small.
     const lpOut = lpOutcome(k);
-    const fees = `<b>$${fmt(k.fees_est_usd)}</b>`, il = `<b>$${fmt(Math.abs(k.impermanent_loss_usd))}</b>`, gap = `<b>$${fmt(Math.abs(k.net_vs_hodl_usd))}</b>`;
+    const fees = `<b>$${fmt(k.fees_usd)}</b>`, il = `<b>$${fmt(Math.abs(k.impermanent_loss_usd))}</b>`, gap = `<b>$${fmt(Math.abs(k.net_vs_hodl_usd))}</b>`;
     const vsHodl = {
-      above: `Estimated fees of ${fees} are larger than the ${il} impermanent loss, so providing liquidity is an estimated ${gap} above simply holding the tokens.`,
-      even: `Estimated fees of ${fees} roughly offset the ${il} impermanent loss, so providing liquidity is about even with simply holding the tokens.`,
-      below: `Estimated fees of ${fees} are smaller than the ${il} impermanent loss, so providing liquidity is an estimated ${gap} below simply holding the tokens.`,
+      above: `${Fees} of ${fees} (at today's prices) are larger than the ${il} impermanent loss, so providing liquidity is ${gap} above simply holding the tokens.`,
+      even: `${Fees} of ${fees} (at today's prices) roughly offset the ${il} impermanent loss, so providing liquidity is about even with simply holding the tokens.`,
+      below: `${Fees} of ${fees} (at today's prices) are smaller than the ${il} impermanent loss, so providing liquidity is ${gap} below simply holding the tokens.`,
     }[lpOut];
     const dir = k.position_value_usd < k.deposit_usd ? "down" : "up";
     $("lp-headline").innerHTML = `The DAO supplies about <b>$${fmt(k.position_value_usd)}</b> of live liquidity so EQTY can be traded on-chain. ${vsHodl} Total value tracks the EQTY price: ${dir} from <b>$${fmt(k.deposit_usd)}</b> at launch.`;
@@ -1083,10 +1086,16 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
       ? "Absolute value is lower than at launch because EQTY (and ETH) prices fell; simply holding the deposited tokens would also be worth less (about $" + fmt(k.hodl_value_usd) + " now)."
       : "Absolute value follows the EQTY and ETH prices; simply holding the deposited tokens would be worth about $" + fmt(k.hodl_value_usd) + " now.";
     $("lp-cav-fees").textContent = {
-      above: "Estimated fees are larger than the impermanent loss, so position + fees sits above the HODL line.",
-      even: "Estimated fees and impermanent loss are about equal, so position + fees sits close to the HODL line.",
-      below: "Estimated fees are smaller than the impermanent loss, so position + fees sits below the HODL line.",
-    }[lpOut] + " Fees are a model estimate (Uniswap main-pool swaps only, not Gate.io), not fees collected on-chain.";
+      above: Fees + " are larger than the impermanent loss, so position + fees sits above the HODL line.",
+      even: Fees + " and impermanent loss are about equal, so position + fees sits close to the HODL line.",
+      below: Fees + " are smaller than the impermanent loss, so position + fees sits below the HODL line.",
+    }[lpOut] + (onchainFees
+      ? ` Fees are read on-chain from the DAO's position (NFT #${k.position_nft}); they have not been collected yet. They are paid in ETH and EQTY and valued at today's prices; at the prices when the trades happened they were worth about $${fmt(k.fees_hist_usd)}, but ETH and EQTY have fallen since.`
+      : " Fees are a model estimate (Uniswap main-pool swaps only, not Gate.io); the on-chain read was unavailable in the last refresh.");
+    if (onchainFees && k.fees_model_eth && k.fees_model_eqty) {
+      const dev = Math.max(Math.abs(k.fees_model_eth / k.fees_eth - 1), Math.abs(k.fees_model_eqty / k.fees_eqty - 1));
+      $("lp-fee-check").textContent = `; the modelled total is within ${dev < 0.001 ? "0.1" : fmt(dev * 100, 1)}% of the fees read on-chain`;
+    }
     const lpPresets = [["30d", 30], ["90d", 90], ["6m", 180], ["All", 0]];
     rangeCtl($("lp-value-ctl"), S.length, lpPresets, (a, z) => {
       const sl = S.slice(a, z + 1);
@@ -1100,10 +1109,13 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
     rangeCtl($("lp-fees-ctl"), S.length, lpPresets, (a, z) => {
       const sl = S.slice(a, z + 1);
       lineChart($("lp-fees"), sl.map(r => ({ x: r.date, y: r.fees_cum })), v => "$" + compact(v));
-      return `${sl[0].date} &rarr; ${sl[sl.length - 1].date} &middot; +$${compact(sl[sl.length - 1].fees_cum - sl[0].fees_cum)} fees in range`;
+      return `${sl[0].date} &rarr; ${sl[sl.length - 1].date} &middot; fees earned so far worth $${compact(sl[sl.length - 1].fees_cum)} on ${sl[sl.length - 1].date}`;
     });
     $("lp-cav-mix").innerHTML = `As EQTY fell, the pool automatically traded ETH for EQTY &mdash; from ${fmt(k.deposit_eth, 2)} ETH + ${compact(k.deposit_eqty)} EQTY at launch to ${fmt(k.now_eth, 2)} ETH + ${compact(k.now_eqty)} EQTY now. A liquidity position always ends up holding more of the asset that dropped; this is how an automated market maker works, not a decision. The cost of that shift (impermanent loss) was about $${fmt(Math.abs(k.impermanent_loss_usd))}.`;
-    $("lp-cav-src").textContent = "Deposit amounts are the actual on-chain transfers into the pool; current value is " + (k.now_source === "live pool reserves" ? "the live pool reserves" : "modelled from on-chain liquidity and daily prices (within ~2% of live reserves)") + ". This section refreshes daily.";
+    $("lp-cav-src").textContent = "Deposit amounts are the actual on-chain transfers into the pool. Current amounts " +
+      (String(k.now_source || "").startsWith("on-chain") ? "and fees are read on-chain from the Uniswap v4 position" : (k.now_source === "live pool reserves" ? "are the live pool reserves" : "are modelled from on-chain liquidity and daily prices")) +
+      ". Position, fees and the HODL comparison all use the same prices: " +
+      (String(k.now_source || "").startsWith("on-chain") ? "the latest ETH/USD and the pool's own EQTY/ETH price" : "the latest daily ETH and EQTY prices") + ". This section refreshes daily.";
   }
 
   [holders, market, whales].forEach(d => d && scanLabels(d));
