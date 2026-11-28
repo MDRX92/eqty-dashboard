@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-28T14:12:04+00:00",
+ "updated_at": "2026-11-28T17:36:06+00:00",
  "rows": [
   {
    "cohort_year": 2026,
    "lifecycle_status": "1. Active (0-30d)",
-   "total_token_balance": 30913872.45,
+   "total_token_balance": 30836072.45,
    "unique_holders": 39
   },
   {
@@ -22,7 +22,7 @@
   {
    "cohort_year": 2025,
    "lifecycle_status": "1. Active (0-30d)",
-   "total_token_balance": 89197508.54,
+   "total_token_balance": 89275308.54,
    "unique_holders": 11
   },
   {
