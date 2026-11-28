@@ -145,7 +145,7 @@
 <main>
   <h1>EQTY on Base</h1>
   <div id="stale" class="card" style="display:none;border-color:var(--down);color:var(--down);margin-bottom:16px"></div>
-  <p class="sub">Community dashboard for the EQTY DAO · data: Coinbase CDP SQL API · Gate.io API · <span id="updated">loading…</span> · <a href="mini/">At a glance (mobile)</a></p>
+  <p class="sub">Community dashboard for the EQTY DAO · data: Base blockchain (Coinbase CDP, Uniswap) · Gate.io API · <a href="#methodology">methodology</a> · <span id="updated">loading…</span> · <a href="mini/">At a glance (mobile)</a></p>
 
   <details class="card about">
     <summary>About this dashboard</summary>
@@ -155,12 +155,12 @@
       <li><b>Activity</b> – daily and monthly transfer counts and the amount of EQTY moved.</li>
       <li><b>Distribution</b> – holders by balance size and how concentrated the supply is across the 50 largest wallets.</li>
       <li><b>Market</b> – price (USD/EUR), buy/sell volume on Uniswap and Gate.io, trade sizes, the latest trades and a trader leaderboard.</li>
+      <li><b>Price performance &amp; market depth</b> – price change over 24 hours, 7 and 30 days, and how much the price moves when someone buys or sells on Uniswap.</li>
       <li><b>Whale tracker</b> – large wallet-to-wallet transfers and the most active large senders.</li>
+      <li><b>DAO liquidity</b> – the EQTY DAO's own liquidity in the main Uniswap pool: its value, the fees it earned and how it compares with simply holding the tokens.</li>
     </ul>
     <p><b>Wallet labels.</b> Some wallets carry a label so you can see who is who. Labels without a mark are verified (detected from the contract itself, or a well-known address). Labels marked <b>≈</b> are an estimate based on on-chain behaviour – useful context, but not yet confirmed. Community input is very welcome: suggest or correct a label via GitHub.</p>
-    <p><b>Method notes.</b> A holder is a wallet (address) with more than 0.0001 EQTY &ndash; not a person. One exchange wallet can hold tokens for many customers, and one person can use several wallets, so holder counts, "new" and "exited" holders and activity groups describe wallets, not people. The Uniswap v4 PoolManager and other contracts are counted as holders but labelled; the top-50 share is also shown without exchanges, the DAO and contracts. "30 days" always means the 30 most recent calendar days in UTC, including today so far (90 days likewise). Suggestions and address labels are welcome via GitHub.</p>
-    <p><b>Supply &amp; valuation.</b> Total supply is the on-chain <code>totalSupply</code> of the <a href="https://basescan.org/token/0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29">EQTY contract</a> (minted minus burned). The contract has a 500M cap, but only the bridge wallet could mint, and only until its <code>mintDeadline</code> of 1 Nov 2025. Minting stopped at 291.04M, so that is also the maximum supply: it can never grow and only shrinks through burns (<a href="https://github.com/eqty-dao/eqty-contracts/blob/main/src/EQTY.sol">contract source</a>, <a href="https://hacken.io/audits/eqty/sca-eqty-token-sep2025/">Hacken audit</a>). <b>Fully diluted value</b> = price &times; total supply. <b>Circulating supply</b> = total supply minus the DAO treasury Safe (balances on the <a href="https://eqty.me/treasury/">official EQTY DAO treasury dashboard</a>); the DAO's pool liquidity is counted as circulating because it can be traded. <b>Market cap</b> = price &times; circulating supply.</p>
-    <p><b>Gate.io.</b> Most EQTY trading happens on Gate.io (EQTY/USDT). Those trades come from Gate's public API and are anonymous: no wallets or labels, and the exchange's market-making bots are included. Buy or sell is the side of the person who took the order, the same as for Uniswap swaps. Gate only shares individual trades for about 30 days, so the buy/sell split starts from the day we began storing them; total daily volume goes back to the listing (Nov 2025). Other exchanges (e.g. CoinSpot) are not included.</p>
+    <p><b>How the numbers are made.</b> Every figure's source, definition and known limitations are in the <a href="#methodology">Methodology</a> section at the bottom of the page.</p>
   </details>
 
   <div class="kpis">
@@ -428,6 +428,48 @@
     </ul>
   </details>
 
+  <details class="card about" id="methodology" style="margin-top:16px">
+    <summary>Methodology – sources, definitions and limitations</summary>
+    <p>How every figure on this page is made, so anyone can check it. The code, SQL queries and the generated data files are public in the <a href="https://github.com/mdrx92/eqty-dashboard">GitHub repository</a> (data: <code>site/data/*.json</code>); every table can also be downloaded as CSV.</p>
+
+    <h4 style="margin:16px 0 6px">Sources</h4>
+    <div class="scroll"><table>
+      <thead><tr><th>Figures</th><th>Source</th><th>If the source is unavailable</th></tr></thead>
+      <tbody>
+        <tr><td>Transfers, holders, distribution, whales, Uniswap swaps, wallet types</td><td>Base blockchain via the Coinbase CDP SQL API (EQTY <code>Transfer</code> events, Uniswap v4 <code>Swap</code> and <code>ModifyLiquidity</code> events)</td><td>The section keeps the previous day's data and a red banner says which part failed</td></tr>
+        <tr><td>EQTY price (USD/EUR), 24h change</td><td>GeckoTerminal (main pool), EUR via CoinGecko; daily history = volume-weighted average of the actual swaps</td><td>Last stored price</td></tr>
+        <tr><td>ETH/USD per day</td><td>Daily average of the Uniswap v3 WETH/USDC 0.05% pool on Base</td><td>Nearest earlier day</td></tr>
+        <tr><td>Gate.io trades and daily volume</td><td>Gate.io public API (EQTY/USDT)</td><td>Previous data; a warning if a gap could appear</td></tr>
+        <tr><td>DAO liquidity position, fees, pool price</td><td>Read on-chain from Uniswap v4 (StateView, position NFT #367456) via a public Base node</td><td>DexScreener pool reserves, then the model; fees are then labelled "estimated"</td></tr>
+        <tr><td>Total supply, cap, mint deadline</td><td>The <a href="https://basescan.org/token/0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29">EQTY token contract</a></td><td>–</td></tr>
+        <tr><td>Wallet labels</td><td>Manual list (<code>labels.csv</code>), automatic contract detection, behaviour heuristics (≈)</td><td>Address shown without a label</td></tr>
+        <tr><td>DAO treasury balances</td><td>Not duplicated: see the <a href="https://eqty.me/treasury/">official EQTY DAO treasury dashboard</a></td><td>–</td></tr>
+      </tbody>
+    </table></div>
+
+    <h4 style="margin:16px 0 6px">Definitions</h4>
+    <p><b>Holders and periods.</b> A holder is a wallet (address) with more than 0.0001 EQTY &ndash; not a person. One exchange wallet can hold tokens for many customers, and one person can use several wallets, so holder counts, "new" and "exited" holders and activity groups describe wallets, not people. The Uniswap v4 PoolManager and other contracts are counted as holders but labelled; the top-50 share is also shown without exchanges, the DAO and contracts. "30 days" always means the 30 most recent calendar days in UTC, including today so far (90 days likewise).</p>
+    <p><b>Supply &amp; valuation.</b> Total supply is the on-chain <code>totalSupply</code> of the <a href="https://basescan.org/token/0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29">EQTY contract</a> (minted minus burned). The contract has a 500M cap, but only the bridge wallet could mint, and only until its <code>mintDeadline</code> of 1 Nov 2025. Minting stopped at 291.04M, so that is also the maximum supply: it can never grow and only shrinks through burns (<a href="https://github.com/eqty-dao/eqty-contracts/blob/main/src/EQTY.sol">contract source</a>, <a href="https://hacken.io/audits/eqty/sca-eqty-token-sep2025/">Hacken audit</a>). <b>Fully diluted value</b> = price &times; total supply. <b>Circulating supply</b> = total supply minus the DAO treasury Safe (balances on the <a href="https://eqty.me/treasury/">official EQTY DAO treasury dashboard</a>); the DAO's pool liquidity is counted as circulating because it can be traded. <b>Market cap</b> = price &times; circulating supply.</p>
+    <p><b>Gate.io.</b> Most EQTY trading happens on Gate.io (EQTY/USDT). Those trades come from Gate's public API and are anonymous: no wallets or labels, and the exchange's market-making bots are included. Buy or sell is the side of the person who took the order, the same as for Uniswap swaps. Gate only shares individual trades for about 30 days, so the buy/sell split starts from the day we began storing them; total daily volume goes back to the listing (Nov 2025). Other exchanges (e.g. CoinSpot) are not included.</p>
+    <p><b>Wallet types (top 50).</b> Exchanges hold tokens for many customers; the EQTY DAO covers the treasury Safe and the DAO's pool liquidity; DEX/pool contracts (such as the Uniswap v4 PoolManager) hold the tokens of all pools and do not own them; other contracts are bridges, routers and services. Everything else is <i>private / unidentified</i>: an address we have not identified, not a verified individual. Wallets with an estimated (≈) label count as private.</p>
+    <p><b>Large transfers (whale tracker).</b> Wallet-to-wallet transfers of at least 0.25% of total supply or worth $10k+ at that day's price; swaps, liquidity moves, mints and burns are excluded. "Most active senders" uses 0.5% of supply or $10k. Percentages use today's total supply (stable since the last mint in Oct 2025).</p>
+    <p><b>Traders.</b> The leaderboard and latest trades use the wallet that sent the swap transaction. Wallets with at least 50 trades in 30 days or 150 in 90 days get the estimated label "Automated trader". Gate.io trades are anonymous and are not in the leaderboard.</p>
+    <p><b>Price change.</b> 24h comes from GeckoTerminal; 7 and 30 days compare the current price with the volume-weighted average price of that earlier day.</p>
+    <p><b>Market depth.</b> Price impact is calculated with Uniswap's constant-product formula on the DAO's full-range position (the only liquidity in the main pool), including the 0.3% fee. It is an estimate for one trade on Uniswap right now; Gate.io's order book is not included, and splitting a trade across both venues lowers the impact.</p>
+    <p><b>DAO liquidity.</b> Deposit = the on-chain transfers into the pool on 10 Oct 2025, valued at that day's prices. Position and fees are read on-chain; fees are paid in ETH (from buys) and EQTY (from sells) and have not been collected. Impermanent loss = position value minus the value of simply holding the deposited tokens. All current figures use one price basis: the latest ETH/USD and the pool's own EQTY/ETH price. The day-by-day fee build-up is reconstructed from the swaps and calibrated to the on-chain total.</p>
+
+    <h4 style="margin:16px 0 6px">Refresh and checks</h4>
+    <p>Data refreshes once a day by an automated job (scheduled at 05:17 UTC; GitHub often starts it a few hours later). Before anything is published, automated checks verify the data files and the page; if a check fails, the previous version stays online. A red banner appears when data is more than 36 hours old or a part of the refresh failed.</p>
+
+    <h4 style="margin:16px 0 6px">Known limitations</h4>
+    <ul style="margin:0;padding-left:20px">
+      <li>Wallets are not people: exchanges pool many customers, and one person can use several wallets.</li>
+      <li>Gate.io trades are anonymous and include the exchange's market-making bots; Gate only shares individual trades for about 30 days, so the buy/sell split starts when we began storing them. CoinSpot and other exchanges are not included.</li>
+      <li>Estimated (≈) labels are based on behaviour and may be wrong; corrections are welcome.</li>
+      <li>Market depth covers Uniswap only and is a snapshot from the last refresh, not a live quote.</li>
+    </ul>
+  </details>
+
   <details class="card about guide" style="display:none;margin-top:16px" id="label-guide">
     <summary>Wallet label guide</summary>
     <p class="note">What each label on this dashboard means. Labels without a mark are verified; labels marked <b>≈</b> are an estimate from on-chain behaviour – helpful context while we wait for confirmation. Know who is behind a wallet? You are welcome to <a href="https://github.com/mdrx92/eqty-dashboard/blob/main/labels.csv">suggest a label</a>.</p>
@@ -524,6 +566,10 @@ const lpOutcome = k => {
   return Math.abs(net) < tol ? "even" : (net > 0 ? "above" : "below");
 };
 const short = a => a.slice(0, 6) + "…" + a.slice(-4);
+// Links to #methodology open the (collapsed) section.
+const openMethodology = () => { const m = document.getElementById("methodology"); if (m) m.open = true; };
+document.addEventListener("click", e => { if (e.target.closest && e.target.closest('a[href="#methodology"]')) openMethodology(); });
+if (location.hash === "#methodology") openMethodology();
 const copyBtn = a => `<button class="cp" data-copy="${esc(a)}" title="Copy address" aria-label="Copy address">⧉</button>`;
 const addrLink = a => `<a href="https://basescan.org/address/${esc(a)}">${short(a)}</a>${copyBtn(a)}`;
 document.addEventListener("click", e => {

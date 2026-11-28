@@ -40,6 +40,13 @@ jobs:
           CDP_API_KEY_SECRET: ${{ secrets.CDP_API_KEY_SECRET }}
         run: python scripts/update.py
 
+      # Stops here (no commit, no publish) if the data or the page looks wrong;
+      # the previous version stays online and GitHub reports the failed run.
+      - name: Check site before publishing
+        run: |
+          python tests/test_gate.py
+          python tests/check_site.py
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
