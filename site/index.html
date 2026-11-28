@@ -1063,13 +1063,14 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
   }
 
   if (lp && lp.kpis && lp.series && lp.series.length) {
-    const k = lp.kpis, S = lp.series;
+    const k = { ...lp.kpis }, S = lp.series;
+    if (k.fees_usd == null) Object.assign(k, { fees_usd: k.fees_est_usd, fees_eth: null, fees_eqty: null });   // older lp.json
     const onchainFees = String(k.fees_source || "").startsWith("on-chain");
     const Fees = onchainFees ? "Fees" : "Estimated fees";
     $("lp-kpis").innerHTML = [
       ["Liquidity provided (now)", "$" + fmt(k.position_value_usd), "the DAO's live liquidity in the pool", ""],
       [onchainFees ? "Fees earned" : "Estimated fees", "$" + fmt(k.fees_usd),
-        `${fmt(k.fees_eth, 2)} ETH + ${compact(k.fees_eqty)} EQTY · ${onchainFees ? "read on-chain, not yet collected" : "model"}`, ""],
+        (k.fees_eth != null ? `${fmt(k.fees_eth, 2)} ETH + ${compact(k.fees_eqty)} EQTY · ` : "") + (onchainFees ? "read on-chain, not yet collected" : "model"), ""],
       [onchainFees ? "Fees minus impermanent loss" : "Est. fees minus impermanent loss", (k.net_vs_hodl_usd >= 0 ? "+$" : "-$") + fmt(Math.abs(k.net_vs_hodl_usd)), "providing liquidity vs. simply holding", ""],
     ].map(([l, v, d, cls]) => `<div class="card kpi"><div class="label">${l}</div><div class="value ${cls}">${v}</div><div class="delta">${d}</div></div>`).join("");
     // All comparisons are generated from the figures; "about even" when the gap is small.
