@@ -77,6 +77,14 @@ def main() -> int:
         print(f"[FAIL] lp: {exc}", file=sys.stderr)
         failures.append("lp")
 
+    # Price performance (on-chain closes) and exact Uniswap quotes. Isolated like market.
+    try:
+        import performance
+        performance.update(now)
+    except Exception as exc:
+        print(f"[FAIL] performance: {exc}", file=sys.stderr)
+        failures.append("performance")
+
     # Gate.io (CEX) trades + candles. Public API, no CDP queries. Isolated like market.
     try:
         import gate
@@ -102,6 +110,11 @@ def main() -> int:
     try:
         import gate as _gate
         warnings = (_gate.WARNINGS + warnings)[:20]
+    except Exception:
+        pass
+    try:
+        import performance as _performance
+        warnings = (_performance.WARNINGS + warnings)[:20]
     except Exception:
         pass
     try:

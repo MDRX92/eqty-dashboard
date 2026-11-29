@@ -79,6 +79,28 @@ if lp:
     s = lp.get("series") or []
     check(len(s) > 30 and all("fee_eth_cum" in r for r in s[-3:]), "lp: series too short or without fee tokens")
 
+perf = load("performance", required=False)
+if perf:
+    pr = perf.get("price") or {}
+    check(num(pr.get("eqty_usd")) and 1e-7 < pr["eqty_usd"] < 1, f"performance: price implausible ({pr.get('eqty_usd')})")
+    check(num(pr.get("eth_usd")) and 100 < pr["eth_usd"] < 100000, f"performance: ETH/USD implausible ({pr.get('eth_usd')})")
+    for c in perf.get("changes") or []:
+        for key in ("usd_pct", "eth_pct"):
+            v = c.get(key)
+            check(v is None or (num(v) and -100 < v < 10000), f"performance: {c.get('days')}d {key} implausible ({v})")
+    check(len(perf.get("closes") or []) >= 8, "performance: fewer than 8 daily closes")
+    imp = perf.get("impact")
+    if imp:
+        rows = imp.get("rows") or []
+        check(len(rows) == 4, f"performance: {len(rows)} quote rows instead of 4")
+        for r in rows:
+            check(num(r.get("buy_receive_eqty")) and r["buy_receive_eqty"] > 0 and num(r.get("sell_receive_usd"))
+                  and r["sell_receive_usd"] > 0, f"performance: empty quote for ${r.get('usd')}")
+            check(num(r.get("buy_cost_pct")) and 0 < r["buy_cost_pct"] < 100 and num(r.get("sell_cost_pct"))
+                  and 0 < r["sell_cost_pct"] < 100, f"performance: cost implausible for ${r.get('usd')}")
+            for key in ("buy_move_pct", "sell_move_pct"):
+                check(r.get(key) is None or num(r[key]), f"performance: {key} not numeric")
+
 for name in ("holder_growth", "holder_metrics", "daily_transfers", "monthly_volume", "whales", "labels", "meta"):
     load(name)
 load("gate", required=False)

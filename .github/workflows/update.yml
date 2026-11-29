@@ -45,6 +45,7 @@ jobs:
       - name: Check site before publishing
         run: |
           python tests/test_gate.py
+          python tests/test_performance.py
           python tests/check_site.py
 
       - name: Commit data
