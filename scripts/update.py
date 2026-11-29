@@ -4,7 +4,8 @@ Phase 1: supply, top holders, daily transfers.
 Phase 2: holder growth (new / exited / total), cohorts × lifecycle, monthly volume.
 Phase 3: market (swaps, price, buy/sell volume, trade sizes) via market.py.
 Phase 4: whale transfers (whales.py, called from market.py).
-Gate.io: CEX trades + daily candles via gate.py (public API, no CDP queries).
+Gate.io: CEX trades + daily candles via gate.py, order book snapshot via gate_depth.py
+(public API, no CDP queries).
 """
 import csv
 import json
@@ -93,6 +94,15 @@ def main() -> int:
         print(f"[FAIL] gate: {exc}", file=sys.stderr)
         failures.append("gate")
 
+    # Gate.io order book depth: one snapshot per day (public API, no CDP queries). It checks its own
+    # output and keeps yesterday's snapshot if Gate returns something odd, so it never blocks the rest.
+    try:
+        import gate_depth
+        gate_depth.update()
+    except Exception as exc:
+        print(f"[FAIL] gate_depth: {exc}", file=sys.stderr)
+        failures.append("gate_depth")
+
     # Wallet labels (manual + automatic) for every address shown on the page.
     try:
         import labels
@@ -120,6 +130,11 @@ def main() -> int:
     try:
         import performance as _performance
         warnings = (_performance.WARNINGS + warnings)[:20]
+    except Exception:
+        pass
+    try:
+        import gate_depth as _gate_depth
+        warnings = (_gate_depth.WARNINGS + warnings)[:20]
     except Exception:
         pass
     try:

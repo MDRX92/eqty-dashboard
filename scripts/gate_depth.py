@@ -1,6 +1,7 @@
 """Gate.io EQTY/USDT order book depth – measured snapshots, no estimates. Uses no CDP queries.
 
-Every run (workflow gate-depth.yml, 4 times a day) takes one snapshot of Gate's public order book
+Runs once a day inside the daily data run (scripts/update.py, workflow update.yml) and takes one
+snapshot of Gate's public order book
 (top 100 levels per side) and stores a summary row in data/gate_depth.csv:
   - best bid / best ask / mid price and spread
   - USDT available within ±1%, ±2%, ±5% and ±10% of the mid price, per side
@@ -32,6 +33,7 @@ BANDS = [1, 2, 5, 10]
 SIZES = [100, 500, 1000, 5000]
 MAX_WALK = 0.5          # a trade is only walked through levels within ±50% of the mid price
 HISTORY_DAYS = 7
+WARNINGS: list[str] = []
 FIELDS = (["time", "book_id", "best_bid", "best_ask", "mid", "spread_pct", "bid_levels", "ask_levels"]
           + [f"{side}_{b}" for b in BANDS for side in ("bid", "ask")]
           + [f"{side}_{b}_full" for b in BANDS for side in ("bid", "ask")])
@@ -139,25 +141,58 @@ def history(rows: list[dict], now: datetime) -> dict:
     return out
 
 
-def main() -> int:
-    book = fetch()
-    snap = summarise(book)
+def problems(out: dict) -> list[str]:
+    """Same plausibility rules as tests/check_site.py, so a bad snapshot never blocks the daily publish."""
+    lt, bad = out.get("latest") or {}, []
+    num = lambda v: isinstance(v, (int, float)) and v == v and abs(v) != float("inf")
+    if not (num(lt.get("mid")) and 1e-7 < lt["mid"] < 1):
+        bad.append(f"mid implausible ({lt.get('mid')})")
+    if not (num(lt.get("spread_pct")) and 0 <= lt["spread_pct"] < 100):
+        bad.append(f"spread implausible ({lt.get('spread_pct')})")
+    for key in ("bid_2", "ask_2", "bid_10", "ask_10"):
+        if not (num(lt.get(key)) and lt[key] >= 0):
+            bad.append(f"{key} not numeric")
+    if len(out.get("trades") or []) != len(SIZES):
+        bad.append("trade sizes missing")
+    return bad
+
+
+def update() -> dict | None:
+    """Take today's snapshot. Returns the new gate_depth.json content, or None (previous file kept)."""
+    try:
+        book = fetch()
+        snap = summarise(book)
+        out_rows = walk(book, snap["mid"])
+    except Exception as exc:
+        WARNINGS.append(f"gate_depth: no order book snapshot today ({exc}); previous snapshot kept")
+        return None
     rows = [r for r in read_store() if r.get("book_id") != str(snap["book_id"])] + \
            [{k: snap[k] for k in FIELDS}]
     rows.sort(key=lambda r: r["time"])
+    now = datetime.fromisoformat(snap["time"])
+    out = {"updated_at": snap["time"], "pair": PAIR, "levels_fetched": LIMIT,
+           "latest": snap, "trades": out_rows, "median_7d": history(rows, now)}
+    bad = problems(out)
+    if bad:
+        WARNINGS.append("gate_depth: snapshot not used (" + "; ".join(bad) + "); previous snapshot kept")
+        return None
     STORE.parent.mkdir(parents=True, exist_ok=True)
     with open(STORE, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
-    now = datetime.fromisoformat(snap["time"])
-    out = {"updated_at": snap["time"], "pair": PAIR, "levels_fetched": LIMIT,
-           "latest": snap, "trades": walk(book, snap["mid"]), "median_7d": history(rows, now)}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=1))
     print(f"[gate_depth] {snap['time']}: mid {snap['mid']:.7f}, spread {snap['spread_pct']}%, "
-          f"±2% bid ${snap['bid_2']} / ask ${snap['ask_2']}; {len(rows)} snapshots stored")
-    return 0
+          f"±2% bid ${snap['bid_2']} / ask ${snap['ask_2']}; {len(rows)} snapshots stored", flush=True)
+    return out
+
+
+def main() -> int:
+    out = update()
+    for w_ in WARNINGS:
+        print("[WARN]", w_, file=sys.stderr)
+    return 0 if out else 1
 
 
 if __name__ == "__main__":

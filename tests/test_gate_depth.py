@@ -52,4 +52,20 @@ with tempfile.TemporaryDirectory() as tmp:
     out = json.loads(g.OUT.read_text())
     check(out["median_7d"]["snapshots"] == 2 and out["median_7d"]["bid_2"] == s["bid_2"], "7-day median over snapshots")
     check(len(out["trades"]) == 4 and out["latest"]["book_id"] == other["id"], "json has latest snapshot and trades")
+
+    # Gate down or odd book: previous snapshot kept, a warning instead of a failed daily run
+    before_json, before_csv = g.OUT.read_text(), g.STORE.read_text()
+    def down():
+        raise RuntimeError("Gate order book unavailable: timeout")
+    g.fetch = down
+    g.WARNINGS.clear()
+    check(g.update() is None and g.OUT.read_text() == before_json and g.STORE.read_text() == before_csv,
+          "Gate down -> previous snapshot kept")
+    check(any("no order book snapshot" in w for w in g.WARNINGS), "Gate down -> warning for meta.json")
+    odd = dict(BOOK, id=BOOK["id"] + 2, bids=[["1.5", "10"]], asks=[["1.6", "10"]])   # mid >= 1: implausible
+    g.fetch = lambda: odd
+    g.WARNINGS.clear()
+    check(g.update() is None and g.OUT.read_text() == before_json and g.STORE.read_text() == before_csv,
+          "implausible book -> previous snapshot kept, nothing stored")
+    check(any("snapshot not used" in w for w in g.WARNINGS), "implausible book -> warning for meta.json")
 print("all gate depth tests passed")

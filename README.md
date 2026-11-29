@@ -12,6 +12,7 @@ GitHub Actions (daily)  →  Coinbase CDP SQL API  →  JSON in site/data  →  
 - `queries/` – SQL for the CDP SQL API (ClickHouse dialect). See `queries/README.md` for notes and gotchas.
 - `scripts/update.py` – runs the queries and writes `site/data/*.json`.
 - `scripts/gate.py` – Gate.io EQTY/USDT trades and daily candles from Gate's public API (no key). Gate only serves individual trades for ~30 days, so they are stored in `data/gate_trades/` (one CSV per month) and fetched incrementally each day. Test offline with `python tests/test_gate.py`.
+- `scripts/gate_depth.py` – one snapshot per day of Gate's public EQTY/USDT order book (spread, depth within ±1–10%, one trade of $100–$5k), stored in `data/gate_depth.csv`; runs inside the daily update. Test offline with `python tests/test_gate_depth.py`.
 - `site/` – the static dashboard (plain HTML, no build step).
 - `pools.csv` – all EQTY pools on Uniswap v4 (spam pools with 88–99.5% fee are excluded).
 - `labels.csv` – known contract/exchange addresses. **Add labels via pull request.**
@@ -34,4 +35,5 @@ Locally: `pip install -r requirements.txt`, export both variables, `python scrip
 - [x] Price (USD/EUR) via GeckoTerminal + on-chain history
 - [x] Whale transfers and most active senders
 - [x] Gate.io trades (buy/sell) and volume since listing
-- [ ] Gate.io orderbook depth snapshots; deposits to the Gate.io hot wallet
+- [x] Gate.io order book depth snapshots (daily)
+- [ ] Deposits to the Gate.io hot wallet
