@@ -1,23 +1,34 @@
 {
- "updated_at": "2026-11-28T17:54:02+00:00",
+ "updated_at": "2026-11-29T07:26:28+00:00",
  "kpis": {
-  "large_30d": 5,
-  "large_30d_eqty": 9995248.0,
-  "large_all": 121,
+  "large_30d": 4,
+  "large_30d_eqty": 5408567.64,
+  "large_all": 122,
   "largest_30d": {
-   "time": "2026-10-30T17:06:57.000Z",
-   "tx_hash": "0x357ffca0f8e0f77383cb8bc0bb5bcb6d620a41332e48df9c4336667f29470137",
-   "sender": "0x34a3ec7219659201a1c11e83eb520ea5d6f6ed7f",
+   "time": "2026-10-31T22:29:29.000Z",
+   "tx_hash": "0x6b8ca1708dd73dc766158de0c76efaa7d8d683ff5246c0887550b2b3e745eb4d",
+   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
    "sender_label": "",
-   "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "recipient_label": "Gate.io (exchange)",
-   "eqty": 2850312.0,
-   "pct_supply": 0.979,
-   "usd": 4560.67
+   "recipient": "0x08843960ebb5780f605645ba4fe00dd926a1ca0e",
+   "recipient_label": "",
+   "eqty": 2060000.0,
+   "pct_supply": 0.708,
+   "usd": 3206.97
   },
   "threshold_eqty": 727612.0
  },
  "latest": [
+  {
+   "time": "2026-11-28T23:23:24.000Z",
+   "tx_hash": "0xba5bc6b4ace52f2cc90d656b7044e447925ff3aff9ab7b8abbeb9e094a97aabd",
+   "sender": "0x65195244c6b4ceb477e32d923d501a7bcd41e769",
+   "sender_label": "",
+   "recipient": "0x6c1fdfd566a0aa53e08ff5de0d064d301711dd78",
+   "recipient_label": "",
+   "eqty": 1113943.64,
+   "pct_supply": 0.383,
+   "usd": 1251.08
+  },
   {
    "time": "2026-11-10T16:20:54.000Z",
    "tx_hash": "0x89d67d489d6a22ee7f236293a06ff1609ff49ac3040269c4d16ee6613cdfaf7d",
@@ -1106,17 +1117,6 @@
    "eqty": 766516.0,
    "pct_supply": 0.263,
    "usd": 2848.56
-  },
-  {
-   "time": "2025-12-12T05:03:09.000Z",
-   "tx_hash": "0x222e7bd9202e8fc89f0f41552410cd482a2d0ce59959a9b54a95a3adf07cccb2",
-   "sender": "0xfec3a995588a4bc72bed6a47f6c3a61946030001",
-   "sender_label": "",
-   "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "recipient_label": "Gate.io (exchange)",
-   "eqty": 1157042.98,
-   "pct_supply": 0.398,
-   "usd": 4299.85
   }
  ],
  "monthly": [
@@ -1187,8 +1187,8 @@
   },
   {
    "month": "2026-11",
-   "count": 2,
-   "eqty": 2234624.0
+   "count": 3,
+   "eqty": 3348567.64
   }
  ],
  "pivot": [
@@ -1433,7 +1433,7 @@
   "usd_min": 10000
  },
  "coverage": {
-  "candidates": 809,
+  "candidates": 810,
   "limit": 5000,
   "truncated": false
  }
