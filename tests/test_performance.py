@@ -34,11 +34,10 @@ def closes_rows():
     rows = []
     for i in range(45, -1, -1):
         d = TODAY - timedelta(days=i)
-        rows.append({"k": "eth", "date": d.isoformat(), "sqrt_price": sqrt_eth(2000 - i), "last_swap": f"{d} 23:59:59",
-                     "swaps_in_last_block": 2, "ordered": 2})
+        rows.append({"k": "eth", "date": d.isoformat(), "sqrt_price": sqrt_eth(2000 - i), "last_swap": f"{d} 23:59:59"})
         if d.isoformat() not in ("2026-11-22", "2026-11-23"):      # two days without EQTY swaps
             rows.append({"k": "eqty", "date": d.isoformat(), "sqrt_price": sqrt_eqty(1e-6 * (1 + i / 100)),
-                         "last_swap": f"{d} 20:00:00", "swaps_in_last_block": 1, "ordered": 0})
+                         "last_swap": f"{d} 20:00:00"})
     return rows
 
 
@@ -117,12 +116,31 @@ with tempfile.TemporaryDirectory() as tmp:
     check(imp["quote_vs_math_max_diff_pct"] < 0.01, "quotes agree with the math")
     check(imp["buy_2pct_usd"] and abs(imp["buy_2pct_usd"] - x * (math.sqrt(1.02) - 1) / KEEP) < 0.05, "+2% size")
 
-    check(not any("uncertain" in w for w in pf.WARNINGS), "no ordering warning when the order is known")
-    extra_rows.append({"k": "eqty", "date": str(TODAY), "sqrt_price": sqrt_eqty(1e-6), "last_swap": f"{TODAY} 05:00:00",
-                       "swaps_in_last_block": 3, "ordered": 1})
-    run(FakeNode(L, L), store)
+    check(not any("uncertain" in w for w in pf.WARNINGS), "no ordering warning for single-swap blocks")
+
+    # three swaps in one block, listed out of order (log_index restarts per transaction):
+    # sell 30k EQTY, then buy with 0.01 ETH, then sell 10k EQTY -> close = price after the last sell
+    Lf, sp = 5e21, math.sqrt(1e6)                      # EQTY per ETH = 1e6
+    def sell(sp, eqty):                                 # EQTY in, ETH out (fee on input)
+        dy = eqty * 1e18 * KEEP; y = Lf * sp; sp2 = (y + dy) / Lf
+        return sp2, (Lf / sp - Lf / sp2), -eqty * 1e18
+    def buy(sp, eth):                                   # ETH in, EQTY out
+        dx = eth * 1e18 * KEEP; x = Lf / sp; sp2 = Lf / (x + dx)
+        return sp2, -eth * 1e18, (Lf * sp - Lf * sp2)
+    seq, cur = [], sp
+    for f, a in ((sell, 30000), (buy, 0.01), (sell, 10000)):
+        cur, a0, a1 = f(cur, a)
+        seq.append({"k": "eqty", "date": str(TODAY), "tx": f"0x{len(seq)}", "li": 5 - len(seq) * 2,
+                    "last_swap": f"{TODAY} 05:00:00", "sqrt_price": cur * Q96, "amount0": a0, "amount1": a1,
+                    "liquidity": Lf})
+    final = seq[-1]["sqrt_price"]
+    shuffled = [seq[1], seq[2], seq[0]]
+    check(pf.last_swap(shuffled, "t")["sqrt_price"] == final and not pf.WARNINGS[-1:] == ["x"],
+          "last of 3 swaps in one block found from the price chain, not from log_index")
+    pf.WARNINGS.clear()
+    odd = [dict(seq[0]), dict(seq[2])]                  # two swaps that don't chain: ambiguous
+    pf.last_swap(odd, "t")
     check(any("uncertain" in w for w in pf.WARNINGS), "warning when swaps in the last block cannot be ordered")
-    extra_rows.clear()
 
     out = run(FakeNode(L * 2, L), store)
     check(out["impact"]["rows"][0]["buy_move_pct"] is None and out["impact"]["buy_2pct_usd"] is None

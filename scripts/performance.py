@@ -25,6 +25,7 @@ import csv
 import json
 import math
 import sys
+from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -77,21 +78,25 @@ def sync_closes(today: date) -> dict:
         ranges = [(start + timedelta(days=i), min(start + timedelta(days=i + 7), end))
                   for i in range(0, (end - start).days, 7)]
     tmpl = (QUERIES / "12_daily_close.sql").read_text()
-    got = 0
+    got, last_block = 0, defaultdict(list)
     for s, e in ranges:
         for r in run_query(tmpl.format(start=f"{s} 00:00:00", end=f"{e} 00:00:00")):
-            d = str(r["date"])[:10]
-            k = str(r["k"])
-            if k not in ("eqty", "eth") or not r.get("sqrt_price"):
+            d, k = str(r["date"])[:10], str(r["k"])
+            if not r.get("sqrt_price"):
                 continue
-            n, ordered = int(r.get("swaps_in_last_block") or 1), int(r.get("ordered") or 0)
-            if n > 1 and ordered < n:      # several swaps in the last block and their order is unknown
-                WARNINGS.append(f"performance: close of {d} ({k}) uncertain – {n} swaps in the last block, "
-                                f"transaction order known for {ordered}")
-            row = rows.setdefault(d, {"date": d})
-            row[f"{k}_sqrt"] = repr(float(r["sqrt_price"]))
-            row[f"{k}_last"] = str(r.get("last_swap") or "")
-            got += 1
+            if k == "eqty":
+                key = (str(r.get("tx")), str(r.get("li")), str(r["sqrt_price"]))
+                if all((str(x.get("tx")), str(x.get("li")), str(x["sqrt_price"])) != key for x in last_block[d]):
+                    last_block[d].append(r)
+            elif k == "eth":
+                row = rows.setdefault(d, {"date": d})
+                row["eth_sqrt"], row["eth_last"] = repr(float(r["sqrt_price"])), str(r.get("last_swap") or "")
+                got += 1
+    for d, swaps in last_block.items():
+        final = last_swap(swaps, d)
+        row = rows.setdefault(d, {"date": d})
+        row["eqty_sqrt"], row["eqty_last"] = repr(float(final["sqrt_price"])), str(final.get("last_swap") or "")
+        got += 1
     STORE.parent.mkdir(parents=True, exist_ok=True)
     with open(STORE, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
@@ -99,6 +104,39 @@ def sync_closes(today: date) -> dict:
         w.writerows(rows[d] for d in sorted(rows))
     print(f"[performance] closes: {got} values from {start}, {len(rows)} days stored", flush=True)
     return rows
+
+
+def pre_swap_sqrt(sw: dict) -> float | None:
+    """Pool sqrt price before a swap, from its post-swap price, output amount and liquidity.
+
+    Full-range liquidity L: EQTY reserve y = L*sqrtP, ETH reserve x = L/sqrtP. The fee is taken from
+    the input, so the output side is exact: a buy pays out amount1 EQTY (y_pre = y_post + out), a sell
+    pays out amount0 ETH (x_pre = x_post + out). amount0/amount1 are the swapper's deltas.
+    """
+    sp, L = float(sw["sqrt_price"]) / 2 ** 96, float(sw.get("liquidity") or 0)
+    a0, a1 = float(sw.get("amount0") or 0), float(sw.get("amount1") or 0)
+    if L <= 0 or sp <= 0:
+        return None
+    if a1 > 0:
+        return (sp + a1 / L) * 2 ** 96
+    if a0 > 0:
+        return 1 / (1 / sp + a0 / L) * 2 ** 96
+    return None
+
+
+def last_swap(swaps: list[dict], day: str) -> dict:
+    """The last of several swaps in one block: the one whose post-swap price no other swap starts from."""
+    if len(swaps) == 1:
+        return swaps[0]
+    pres = [pre_swap_sqrt(s) for s in swaps]
+    close = lambda a, b: a is not None and abs(a / b - 1) < 1e-6
+    final = [s for s in swaps
+             if not any(j is not s and close(p, float(s["sqrt_price"])) for j, p in zip(swaps, pres))]
+    if len(final) == 1:
+        return final[0]
+    WARNINGS.append(f"performance: close of {day} uncertain – {len(swaps)} swaps in the last block "
+                    f"could not be ordered")
+    return max(swaps, key=lambda s: float(s.get("li") or 0))
 
 
 def eqty_in_eth(sqrt_x96: float) -> float:
