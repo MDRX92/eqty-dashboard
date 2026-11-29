@@ -1,7 +1,7 @@
--- Swaps in EQTY-pools op Uniswap v4 (alleen pools met fee <= 1%; spampools uitgesloten).
--- Placeholders {start} en {end} (UTC 'YYYY-MM-DD HH:MM:SS') worden door het script ingevuld.
--- Max ~1 maand per query i.v.m. de scanlimiet van de PoolManager.
--- eqty_amount > 0 = koop, < 0 = verkoop (delta vanuit de swapper). EQTY is in alle opgenomen pools currency1.
+-- Swaps in EQTY pools on Uniswap v4 (only pools with fee <= 1%; spam pools excluded, see pools.csv).
+-- Placeholders {start} and {end} (UTC 'YYYY-MM-DD HH:MM:SS') are filled in by scripts/market.py.
+-- At most ~1 month per query because of CDP's scan limit on PoolManager events.
+-- eqty_amount > 0 = buy, < 0 = sell (the swapper's delta). EQTY is currency1 in all included pools.
 SELECT
     block_timestamp AS time,
     transaction_hash AS tx_hash,

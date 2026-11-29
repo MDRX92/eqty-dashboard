@@ -1,4 +1,4 @@
--- Top 50 holders + concentratie (contracten labelen we later in Python via labels.csv)
+-- Top 50 holders + total number of holders (balance > 0.0001 EQTY). Labels are added in Python (labels.csv).
 WITH moves AS (
     SELECT variantElement(parameters['to'], 'String') AS addr,
            toFloat64(variantElement(parameters['value'], 'UInt256')) / 1e18 AS amt

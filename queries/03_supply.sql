@@ -1,4 +1,4 @@
--- Total supply = gemunt - verbrand (dynamisch i.p.v. hardcoded)
+-- Total supply = minted - burned, from Transfer events (no hardcoded figure).
 SELECT
     round(sumIf(v, frm = '0x0000000000000000000000000000000000000000') / 1e18, 2) AS minted,
     round(sumIf(v, too = '0x0000000000000000000000000000000000000000') / 1e18, 2) AS burned,

@@ -1,6 +1,6 @@
--- Dagkoers ETH/USD on-chain uit de Uniswap v3 WETH/USDC 0,05%-pool op Base (token0 = WETH, token1 = USDC).
--- Alleen nodig voor de eenmalige backfill vóór de periode die GeckoTerminal gratis levert (~6 maanden).
--- Placeholders {start} en {end}; per maand draaien.
+-- Daily average ETH/USD on-chain from the Uniswap v3 WETH/USDC 0.05% pool on Base (token0 = WETH, token1 = USDC).
+-- Run daily and incrementally by scripts/market.py (from yesterday; backfill per month) -> data/eth_usd.csv.
+-- Placeholders {start} and {end}.
 SELECT
     toDate(block_timestamp) AS date,
     round(avg(pow(toFloat64(variantElement(parameters['sqrtPriceX96'], 'UInt256')) / pow(2, 96), 2) * 1e12), 2) AS eth_usd

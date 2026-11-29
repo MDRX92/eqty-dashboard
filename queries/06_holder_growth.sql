@@ -1,4 +1,4 @@
--- Holders door de tijd, historisch correct: nieuwe holders, uitstappers en totaal per dag
+-- Holders over time, historically correct: new holders, exited holders and total per day.
 WITH moves AS (
     SELECT toDate(block_timestamp) AS d, variantElement(parameters['to'], 'String') AS addr,
            toFloat64(variantElement(parameters['value'], 'UInt256')) / 1e18 AS amt
@@ -22,7 +22,7 @@ run AS (
     FROM daily
 ),
 st AS (
-    -- holder na deze dag vs. holder vóór deze dag (cum - net); lagInFrame is niet toegestaan in CDP
+    -- holder after this day vs. holder before this day (cum - net); lagInFrame is not supported by CDP
     SELECT d, toUInt8(cum > 0.0001) AS is_h, toUInt8(cum - net > 0.0001) AS was_h
     FROM run
 ),

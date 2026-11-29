@@ -1,4 +1,4 @@
--- Holders per cohortjaar en lifecycle-status
+-- Holders per cohort year and lifecycle status: Active (0-30d) / Steady (30-90d) / Inactive (90d-1yr) / Inactive (>1yr).
 WITH moves AS (
     SELECT block_timestamp AS ts, variantElement(parameters['to'], 'String') AS addr,
            toFloat64(variantElement(parameters['value'], 'UInt256')) / 1e18 AS amt

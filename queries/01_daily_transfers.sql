@@ -1,4 +1,4 @@
--- Dagelijkse EQTY transfers (laatste 30 UTC-kalenderdagen, vandaag (deels) inbegrepen)
+-- Daily EQTY transfers: the last 30 UTC calendar days, today (partial) included.
 SELECT
     toDate(block_timestamp) AS date,
     count() AS total_transfers,

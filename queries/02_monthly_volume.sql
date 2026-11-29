@@ -1,4 +1,4 @@
--- Maandelijkse EQTY transfers en volume (laatste 12 maanden)
+-- Monthly EQTY transfers and volume: the last 12 full months plus the current month.
 SELECT
     toStartOfMonth(block_timestamp) AS month,
     count() AS monthly_transfers,
