@@ -108,7 +108,9 @@ load("holder_distribution", required=False)
 
 # JavaScript: syntax + render smoke test
 node = "node"
-pages = [(SITE / "index.html", ["k-supply", "k-holders", "k-top50", "m-price", "m-fdv", "lp-kpis", "d-impact"]),
+# the price performance block only renders when performance.json exists (it is optional)
+perf_ids = ["d-ch1", "d-ch7", "d-ch30", "d-impact", "d-asof"] if perf else []
+pages = [(SITE / "index.html", ["k-supply", "k-holders", "k-top50", "m-price", "m-fdv", "lp-kpis", *perf_ids]),
          (SITE / "mini" / "index.html", [])]
 for page, required in pages:
     if not page.exists():

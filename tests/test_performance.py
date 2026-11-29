@@ -18,6 +18,8 @@ import performance as pf  # noqa: E402
 
 TODAY = date(2026, 11, 29)
 Q96 = 2 ** 96
+PROTOCOL_FEE = 500 | (500 << 12)        # 0.05% each direction, as on the live pool
+KEEP = 1 - (500 + 3000 - 500 * 3000 / 1e6) / 1e6
 
 
 def sqrt_eqty(eth_per_eqty):           # main pool: price = EQTY per ETH
@@ -32,10 +34,11 @@ def closes_rows():
     rows = []
     for i in range(45, -1, -1):
         d = TODAY - timedelta(days=i)
-        rows.append({"k": "eth", "date": d.isoformat(), "sqrt_price": sqrt_eth(2000 - i), "last_swap": f"{d} 23:59:59"})
+        rows.append({"k": "eth", "date": d.isoformat(), "sqrt_price": sqrt_eth(2000 - i), "last_swap": f"{d} 23:59:59",
+                     "swaps_in_last_block": 2, "ordered": 2})
         if d.isoformat() not in ("2026-11-22", "2026-11-23"):      # two days without EQTY swaps
             rows.append({"k": "eqty", "date": d.isoformat(), "sqrt_price": sqrt_eqty(1e-6 * (1 + i / 100)),
-                         "last_swap": f"{d} 20:00:00"})
+                         "last_swap": f"{d} 20:00:00", "swaps_in_last_block": 1, "ordered": 0})
     return rows
 
 
@@ -48,23 +51,26 @@ class FakeNode:
         if self.broken:
             raise RuntimeError("node down")
         if data.startswith("0xc815641c"):
-            return "0x" + "".join(pf.w(v) for v in (int(self.sp * Q96), 1000, 0, 3000))
+            return "0x" + "".join(pf.w(v) for v in (int(self.sp * Q96), 1000, PROTOCOL_FEE, 3000))
         if data.startswith("0xfa6793d5"):
             return "0x" + pf.w(self.L)
         if data.startswith("0xaa9d21cb"):
             ws = [int(data[10 + i:74 + i], 16) for i in range(0, len(data) - 10, 64)]
             zero_for_one, amount = ws[6], ws[7]
             x, y = self.L / self.sp, self.L * self.sp
-            dx = amount * 0.997
+            dx = amount * KEEP
             out = y * dx / (x + dx) if zero_for_one else x * dx / (y + dx)
             return "0x" + pf.w(int(out)) + pf.w(100000)
         raise AssertionError("unexpected call " + data[:10])
 
 
+extra_rows = []
+
+
 def run(node, store):
     pf.WARNINGS.clear()
     pf.STORE = store
-    pf.run_query = lambda sql: closes_rows()
+    pf.run_query = lambda sql: closes_rows() + extra_rows
     pf.eth_call = node.call
     pf.lpmod.onchain_position = lambda tl, tu: {"L": node.Ld}
     with tempfile.TemporaryDirectory() as out:
@@ -105,10 +111,18 @@ with tempfile.TemporaryDirectory() as tmp:
     check(imp and imp["moves_published"] and imp["dao_only_liquidity"], "quotes + moves published when DAO is the only LP")
     r = imp["rows"][2]
     x = L / math.sqrt(1e6) / 1e18 * 2000                      # ETH side in USD
-    check(abs(r["buy_move_pct"] / 100 - ((x + 997) / x) ** 2 + 1) < 1e-4, "buy $1k price move = liquidity math")
+    check(abs(r["buy_move_pct"] / 100 - ((x + 1000 * KEEP) / x) ** 2 + 1) < 1e-4, "buy $1k price move = liquidity math incl. protocol fee")
+    check(imp["total_fee_pct"]["buy"] == 0.3498 and imp["protocol_fee_pct"]["sell"] == 0.05, "fees per direction reported")
     check(0.3 < r["buy_cost_pct"] < r["buy_move_pct"], "buy cost includes fee and is below the move")
     check(imp["quote_vs_math_max_diff_pct"] < 0.01, "quotes agree with the math")
-    check(imp["buy_2pct_usd"] and abs(imp["buy_2pct_usd"] - x * (math.sqrt(1.02) - 1) / 0.997) < 0.05, "+2% size")
+    check(imp["buy_2pct_usd"] and abs(imp["buy_2pct_usd"] - x * (math.sqrt(1.02) - 1) / KEEP) < 0.05, "+2% size")
+
+    check(not any("uncertain" in w for w in pf.WARNINGS), "no ordering warning when the order is known")
+    extra_rows.append({"k": "eqty", "date": str(TODAY), "sqrt_price": sqrt_eqty(1e-6), "last_swap": f"{TODAY} 05:00:00",
+                       "swaps_in_last_block": 3, "ordered": 1})
+    run(FakeNode(L, L), store)
+    check(any("uncertain" in w for w in pf.WARNINGS), "warning when swaps in the last block cannot be ordered")
+    extra_rows.clear()
 
     out = run(FakeNode(L * 2, L), store)
     check(out["impact"]["rows"][0]["buy_move_pct"] is None and out["impact"]["buy_2pct_usd"] is None

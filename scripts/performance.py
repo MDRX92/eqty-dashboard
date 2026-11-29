@@ -52,6 +52,7 @@ FULL_RANGE = (-887220, 887220)
 SIZES = [100, 500, 1000, 5000]
 PERIODS = [1, 7, 30]
 FIRST_WINDOW_DAYS = 45
+REFRESH_DAYS = 2           # closes of the last 2 days are re-queried (swaps indexed late)
 MOVE_TOLERANCE = 0.005      # quotes and liquidity math must agree within 0.5%
 WARNINGS: list[str] = []
 
@@ -65,20 +66,32 @@ def read_store() -> dict:
 
 
 def sync_closes(today: date) -> dict:
+    """Re-query the last REFRESH_DAYS days (late-indexed swaps), or backfill in weekly chunks."""
     rows = read_store()
-    start = (date.fromisoformat(max(rows)) - timedelta(days=1)) if rows else today - timedelta(days=FIRST_WINDOW_DAYS)
-    sql = (QUERIES / "12_daily_close.sql").read_text().format(
-        start=f"{start} 00:00:00", end=f"{today + timedelta(days=1)} 00:00:00")
+    end = today + timedelta(days=1)
+    if rows:
+        start = date.fromisoformat(max(rows)) - timedelta(days=REFRESH_DAYS)
+        ranges = [(start, end)]
+    else:
+        start = today - timedelta(days=FIRST_WINDOW_DAYS)
+        ranges = [(start + timedelta(days=i), min(start + timedelta(days=i + 7), end))
+                  for i in range(0, (end - start).days, 7)]
+    tmpl = (QUERIES / "12_daily_close.sql").read_text()
     got = 0
-    for r in run_query(sql):
-        d = str(r["date"])[:10]
-        k = str(r["k"])
-        if k not in ("eqty", "eth") or not r.get("sqrt_price"):
-            continue
-        row = rows.setdefault(d, {"date": d})
-        row[f"{k}_sqrt"] = repr(float(r["sqrt_price"]))
-        row[f"{k}_last"] = str(r.get("last_swap") or "")
-        got += 1
+    for s, e in ranges:
+        for r in run_query(tmpl.format(start=f"{s} 00:00:00", end=f"{e} 00:00:00")):
+            d = str(r["date"])[:10]
+            k = str(r["k"])
+            if k not in ("eqty", "eth") or not r.get("sqrt_price"):
+                continue
+            n, ordered = int(r.get("swaps_in_last_block") or 1), int(r.get("ordered") or 0)
+            if n > 1 and ordered < n:      # several swaps in the last block and their order is unknown
+                WARNINGS.append(f"performance: close of {d} ({k}) uncertain – {n} swaps in the last block, "
+                                f"transaction order known for {ordered}")
+            row = rows.setdefault(d, {"date": d})
+            row[f"{k}_sqrt"] = repr(float(r["sqrt_price"]))
+            row[f"{k}_last"] = str(r.get("last_swap") or "")
+            got += 1
     STORE.parent.mkdir(parents=True, exist_ok=True)
     with open(STORE, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
@@ -172,7 +185,12 @@ def impact(state: dict, pos: dict | None, eth_usd: float) -> dict:
         WARNINGS.append("performance: the DAO position is not the only liquidity in the main pool – "
                         "price moves not published, only quotes")
     x, y = L / sqrt_p, L * sqrt_p                 # virtual reserves (raw units): ETH, EQTY
-    keep = 1 - FEE_PIPS / 1e6
+    # total swap fee per direction = protocol fee + LP fee on the rest (v4 ProtocolFeeLibrary)
+    lp_fee = state["lp_fee"]
+    pf_buy, pf_sell = state["protocol_fee"] & 0xFFF, state["protocol_fee"] >> 12   # zeroForOne / oneForZero
+    fee_buy = pf_buy + lp_fee - pf_buy * lp_fee / 1e6
+    fee_sell = pf_sell + lp_fee - pf_sell * lp_fee / 1e6
+    keep_buy, keep_sell = 1 - fee_buy / 1e6, 1 - fee_sell / 1e6
     rows, mismatch = [], 0.0
     for usd in SIZES:
         eth_in = int(usd / eth_usd * 1e18)
@@ -185,7 +203,7 @@ def impact(state: dict, pos: dict | None, eth_usd: float) -> dict:
                "sell_receive_usd": round(out_eth / 1e18 * eth_usd, 2),
                "sell_cost_pct": round((1 - out_eth / 1e18 * eth_usd / usd) * 100, 3),
                "buy_move_pct": None, "sell_move_pct": None}
-        dx, dy = eth_in * keep, eqty_in * keep
+        dx, dy = eth_in * keep_buy, eqty_in * keep_sell
         model_eqty, model_eth = y * dx / (x + dx), x * dy / (y + dy)
         mismatch = max(mismatch, abs(out_eqty / model_eqty - 1), abs(out_eth / model_eth - 1))
         row["buy_move_pct"] = round((((x + dx) / x) ** 2 - 1) * 100, 3)
@@ -197,17 +215,19 @@ def impact(state: dict, pos: dict | None, eth_usd: float) -> dict:
     if not moves_ok:
         for r in rows:
             r["buy_move_pct"] = r["sell_move_pct"] = None
-    if state["lp_fee"] != FEE_PIPS or state["protocol_fee"]:
-        WARNINGS.append(f"performance: pool fee is {state['lp_fee']} pips, protocol fee {state['protocol_fee']}")
+    if lp_fee != FEE_PIPS:
+        WARNINGS.append(f"performance: LP fee of the main pool is {lp_fee / 1e4}% instead of 0.3%")
     return {
         "quoted_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "quoter": QUOTER,
-        "pool_fee_pct": state["lp_fee"] / 1e4,
+        "lp_fee_pct": lp_fee / 1e4,
+        "protocol_fee_pct": {"buy": pf_buy / 1e4, "sell": pf_sell / 1e4},
+        "total_fee_pct": {"buy": round(fee_buy / 1e4, 4), "sell": round(fee_sell / 1e4, 4)},
         "dao_only_liquidity": sole,
         "quote_vs_math_max_diff_pct": round(mismatch * 100, 4),
         "moves_published": moves_ok,
-        "buy_2pct_usd": round(x * (math.sqrt(1.02) - 1) / keep / 1e18 * eth_usd, 2) if moves_ok else None,
-        "sell_2pct_usd": round(y * (1 / math.sqrt(0.98) - 1) / keep / 1e18 * eqty_usd, 2) if moves_ok else None,
+        "buy_2pct_usd": round(x * (math.sqrt(1.02) - 1) / keep_buy / 1e18 * eth_usd, 2) if moves_ok else None,
+        "sell_2pct_usd": round(y * (1 / math.sqrt(0.98) - 1) / keep_sell / 1e18 * eqty_usd, 2) if moves_ok else None,
         "pool_eth": round(x / 1e18, 4), "pool_eqty": round(y / 1e18, 2),
         "rows": rows,
     }
