@@ -271,7 +271,7 @@
   </div>
   <section class="card" style="margin-top:16px">
     <h2>Price impact of one trade on Uniswap</h2>
-    <p class="note">Exact quotes from Uniswap's own Quoter contract for a single trade of this size in the main ETH/EQTY pool, taken at the last refresh (<span id="d-qtime">–</span>), including all fees (<span id="d-fee">0.3% for the liquidity provider plus Uniswap's protocol fee</span>). <b>Receive</b> = what the trade would return; <b>cost</b> = how much worse the average price is than the current price; <b>price move</b> = where the pool price ends up after the trade. This covers Uniswap only: Gate.io, where most EQTY trading happens, has its own order book that is not included here. Not a live quote &ndash; prices change with every trade.</p>
+    <p class="note">Exact quotes from Uniswap's own Quoter contract for a single trade of this size in the main ETH/EQTY pool, taken at the last refresh (<span id="d-qtime">–</span>), including all fees (<span id="d-fee">0.3% for the liquidity provider plus Uniswap's protocol fee</span>). <b>Receive</b> = what the trade would return; <b>cost</b> = how much worse the average price is than the current price; <b>price move</b> = where the pool price ends up after the trade. This covers Uniswap only: Gate.io, where most EQTY trading happens, has its own order book (measured separately below). Not a live quote &ndash; prices change with every trade.</p>
     <div class="scroll"><table>
       <thead><tr><th>Trade size</th><th class="num">Buy: you receive</th><th class="num">Buy: cost</th><th class="num">Buy: price move</th><th class="num">Sell: you receive</th><th class="num">Sell: cost</th><th class="num">Sell: price move</th></tr></thead>
       <tbody id="d-impact"></tbody>
@@ -279,6 +279,22 @@
     <p class="note" id="d-impact-note"></p>
   </section>
   </div>
+  <section class="card" id="gd-block" style="display:none;margin-top:16px">
+    <h2>Order book on Gate.io (measured)</h2>
+    <p class="note">Snapshot of Gate.io's public EQTY/USDT order book (top 100 orders per side), taken 4 times a day; latest <span id="gd-time">–</span>. Unlike a Uniswap pool, an order book changes all the time: market-making bots, including the EQTY DAO's own bot, place and move orders. So one snapshot is a fact at that moment only, and the median of the last 7 days is shown next to it. Amounts in USDT; Gate's trading fee is not included.</p>
+    <div class="kpis" id="gd-kpis"></div>
+    <h3 style="margin-top:14px">Orders near the price</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Within</th><th class="num">Room to sell: buy orders below the price</th><th class="num">7-day median</th><th class="num">Room to buy: sell orders above the price</th><th class="num">7-day median</th></tr></thead>
+      <tbody id="gd-bands"></tbody>
+    </table></div>
+    <h3 style="margin-top:14px">One trade against the latest snapshot</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Trade size</th><th class="num">Buy: you receive</th><th class="num">Buy: cost</th><th class="num">Buy: price after</th><th class="num">Sell: you receive</th><th class="num">Sell: cost</th><th class="num">Sell: price after</th></tr></thead>
+      <tbody id="gd-trades"></tbody>
+    </table></div>
+    <p class="note">The trade walks through the orders of the snapshot, from the best price outwards, and stops at 50% from the mid price; orders further away (some sit at almost zero) are ignored. <b>Price after</b> = the price of the last order the trade reaches. Uniswap and Gate.io are shown separately; how a trade split across both venues would turn out is not calculated.</p>
+  </section>
 
   <h3>Holders</h3>
   <p class="sectext">Growth and retention of holder wallets since launch (30 Aug 2025). Each holder is a wallet, not a person. A steady upward line suggests growing adoption; spikes in exits can signal sell-offs or wallet consolidation.</p>
@@ -440,6 +456,7 @@
         <tr><td>Transfers, holders, distribution, whales, Uniswap swaps, wallet types</td><td>Base blockchain via the Coinbase CDP SQL API (EQTY <code>Transfer</code> events, Uniswap v4 <code>Swap</code> and <code>ModifyLiquidity</code> events)</td><td>The section keeps the previous day's data and a red banner says which part failed</td></tr>
         <tr><td>EQTY price (USD/EUR), 24h change in the Market block</td><td>GeckoTerminal (main pool), EUR via CoinGecko; price chart = volume-weighted average of the actual swaps per day</td><td>Last stored price</td></tr>
         <tr><td>Price performance (previous close, 7 and 30 days)</td><td>On-chain: closing price per UTC day = pool price after the last swap (main ETH/EQTY pool × Uniswap WETH/USDC pool); current price = live pool price via a public Base node</td><td>Current price = last close</td></tr>
+        <tr><td>Gate.io order book (spread, depth, one trade)</td><td>Gate.io public API, order book snapshot (top 100 orders per side) 4 times a day</td><td>Previous snapshot</td></tr>
         <tr><td>Price impact on Uniswap</td><td>Quotes from Uniswap's V4 Quoter contract via a public Base node; price moves from the pool's liquidity, checked on-chain</td><td>Not shown for that refresh</td></tr>
         <tr><td>ETH/USD per day</td><td>Daily average of the Uniswap v3 WETH/USDC 0.05% pool on Base</td><td>Nearest earlier day</td></tr>
         <tr><td>Gate.io trades and daily volume</td><td>Gate.io public API (EQTY/USDT)</td><td>Previous data; a warning if a gap could appear</td></tr>
@@ -458,7 +475,8 @@
     <p><b>Large transfers (whale tracker).</b> Wallet-to-wallet transfers of at least 0.25% of total supply or worth $10k+ at that day's price; swaps, liquidity moves, mints and burns are excluded. "Most active senders" uses 0.5% of supply or $10k. Percentages use today's total supply (stable since the last mint in Oct 2025).</p>
     <p><b>Traders.</b> The leaderboard and latest trades use the wallet that sent the swap transaction. Wallets with at least 50 trades in 30 days or 150 in 90 days get the estimated label "Automated trader". Gate.io trades are anonymous and are not in the leaderboard.</p>
     <p><b>Price performance.</b> Compares the current price with the closing price of the UTC day 1, 7 and 30 days before the refresh date, in USD and in ETH. The closing price is exact, not an average: the pool price right after the last swap of that day (a day without swaps keeps the previous close). EQTY in ETH comes from the main pool; ETH/USD from the Uniswap WETH/USDC 0.05% pool on Base, also at its last swap. The dates are fixed when the data is refreshed. The 24h change in the Market block comes from GeckoTerminal and covers a rolling 24 hours, so it can differ.</p>
-    <p><b>Price impact on Uniswap.</b> "You receive" and "cost" are exact quotes from Uniswap's own V4 Quoter contract (a read-only call, nothing is traded) for one trade in the main ETH/EQTY pool at refresh time, including all fees: 0.3% for the liquidity provider (the DAO) plus Uniswap's protocol fee, which Uniswap keeps. The price move and the ±2% trade sizes follow from the pool's liquidity. That is only exact while the DAO's full-range position is the only liquidity in the pool, so this is checked on-chain at every refresh and compared with the quotes; if either check fails, the price moves are not shown. Gate.io's order book is not included, so this is not the depth of the whole EQTY market.</p>
+    <p><b>Price impact on Uniswap.</b> "You receive" and "cost" are exact quotes from Uniswap's own V4 Quoter contract (a read-only call, nothing is traded) for one trade in the main ETH/EQTY pool at refresh time, including all fees: 0.3% for the liquidity provider (the DAO) plus Uniswap's protocol fee, which Uniswap keeps. The price move and the ±2% trade sizes follow from the pool's liquidity. That is only exact while the DAO's full-range position is the only liquidity in the pool, so this is checked on-chain at every refresh and compared with the quotes; if either check fails, the price moves are not shown. Gate.io's order book is measured separately, so this is not the depth of the whole EQTY market.</p>
+    <p><b>Gate.io order book.</b> Four times a day the public EQTY/USDT order book (top 100 orders per side) is saved. Spread = best sell order / best buy order − 1. "Room to sell" = the USDT value of all buy orders between the mid price and the given percentage below it; "room to buy" = sell orders up to that percentage above it. If the 100 orders don't reach that far, the value is marked as a minimum (≥). "One trade" walks a buy or sell through the latest snapshot's orders up to 50% from the mid price, without Gate's trading fee. Market makers – including the EQTY DAO's own bot – change their orders constantly, so the 7-day median of all snapshots is shown next to the latest one.</p>
     <p><b>DAO liquidity.</b> Deposit = the on-chain transfers into the pool on 10 Oct 2025, valued at that day's prices. Position and fees are read on-chain; fees are paid in ETH (from buys) and EQTY (from sells) and have not been collected. Impermanent loss = position value minus the value of simply holding the deposited tokens. All current figures use one price basis: the latest ETH/USD and the pool's own EQTY/ETH price. The day-by-day fee build-up is reconstructed from the swaps and calibrated to the on-chain total.</p>
 
     <h4 style="margin:16px 0 6px">Refresh and checks</h4>
@@ -469,7 +487,7 @@
       <li>Wallets are not people: exchanges pool many customers, and one person can use several wallets.</li>
       <li>Gate.io trades are anonymous and include the exchange's market-making bots; Gate only shares individual trades for about 30 days, so the buy/sell split starts when we began storing them. CoinSpot and other exchanges are not included.</li>
       <li>Estimated (≈) labels are based on behaviour and may be wrong; corrections are welcome.</li>
-      <li>Price impact covers Uniswap only (not Gate.io's order book) and is a quote from the last refresh, not a live quote.</li>
+      <li>Price impact on Uniswap and the Gate.io order book are snapshots from the last refresh, not live quotes, and are shown per venue; a trade split across both venues is not calculated.</li>
     </ul>
   </details>
 
@@ -766,8 +784,8 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
 }
 
 (async () => {
-  const [supply, holders, daily, growth, life, monthly, market, whales, dist, gate, lp, perf] = await Promise.all(
-    ["supply", "top_holders", "daily_transfers", "holder_growth", "holder_metrics", "monthly_volume", "market", "whales", "holder_distribution", "gate", "lp", "performance"].map(get));
+  const [supply, holders, daily, growth, life, monthly, market, whales, dist, gate, lp, perf, gd] = await Promise.all(
+    ["supply", "top_holders", "daily_transfers", "holder_growth", "holder_metrics", "monthly_volume", "market", "whales", "holder_distribution", "gate", "lp", "performance", "gate_depth"].map(get));
 
   const lab = await get("labels");
   LABELS = (lab && lab.labels) || {};
@@ -1171,6 +1189,28 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
       (String(k.now_source || "").startsWith("on-chain") ? "and fees are read on-chain from the Uniswap v4 position" : (k.now_source === "live pool reserves" ? "are the live pool reserves" : "are modelled from on-chain liquidity and daily prices")) +
       ". Position, fees and the HODL comparison all use the same prices: " +
       (String(k.now_source || "").startsWith("on-chain") ? "the latest ETH/USD and the pool's own EQTY/ETH price" : "the latest daily ETH and EQTY prices") + ". This section refreshes daily.";
+  }
+
+  // Gate.io order book (measured snapshots) – gate_depth.json
+  if (gd && gd.latest && gd.trades) {
+    const L = gd.latest, M = gd.median_7d || {};
+    const usd = v => v == null ? "–" : "$" + fmt(v, v < 10 ? 2 : 0);
+    const ge = (side, b) => (L[`${side}_${b}_full`] === 0 ? "≥ " : "") + usd(L[`${side}_${b}`]);
+    const ts = String(gd.updated_at || "");
+    $("gd-time").textContent = `${ts.slice(0, 10)} ${ts.slice(11, 16)} UTC` + (M.snapshots ? `; 7-day median over ${M.snapshots} snapshot${M.snapshots === 1 ? "" : "s"}` : "");
+    $("gd-kpis").innerHTML = [
+      ["Spread", fmt(L.spread_pct, 2) + "%", M.spread_pct != null ? `7-day median ${fmt(M.spread_pct, 2)}%` : ""],
+      ["Room to sell within −2%", ge("bid", 2), M.bid_2 != null ? `7-day median ${usd(M.bid_2)}` : ""],
+      ["Room to buy within +2%", ge("ask", 2), M.ask_2 != null ? `7-day median ${usd(M.ask_2)}` : ""],
+      ["Within ±10%: sell / buy", `${ge("bid", 10)} / ${ge("ask", 10)}`, M.bid_10 != null ? `7-day median ${usd(M.bid_10)} / ${usd(M.ask_10)}` : ""],
+    ].map(([l, v, d]) => `<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="delta">${d}</div></div>`).join("");
+    $("gd-bands").innerHTML = [1, 2, 5, 10].map(b => `<tr><td>±${b}%</td><td class="num">${ge("bid", b)}</td><td class="num">${usd(M["bid_" + b])}</td><td class="num">${ge("ask", b)}</td><td class="num">${usd(M["ask_" + b])}</td></tr>`).join("");
+    const mv = v => v == null ? "–" : `<span class="${v >= 0 ? "pos" : "neg"}">${v > 0 ? "+" : ""}${fmt(v, 1)}%</span>`;
+    const part = (done, filled, html) => done ? html : `only ${usd(filled)} fillable within 50%`;
+    $("gd-trades").innerHTML = gd.trades.map(r => `<tr><td>$${fmt(r.usd)}</td>
+      <td class="num">${part(r.buy_complete, r.buy_filled_usd, compact(r.buy_receive_eqty) + " EQTY")}</td><td class="num">${r.buy_complete ? fmt(r.buy_cost_pct, 1) + "%" : "–"}</td><td class="num">${r.buy_complete ? mv(r.buy_move_pct) : "–"}</td>
+      <td class="num">${part(r.sell_complete, r.sell_filled_usd, "$" + fmt(r.sell_receive_usd, 2))}</td><td class="num">${r.sell_complete ? fmt(r.sell_cost_pct, 1) + "%" : "–"}</td><td class="num">${r.sell_complete ? mv(r.sell_move_pct) : "–"}</td></tr>`).join("");
+    $("gd-block").style.display = "";
   }
 
   [holders, market, whales].forEach(d => d && scanLabels(d));

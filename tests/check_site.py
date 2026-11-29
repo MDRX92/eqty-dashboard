@@ -104,12 +104,21 @@ if perf:
 for name in ("holder_growth", "holder_metrics", "daily_transfers", "monthly_volume", "whales", "labels", "meta"):
     load(name)
 load("gate", required=False)
+gd = load("gate_depth", required=False)
+if gd:
+    lt = gd.get("latest") or {}
+    check(num(lt.get("mid")) and 1e-7 < lt["mid"] < 1, f"gate_depth: mid implausible ({lt.get('mid')})")
+    check(num(lt.get("spread_pct")) and 0 <= lt["spread_pct"] < 100, f"gate_depth: spread implausible ({lt.get('spread_pct')})")
+    for key in ("bid_2", "ask_2", "bid_10", "ask_10"):
+        check(num(lt.get(key)) and lt[key] >= 0, f"gate_depth: {key} not numeric")
+    check(len(gd.get("trades") or []) == 4, "gate_depth: expected 4 trade sizes")
 load("holder_distribution", required=False)
 
 # JavaScript: syntax + render smoke test
 node = "node"
 # the price performance block only renders when performance.json exists (it is optional)
 perf_ids = ["d-ch1", "d-ch7", "d-ch30", "d-impact", "d-asof"] if perf else []
+perf_ids += ["gd-kpis", "gd-bands", "gd-trades"] if gd else []
 pages = [(SITE / "index.html", ["k-supply", "k-holders", "k-top50", "m-price", "m-fdv", "lp-kpis", *perf_ids]),
          (SITE / "mini" / "index.html", [])]
 for page, required in pages:
