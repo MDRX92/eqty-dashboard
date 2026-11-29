@@ -1,0 +1,10 @@
+{
+ "_readme": "Fee counters of the DAO position (NFT #367456) as last set by its deposit on 2025-10-10 (the position was never modified afterwards). Total fees earned = liquidity x (feeGrowthInside now - these values) / 2^128, also after fees are collected. Only valid while the liquidity is unchanged. Read on-chain via StateView.getPositionInfo; do not edit.",
+ "token_id": 367456,
+ "liquidity": "5430071214513015627492",
+ "fee_growth_inside0_last_x128": "12724181752973241267688722233581",
+ "fee_growth_inside1_last_x128": "8024678671060112922902911463542042567",
+ "read_at_block": 63742529,
+ "read_at": "2026-11-29T07:54:41Z",
+ "check": "at that block: uncollected fees 1.213922 ETH + 1001794.28 EQTY; position liquidity = pool liquidity"
+}

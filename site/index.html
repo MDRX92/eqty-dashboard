@@ -477,7 +477,7 @@
     <p><b>Price performance.</b> Compares the current price with the closing price of the UTC day 1, 7 and 30 days before the refresh date, in USD and in ETH. The closing price is exact, not an average: the pool price right after the last swap of that day (a day without swaps keeps the previous close). EQTY in ETH comes from the main pool; ETH/USD from the Uniswap WETH/USDC 0.05% pool on Base, also at its last swap. The dates are fixed when the data is refreshed. The 24h change in the Market block comes from GeckoTerminal and covers a rolling 24 hours, so it can differ.</p>
     <p><b>Price impact on Uniswap.</b> "You receive" and "cost" are exact quotes from Uniswap's own V4 Quoter contract (a read-only call, nothing is traded) for one trade in the main ETH/EQTY pool at refresh time, including all fees: 0.3% for the liquidity provider (the DAO) plus Uniswap's protocol fee, which Uniswap keeps. The price move and the ±2% trade sizes follow from the pool's liquidity. That is only exact while the DAO's full-range position is the only liquidity in the pool, so this is checked on-chain at every refresh and compared with the quotes; if either check fails, the price moves are not shown. Gate.io's order book is measured separately, so this is not the depth of the whole EQTY market.</p>
     <p><b>Gate.io order book.</b> Four times a day the public EQTY/USDT order book (top 100 orders per side) is saved. Spread = best sell order / best buy order − 1. "Room to sell" = the USDT value of all buy orders between the mid price and the given percentage below it; "room to buy" = sell orders up to that percentage above it. If the 100 orders don't reach that far, the value is marked as a minimum (≥). "One trade" walks a buy or sell through the latest snapshot's orders up to 50% from the mid price, without Gate's trading fee. Market makers – including the EQTY DAO's own bot – change their orders constantly, so the 7-day median of all snapshots is shown next to the latest one.</p>
-    <p><b>DAO liquidity.</b> Deposit = the on-chain transfers into the pool on 10 Oct 2025, valued at that day's prices. Position and fees are read on-chain; fees are paid in ETH (from buys) and EQTY (from sells) and have not been collected. Impermanent loss = position value minus the value of simply holding the deposited tokens. All current figures use one price basis: the latest ETH/USD and the pool's own EQTY/ETH price. The day-by-day fee build-up is reconstructed from the swaps and calibrated to the on-chain total.</p>
+    <p><b>DAO liquidity.</b> Deposit = the on-chain transfers into the pool on 10 Oct 2025, valued at that day's prices. Position and fees are read on-chain. Fees = everything the position earned since the deposit, collected or not: Uniswap's fee counter now minus its value right after the deposit, times the position's liquidity (exact; also correct after the DAO collects fees). Fees are paid in ETH (from buys) and EQTY (from sells). If the DAO adds or removes liquidity, the fee and HODL figures are paused until they are recalculated on the new basis. Impermanent loss = position value minus the value of simply holding the deposited tokens. All current figures use one price basis: the latest ETH/USD and the pool's own EQTY/ETH price. The day-by-day fee build-up is reconstructed from the swaps and calibrated to the on-chain total.</p>
 
     <h4 style="margin:16px 0 6px">Refresh and checks</h4>
     <p>Data refreshes once a day by an automated job (scheduled at 05:17 UTC; GitHub often starts it a few hours later). Before anything is published, automated checks verify the data files and the page; if a check fails, the previous version stays online. A red banner appears when data is more than 36 hours old or a part of the refresh failed.</p>
@@ -1132,15 +1132,23 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
     $("depth-block").style.display = "";
   }
 
-  if (lp && lp.kpis && lp.series && lp.series.length) {
+  if (lp && lp.kpis && lp.kpis.fees_status === "paused") {
+    const k = lp.kpis;
+    $("lp-kpis").innerHTML = `<div class="card kpi"><div class="label">Liquidity provided (now)</div><div class="value">$${fmt(k.position_value_usd)}</div><div class="delta">the DAO's live liquidity in the pool</div></div>`;
+    $("lp-headline").innerHTML = "The DAO changed the amount of liquidity in its position. Fees and the comparison with simply holding are paused until the figures are recalculated on the new basis; the current value above is read on-chain.";
+  } else if (lp && lp.kpis && lp.series && lp.series.length) {
     const k = { ...lp.kpis }, S = lp.series;
     if (k.fees_usd == null) Object.assign(k, { fees_usd: k.fees_est_usd, fees_eth: null, fees_eqty: null });   // older lp.json
     const onchainFees = String(k.fees_source || "").startsWith("on-chain");
+    const collected = k.fees_collected_eth > 0 || k.fees_collected_eqty > 0;
+    const feeNote = String(k.fees_source || "").includes("since deposit")
+      ? (collected ? `read on-chain; ${fmt(k.fees_collected_eth, 2)} ETH + ${compact(k.fees_collected_eqty)} EQTY already collected` : "read on-chain, not yet collected")
+      : (onchainFees ? "read on-chain, not yet collected" : "model");
     const Fees = onchainFees ? "Fees" : "Estimated fees";
     $("lp-kpis").innerHTML = [
       ["Liquidity provided (now)", "$" + fmt(k.position_value_usd), "the DAO's live liquidity in the pool", ""],
       [onchainFees ? "Fees earned" : "Estimated fees", "$" + fmt(k.fees_usd),
-        (k.fees_eth != null ? `${fmt(k.fees_eth, 2)} ETH + ${compact(k.fees_eqty)} EQTY · ` : "") + (onchainFees ? "read on-chain, not yet collected" : "model"), ""],
+        (k.fees_eth != null ? `${fmt(k.fees_eth, 2)} ETH + ${compact(k.fees_eqty)} EQTY · ` : "") + feeNote, ""],
       [onchainFees ? "Fees minus impermanent loss" : "Est. fees minus impermanent loss", (k.net_vs_hodl_usd >= 0 ? "+$" : "-$") + fmt(Math.abs(k.net_vs_hodl_usd)), "providing liquidity vs. simply holding", ""],
     ].map(([l, v, d, cls]) => `<div class="card kpi"><div class="label">${l}</div><div class="value ${cls}">${v}</div><div class="delta">${d}</div></div>`).join("");
     // All comparisons are generated from the figures; "about even" when the gap is small.
@@ -1161,7 +1169,7 @@ function rangeCtl(host, n, presets, draw, minGap = 2) {
       even: Fees + " and impermanent loss are about equal, so position + fees sits close to the HODL line.",
       below: Fees + " are smaller than the impermanent loss, so position + fees sits below the HODL line.",
     }[lpOut] + (onchainFees
-      ? ` Fees are read on-chain from the DAO's position (NFT #${k.position_nft}); they have not been collected yet. They are paid in ETH and EQTY and valued at today's prices; at the prices when the trades happened they were worth about $${fmt(k.fees_hist_usd)}, but ETH and EQTY have fallen since.`
+      ? ` Fees are read on-chain from the DAO's position (NFT #${k.position_nft}): everything it earned since the deposit${collected ? `, of which ${fmt(k.fees_collected_eth, 2)} ETH + ${compact(k.fees_collected_eqty)} EQTY has been collected (collected fees count as earned; what the DAO did with them afterwards is not part of this comparison)` : "; nothing has been collected yet"}. They are paid in ETH and EQTY and valued at today's prices; at the prices when the trades happened they were worth about $${fmt(k.fees_hist_usd)}, but ETH and EQTY have fallen since.`
       : " Fees are a model estimate (Uniswap main-pool swaps only, not Gate.io); the on-chain read was unavailable in the last refresh.");
     if (onchainFees && k.fees_model_eth && k.fees_model_eqty) {
       const dev = Math.max(Math.abs(k.fees_model_eth / k.fees_eth - 1), Math.abs(k.fees_model_eqty / k.fees_eqty - 1));

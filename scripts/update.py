@@ -113,6 +113,11 @@ def main() -> int:
     except Exception:
         pass
     try:
+        import lp as _lp
+        warnings = (_lp.WARNINGS + warnings)[:20]
+    except Exception:
+        pass
+    try:
         import performance as _performance
         warnings = (_performance.WARNINGS + warnings)[:20]
     except Exception:

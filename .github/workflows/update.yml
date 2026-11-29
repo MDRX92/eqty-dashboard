@@ -46,6 +46,7 @@ jobs:
         run: |
           python tests/test_gate.py
           python tests/test_performance.py
+          python tests/test_lp_fees.py
           python tests/check_site.py
 
       - name: Commit data

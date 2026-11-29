@@ -47,6 +47,12 @@ STATE_VIEW = "0xa3c0c9b65bad0b08107aa264b0f3db444b867a71"
 TOKEN_ID = 367456
 RPCS = ["https://mainnet.base.org", "https://base-rpc.publicnode.com"]
 FIELDS = ["ts", "lp", "liq", "tick_lower", "tick_upper", "tx", "li"]
+# Fee counters right after the deposit (see the file). Total fees earned since the deposit =
+# L x (feeGrowthInside now - baseline) / 2^128: stays correct after fees are collected.
+BASELINE = DATA / "lp_fee_baseline.json"
+STATE = DATA / "lp_state.csv"
+STATE_FIELDS = ["date", "liquidity", "fgi0_last", "fgi1_last", "fgi0_now", "fgi1_now", "owner"]
+WARNINGS: list[str] = []
 
 MODLIQ = """
 SELECT block_timestamp AS ts, transaction_from AS lp,
@@ -205,10 +211,53 @@ def onchain_position(tick_lower, tick_upper):
             a0, a1 = amounts(float(L), P, 1.0001 ** tick_lower, 1.0001 ** tick_upper)
             owner = "0x" + format(out["owner"][0], "040x")
             return {"L": L, "P": P, "eth": a0 / 1e18, "eqty": a1 / 1e18,
-                    "fee_eth": fee0 / 1e18, "fee_eqty": fee1 / 1e18, "owner": owner, "rpc": url}
+                    "fee_eth": fee0 / 1e18, "fee_eqty": fee1 / 1e18, "owner": owner, "rpc": url,
+                    "fgi_last": (f0_last, f1_last), "fgi_now": (f0_now, f1_now)}
         except Exception as exc:
             print(f"[lp] on-chain read via {url} failed: {exc}", file=sys.stderr)
     return None
+
+
+def fee_totals(oc, today_iso):
+    """Fees earned since the deposit (collected + uncollected), exact from Uniswap's fee counters.
+
+    Returns {"status": "ok", total/collected/uncollected in tokens} or {"status": "paused", reason}
+    when the position's liquidity changed (then the deposit-vs-HODL comparison needs a new basis).
+    Also stores one state row per day in data/lp_state.csv and warns when fees were collected.
+    """
+    base = json.loads(BASELINE.read_text())
+    L, (l0, l1), (n0, n1) = int(oc["L"]), oc["fgi_last"], oc["fgi_now"]
+    rows = []
+    if STATE.exists():
+        with open(STATE, newline="") as f:
+            rows = [r for r in csv.DictReader(f) if r["date"] != today_iso]
+    prev = rows[-1] if rows else None
+    rows.append({"date": today_iso, "liquidity": L, "fgi0_last": l0, "fgi1_last": l1,
+                 "fgi0_now": n0, "fgi1_now": n1, "owner": oc["owner"]})
+    with open(STATE, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=STATE_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+
+    if L != int(base["liquidity"]):
+        WARNINGS.append(f"lp: liquidity of position #{TOKEN_ID} changed ({base['liquidity']} -> {L}); "
+                        f"fee totals and the HODL comparison are paused until the deposit basis is updated")
+        return {"status": "paused", "reason": "liquidity changed"}
+    mod, q128 = 1 << 256, 1 << 128
+    b0, b1 = int(base["fee_growth_inside0_last_x128"]), int(base["fee_growth_inside1_last_x128"])
+    tot0 = L * ((n0 - b0) % mod) // q128
+    tot1 = L * ((n1 - b1) % mod) // q128
+    unc0 = L * ((n0 - l0) % mod) // q128
+    unc1 = L * ((n1 - l1) % mod) // q128
+    col0, col1 = tot0 - unc0, tot1 - unc1
+    if prev and (int(prev["fgi0_last"]), int(prev["fgi1_last"])) != (l0, l1):
+        d0 = L * ((l0 - int(prev["fgi0_last"])) % mod) // q128
+        d1 = L * ((l1 - int(prev["fgi1_last"])) % mod) // q128
+        WARNINGS.append(f"lp: fees collected between {prev['date']} and {today_iso}: "
+                        f"{d0 / 1e18:.4f} ETH + {d1 / 1e18:,.0f} EQTY")
+    return {"status": "ok", "total_eth": tot0 / 1e18, "total_eqty": tot1 / 1e18,
+            "collected_eth": col0 / 1e18, "collected_eqty": col1 / 1e18,
+            "uncollected_eth": unc0 / 1e18, "uncollected_eqty": unc1 / 1e18}
 
 
 def compute(events):
@@ -304,11 +353,22 @@ def compute(events):
     oc = onchain_position(tlo, thi)
     if oc and oc["owner"].lower() != POSITION:
         print(f"[lp] WARNING position NFT #{TOKEN_ID} now owned by {oc['owner']}", file=sys.stderr)
+        WARNINGS.append(f"lp: position NFT #{TOKEN_ID} is now owned by {oc['owner']}, not the DAO wallet")
+    ft = None
+    if oc:
+        try:
+            ft = fee_totals(oc, today.isoformat())
+        except Exception as exc:          # never lose the LP section over this; fall back to uncollected
+            print(f"[lp] fee totals failed: {exc}", file=sys.stderr)
+            WARNINGS.append("lp: total fees since deposit unavailable – showing uncollected fees only")
     if oc and et_now:
         eq_now = et_now / oc["P"]
         now_eth, now_eqty = oc["eth"], oc["eqty"]
         now_src = "on-chain (Uniswap v4 position)"
-        fee_eth, fee_eqty, fees_src = oc["fee_eth"], oc["fee_eqty"], "on-chain (uncollected)"
+        if ft and ft["status"] == "ok":
+            fee_eth, fee_eqty, fees_src = ft["total_eth"], ft["total_eqty"], "on-chain (earned since deposit)"
+        else:
+            fee_eth, fee_eqty, fees_src = oc["fee_eth"], oc["fee_eqty"], "on-chain (uncollected)"
     else:
         live = live_reserves()
         if live:
@@ -347,6 +407,11 @@ def compute(events):
         "fees_model_eth": round(cum_eth, 4), "fees_model_eqty": round(cum_eqty, 0),
         "eth_usd": round(et_now, 2) if et_now else None, "eqty_usd": eq_now,
         "position_nft": TOKEN_ID,
+        "fees_status": (ft or {}).get("status", "model"),
+        "fees_collected_eth": round(ft["collected_eth"], 4) if ft and ft["status"] == "ok" else None,
+        "fees_collected_eqty": round(ft["collected_eqty"], 0) if ft and ft["status"] == "ok" else None,
+        "fees_uncollected_eth": round(ft["uncollected_eth"], 4) if ft and ft["status"] == "ok" else None,
+        "fees_uncollected_eqty": round(ft["uncollected_eqty"], 0) if ft and ft["status"] == "ok" else None,
         "net_vs_deposit_usd": round(pos_val + fees_now - deposit_usd, 2),
         "net_vs_hodl_usd": round(pos_val + fees_now - hodl_now, 2),
         "return_pct": round((pos_val + fees_now - deposit_usd) / deposit_usd * 100, 1) if deposit_usd else None,
