@@ -33,7 +33,7 @@ fin AS (
 txi AS (
     SELECT transaction_hash AS tx, transaction_index AS ti
     FROM base.transactions
-    WHERE block_timestamp >= '{start}' AND block_timestamp < '{end}'
+    WHERE `timestamp` >= toDateTime('{start}') - INTERVAL 1 DAY AND `timestamp` < toDateTime('{end}') + INTERVAL 1 DAY  -- margin: column is in server time
       AND block_number IN (SELECT bn FROM fin)
       AND transaction_hash IN (SELECT tx FROM fin)
 )
