@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-11-29T14:15:41+00:00",
+ "updated_at": "2026-11-30T16:55:04+00:00",
  "kpis": {
-  "large_30d": 4,
-  "large_30d_eqty": 5408567.64,
+  "large_30d": 3,
+  "large_30d_eqty": 3348567.64,
   "large_all": 122,
   "largest_30d": {
-   "time": "2026-10-31T22:29:29.000Z",
-   "tx_hash": "0x6b8ca1708dd73dc766158de0c76efaa7d8d683ff5246c0887550b2b3e745eb4d",
-   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
+   "time": "2026-11-10T16:20:23.000Z",
+   "tx_hash": "0x0102716d3f018b11682e70fcd340a4b69801760d7ed55c603db90e2252dfaa66",
+   "sender": "0x3782ee596b94538c0a17926488e52098d15f51d3",
    "sender_label": "",
-   "recipient": "0x08843960ebb5780f605645ba4fe00dd926a1ca0e",
+   "recipient": "0x7f15700f3ac0d5f7c445b99c5f8546d0f0552d3e",
    "recipient_label": "",
-   "eqty": 2060000.0,
-   "pct_supply": 0.708,
-   "usd": 3206.97
+   "eqty": 1234624.0,
+   "pct_supply": 0.424,
+   "usd": 1561.49
   },
   "threshold_eqty": 727612.0
  },
@@ -1433,7 +1433,7 @@
   "usd_min": 10000
  },
  "coverage": {
-  "candidates": 810,
+  "candidates": 813,
   "limit": 5000,
   "truncated": false
  }
