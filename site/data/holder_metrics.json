@@ -1,28 +1,28 @@
 {
- "updated_at": "2026-12-01T23:52:10+00:00",
+ "updated_at": "2026-12-03T05:00:37+00:00",
  "rows": [
   {
    "cohort_year": 2026,
    "lifecycle_status": "1. Active (0-30d)",
-   "total_token_balance": 45742784.65,
-   "unique_holders": 46
+   "total_token_balance": 45972905.66,
+   "unique_holders": 50
   },
   {
    "cohort_year": 2026,
    "lifecycle_status": "2. Steady (30-90d)",
-   "total_token_balance": 28149953.48,
-   "unique_holders": 60
+   "total_token_balance": 28147437.98,
+   "unique_holders": 59
   },
   {
    "cohort_year": 2026,
    "lifecycle_status": "3. Inactive (90d-1yr)",
-   "total_token_balance": 8902616.36,
-   "unique_holders": 231
+   "total_token_balance": 8902585.96,
+   "unique_holders": 230
   },
   {
    "cohort_year": 2025,
    "lifecycle_status": "1. Active (0-30d)",
-   "total_token_balance": 90135108.86,
+   "total_token_balance": 89907533.74,
    "unique_holders": 11
   },
   {
