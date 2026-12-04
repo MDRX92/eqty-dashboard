@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T05:57:31+00:00",
+ "updated_at": "2026-12-04T10:52:47+00:00",
  "rows": [
   {
    "date": "2026-12-04",
-   "total_transfers": 19,
-   "total_volume_tokens": 337236.57
+   "total_transfers": 31,
+   "total_volume_tokens": 645033.82
   },
   {
    "date": "2026-12-03",

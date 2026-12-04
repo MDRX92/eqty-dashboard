@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T05:57:31+00:00",
+ "updated_at": "2026-12-04T10:52:47+00:00",
  "rows": [
   {
    "band": 1,
@@ -10,31 +10,31 @@
   {
    "band": 2,
    "band_label": "1k - 10k",
-   "total_eqty": 1566388.24,
-   "wallets": 359
+   "total_eqty": 1571847.25,
+   "wallets": 360
   },
   {
    "band": 3,
    "band_label": "10k - 100k",
-   "total_eqty": 19024768.6,
+   "total_eqty": 19022094.52,
    "wallets": 505
   },
   {
    "band": 4,
    "band_label": "100k - 1M",
-   "total_eqty": 58112382.32,
+   "total_eqty": 58145689.73,
    "wallets": 204
   },
   {
    "band": 5,
    "band_label": "1M - 10M",
-   "total_eqty": 83763480.64,
+   "total_eqty": 83835000.87,
    "wallets": 38
   },
   {
    "band": 6,
    "band_label": "10M+",
-   "total_eqty": 128513958.69,
+   "total_eqty": 128406346.13,
    "wallets": 4
   }
  ]
