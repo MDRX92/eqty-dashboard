@@ -1,10 +1,15 @@
 {
- "updated_at": "2026-12-05T13:40:43+00:00",
+ "updated_at": "2026-12-06T13:52:49+00:00",
  "rows": [
   {
+   "date": "2026-12-06",
+   "total_transfers": 23,
+   "total_volume_tokens": 859258.97
+  },
+  {
    "date": "2026-12-05",
-   "total_transfers": 34,
-   "total_volume_tokens": 2199814.95
+   "total_transfers": 60,
+   "total_volume_tokens": 2837408.93
   },
   {
    "date": "2026-12-04",
@@ -145,11 +150,6 @@
    "date": "2026-11-07",
    "total_transfers": 3,
    "total_volume_tokens": 69152.9
-  },
-  {
-   "date": "2026-11-06",
-   "total_transfers": 19,
-   "total_volume_tokens": 1193971.26
   }
  ]
 }
