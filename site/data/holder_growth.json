@@ -1,2483 +1,2489 @@
 {
- "updated_at": "2026-12-08T15:50:44+00:00",
+ "updated_at": "2026-12-09T18:19:32+00:00",
  "rows": [
   {
-   "date": "2026-12-08",
-   "exited_holders": 3,
+   "date": "2026-12-09",
+   "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1413
+   "total_holders": 1418
+  },
+  {
+   "date": "2026-12-08",
+   "exited_holders": 4,
+   "new_holders": 1,
+   "total_holders": 1417
   },
   {
    "date": "2026-12-07",
-   "exited_holders": 6,
+   "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1415
+   "total_holders": 1420
   },
   {
    "date": "2026-12-06",
    "exited_holders": 1,
-   "new_holders": 5,
-   "total_holders": 1418
+   "new_holders": 4,
+   "total_holders": 1422
   },
   {
    "date": "2026-12-05",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1414
+   "total_holders": 1419
   },
   {
    "date": "2026-12-04",
    "exited_holders": 2,
    "new_holders": 6,
-   "total_holders": 1416
+   "total_holders": 1421
   },
   {
    "date": "2026-12-03",
    "exited_holders": 13,
    "new_holders": 1,
-   "total_holders": 1412
+   "total_holders": 1417
   },
   {
    "date": "2026-12-02",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1424
+   "total_holders": 1429
   },
   {
    "date": "2026-12-01",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1421
+   "total_holders": 1426
   },
   {
    "date": "2026-11-30",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1421
+   "total_holders": 1426
   },
   {
    "date": "2026-11-29",
    "exited_holders": 4,
    "new_holders": 11,
-   "total_holders": 1422
+   "total_holders": 1427
   },
   {
    "date": "2026-11-28",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1415
+   "total_holders": 1420
   },
   {
    "date": "2026-11-27",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1413
+   "total_holders": 1418
   },
   {
    "date": "2026-11-26",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1409
+   "total_holders": 1414
   },
   {
    "date": "2026-11-25",
-   "exited_holders": 2,
+   "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1409
+   "total_holders": 1414
   },
   {
    "date": "2026-11-24",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1411
+   "total_holders": 1415
   },
   {
    "date": "2026-11-23",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1413
+   "total_holders": 1417
   },
   {
    "date": "2026-11-22",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1412
+   "total_holders": 1416
   },
   {
    "date": "2026-11-21",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-20",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-19",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-18",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-17",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-16",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-15",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-14",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-13",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-12",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-11",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-10",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1417
+   "total_holders": 1421
   },
   {
    "date": "2026-11-09",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-08",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-07",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-06",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1417
+   "total_holders": 1421
   },
   {
    "date": "2026-11-05",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1416
+   "total_holders": 1420
   },
   {
    "date": "2026-11-04",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1417
+   "total_holders": 1421
   },
   {
    "date": "2026-11-03",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-11-02",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1413
+   "total_holders": 1417
   },
   {
    "date": "2026-11-01",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1413
+   "total_holders": 1417
   },
   {
    "date": "2026-10-31",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1413
+   "total_holders": 1417
   },
   {
    "date": "2026-10-30",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1412
+   "total_holders": 1416
   },
   {
    "date": "2026-10-29",
-   "exited_holders": 2,
+   "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1415
+   "total_holders": 1419
   },
   {
    "date": "2026-10-28",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1413
+   "total_holders": 1416
   },
   {
    "date": "2026-10-27",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-26",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1410
+   "total_holders": 1413
   },
   {
    "date": "2026-10-25",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-24",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-23",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-22",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-21",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-20",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-19",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1414
+   "total_holders": 1417
   },
   {
    "date": "2026-10-18",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-17",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-16",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-10-15",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-14",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-10-13",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1410
+   "total_holders": 1413
   },
   {
    "date": "2026-10-12",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-10-11",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-10-10",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-10-09",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-10-08",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1408
+   "total_holders": 1411
   },
   {
    "date": "2026-10-07",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-10-06",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-10-05",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-10-04",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-10-03",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1405
+   "total_holders": 1408
   },
   {
    "date": "2026-10-02",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1405
+   "total_holders": 1408
   },
   {
    "date": "2026-10-01",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1405
+   "total_holders": 1408
   },
   {
    "date": "2026-09-30",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1403
+   "total_holders": 1406
   },
   {
    "date": "2026-09-29",
    "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1400
+   "total_holders": 1403
   },
   {
    "date": "2026-09-28",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1402
+   "total_holders": 1405
   },
   {
    "date": "2026-09-27",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1405
+   "total_holders": 1408
   },
   {
    "date": "2026-09-26",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-09-25",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1403
+   "total_holders": 1406
   },
   {
    "date": "2026-09-24",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1404
+   "total_holders": 1407
   },
   {
    "date": "2026-09-23",
    "exited_holders": 5,
    "new_holders": 2,
-   "total_holders": 1403
+   "total_holders": 1406
   },
   {
    "date": "2026-09-22",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-09-21",
    "exited_holders": 6,
    "new_holders": 2,
-   "total_holders": 1407
+   "total_holders": 1410
   },
   {
    "date": "2026-09-20",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1411
+   "total_holders": 1414
   },
   {
    "date": "2026-09-19",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-09-18",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-17",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-16",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-15",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1408
+   "total_holders": 1411
   },
   {
    "date": "2026-09-14",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1408
+   "total_holders": 1411
   },
   {
    "date": "2026-09-13",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1405
+   "total_holders": 1408
   },
   {
    "date": "2026-09-12",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1404
+   "total_holders": 1407
   },
   {
    "date": "2026-09-11",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1403
+   "total_holders": 1406
   },
   {
    "date": "2026-09-10",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1401
+   "total_holders": 1404
   },
   {
    "date": "2026-09-09",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1404
+   "total_holders": 1407
   },
   {
    "date": "2026-09-08",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-09-07",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-09-06",
    "exited_holders": 4,
    "new_holders": 4,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-05",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-04",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1409
+   "total_holders": 1412
   },
   {
    "date": "2026-09-03",
    "exited_holders": 4,
    "new_holders": 0,
-   "total_holders": 1410
+   "total_holders": 1413
   },
   {
    "date": "2026-09-02",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1414
+   "total_holders": 1417
   },
   {
    "date": "2026-09-01",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1413
+   "total_holders": 1416
   },
   {
    "date": "2026-08-31",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1412
+   "total_holders": 1415
   },
   {
    "date": "2026-08-30",
    "exited_holders": 1,
    "new_holders": 5,
-   "total_holders": 1414
+   "total_holders": 1417
   },
   {
    "date": "2026-08-29",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1410
+   "total_holders": 1413
   },
   {
    "date": "2026-08-28",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1408
+   "total_holders": 1411
   },
   {
    "date": "2026-08-27",
    "exited_holders": 2,
    "new_holders": 5,
-   "total_holders": 1406
+   "total_holders": 1409
   },
   {
    "date": "2026-08-26",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1403
+   "total_holders": 1406
   },
   {
    "date": "2026-08-25",
    "exited_holders": 5,
    "new_holders": 4,
-   "total_holders": 1399
+   "total_holders": 1402
   },
   {
    "date": "2026-08-24",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1400
+   "total_holders": 1403
   },
   {
    "date": "2026-08-23",
    "exited_holders": 6,
    "new_holders": 3,
-   "total_holders": 1397
+   "total_holders": 1400
   },
   {
    "date": "2026-08-22",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1400
+   "total_holders": 1403
   },
   {
    "date": "2026-08-21",
    "exited_holders": 1,
    "new_holders": 5,
-   "total_holders": 1397
+   "total_holders": 1400
   },
   {
    "date": "2026-08-20",
    "exited_holders": 9,
    "new_holders": 3,
-   "total_holders": 1393
+   "total_holders": 1396
   },
   {
    "date": "2026-08-19",
    "exited_holders": 2,
    "new_holders": 9,
-   "total_holders": 1399
+   "total_holders": 1402
   },
   {
    "date": "2026-08-18",
    "exited_holders": 4,
    "new_holders": 11,
-   "total_holders": 1392
+   "total_holders": 1395
   },
   {
    "date": "2026-08-17",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1385
+   "total_holders": 1388
   },
   {
    "date": "2026-08-16",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1383
+   "total_holders": 1386
   },
   {
    "date": "2026-08-15",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1384
+   "total_holders": 1387
   },
   {
    "date": "2026-08-14",
    "exited_holders": 2,
    "new_holders": 5,
-   "total_holders": 1384
+   "total_holders": 1387
   },
   {
    "date": "2026-08-13",
    "exited_holders": 2,
    "new_holders": 5,
-   "total_holders": 1381
+   "total_holders": 1384
   },
   {
    "date": "2026-08-12",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1378
+   "total_holders": 1381
   },
   {
    "date": "2026-08-11",
    "exited_holders": 4,
    "new_holders": 2,
-   "total_holders": 1379
+   "total_holders": 1382
   },
   {
    "date": "2026-08-10",
    "exited_holders": 4,
    "new_holders": 6,
-   "total_holders": 1381
+   "total_holders": 1384
   },
   {
    "date": "2026-08-09",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1379
+   "total_holders": 1382
   },
   {
    "date": "2026-08-08",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1377
+   "total_holders": 1380
   },
   {
    "date": "2026-08-07",
    "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1375
+   "total_holders": 1378
   },
   {
    "date": "2026-08-06",
-   "exited_holders": 4,
+   "exited_holders": 3,
    "new_holders": 7,
-   "total_holders": 1377
+   "total_holders": 1380
   },
   {
    "date": "2026-08-05",
    "exited_holders": 7,
    "new_holders": 12,
-   "total_holders": 1374
+   "total_holders": 1376
   },
   {
    "date": "2026-08-04",
    "exited_holders": 0,
    "new_holders": 7,
-   "total_holders": 1369
+   "total_holders": 1371
   },
   {
    "date": "2026-08-03",
    "exited_holders": 5,
    "new_holders": 8,
-   "total_holders": 1362
+   "total_holders": 1364
   },
   {
    "date": "2026-08-02",
    "exited_holders": 13,
    "new_holders": 4,
-   "total_holders": 1359
+   "total_holders": 1361
   },
   {
    "date": "2026-08-01",
    "exited_holders": 11,
    "new_holders": 11,
-   "total_holders": 1368
+   "total_holders": 1370
   },
   {
    "date": "2026-07-31",
    "exited_holders": 4,
    "new_holders": 17,
-   "total_holders": 1368
+   "total_holders": 1370
   },
   {
    "date": "2026-07-30",
    "exited_holders": 7,
    "new_holders": 23,
-   "total_holders": 1355
+   "total_holders": 1357
   },
   {
    "date": "2026-07-29",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1339
+   "total_holders": 1341
   },
   {
    "date": "2026-07-28",
    "exited_holders": 2,
    "new_holders": 6,
-   "total_holders": 1336
+   "total_holders": 1338
   },
   {
    "date": "2026-07-27",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1332
+   "total_holders": 1334
   },
   {
    "date": "2026-07-26",
    "exited_holders": 1,
    "new_holders": 8,
-   "total_holders": 1333
+   "total_holders": 1335
   },
   {
    "date": "2026-07-25",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1326
+   "total_holders": 1328
   },
   {
    "date": "2026-07-24",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1327
+   "total_holders": 1329
   },
   {
    "date": "2026-07-23",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1326
+   "total_holders": 1328
   },
   {
    "date": "2026-07-22",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1325
+   "total_holders": 1327
   },
   {
    "date": "2026-07-21",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1328
+   "total_holders": 1330
   },
   {
    "date": "2026-07-20",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1327
+   "total_holders": 1329
   },
   {
    "date": "2026-07-19",
    "exited_holders": 6,
    "new_holders": 1,
-   "total_holders": 1326
+   "total_holders": 1328
   },
   {
    "date": "2026-07-18",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1331
+   "total_holders": 1333
   },
   {
    "date": "2026-07-17",
    "exited_holders": 4,
    "new_holders": 2,
-   "total_holders": 1328
+   "total_holders": 1330
   },
   {
    "date": "2026-07-16",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1330
+   "total_holders": 1332
   },
   {
    "date": "2026-07-15",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1330
+   "total_holders": 1332
   },
   {
    "date": "2026-07-14",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1329
+   "total_holders": 1331
   },
   {
    "date": "2026-07-13",
    "exited_holders": 1,
    "new_holders": 6,
-   "total_holders": 1327
+   "total_holders": 1329
   },
   {
    "date": "2026-07-12",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1322
+   "total_holders": 1324
   },
   {
    "date": "2026-07-11",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1322
+   "total_holders": 1324
   },
   {
    "date": "2026-07-10",
    "exited_holders": 6,
    "new_holders": 2,
-   "total_holders": 1322
+   "total_holders": 1324
   },
   {
    "date": "2026-07-09",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1326
+   "total_holders": 1328
   },
   {
    "date": "2026-07-08",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1329
+   "total_holders": 1331
   },
   {
    "date": "2026-07-07",
    "exited_holders": 1,
    "new_holders": 7,
-   "total_holders": 1330
+   "total_holders": 1332
   },
   {
    "date": "2026-07-06",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1324
+   "total_holders": 1326
   },
   {
    "date": "2026-07-05",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1320
+   "total_holders": 1322
   },
   {
    "date": "2026-07-04",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1323
+   "total_holders": 1325
   },
   {
    "date": "2026-07-03",
    "exited_holders": 5,
    "new_holders": 2,
-   "total_holders": 1320
+   "total_holders": 1322
   },
   {
    "date": "2026-07-02",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1323
+   "total_holders": 1325
   },
   {
    "date": "2026-07-01",
    "exited_holders": 3,
    "new_holders": 5,
-   "total_holders": 1324
+   "total_holders": 1326
   },
   {
    "date": "2026-06-30",
    "exited_holders": 1,
    "new_holders": 6,
-   "total_holders": 1322
+   "total_holders": 1324
   },
   {
    "date": "2026-06-29",
    "exited_holders": 5,
    "new_holders": 8,
-   "total_holders": 1317
+   "total_holders": 1319
   },
   {
    "date": "2026-06-28",
    "exited_holders": 2,
    "new_holders": 11,
-   "total_holders": 1314
+   "total_holders": 1316
   },
   {
    "date": "2026-06-27",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1305
+   "total_holders": 1307
   },
   {
    "date": "2026-06-26",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-06-25",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-06-24",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-23",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-22",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-21",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-06-20",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-06-19",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-06-18",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-17",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-06-16",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-15",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-14",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-13",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-06-12",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-06-11",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-10",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-09",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-06-08",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-06-07",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-06-06",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-06-05",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-06-04",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-03",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-06-02",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-06-01",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-05-31",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-05-30",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-05-29",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-05-28",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1305
+   "total_holders": 1307
   },
   {
    "date": "2026-05-27",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-05-26",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-05-25",
    "exited_holders": 6,
    "new_holders": 1,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-05-24",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1306
+   "total_holders": 1308
   },
   {
    "date": "2026-05-23",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1306
+   "total_holders": 1308
   },
   {
    "date": "2026-05-22",
    "exited_holders": 2,
    "new_holders": 5,
-   "total_holders": 1307
+   "total_holders": 1309
   },
   {
    "date": "2026-05-21",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-05-20",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1305
+   "total_holders": 1307
   },
   {
    "date": "2026-05-19",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1305
+   "total_holders": 1307
   },
   {
    "date": "2026-05-18",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1306
+   "total_holders": 1308
   },
   {
    "date": "2026-05-17",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1306
+   "total_holders": 1308
   },
   {
    "date": "2026-05-16",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1307
+   "total_holders": 1309
   },
   {
    "date": "2026-05-15",
    "exited_holders": 4,
    "new_holders": 0,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-05-14",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1307
+   "total_holders": 1309
   },
   {
    "date": "2026-05-13",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1308
+   "total_holders": 1310
   },
   {
    "date": "2026-05-12",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1310
+   "total_holders": 1312
   },
   {
    "date": "2026-05-11",
    "exited_holders": 3,
    "new_holders": 4,
-   "total_holders": 1310
+   "total_holders": 1312
   },
   {
    "date": "2026-05-10",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1309
+   "total_holders": 1311
   },
   {
    "date": "2026-05-09",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1308
+   "total_holders": 1310
   },
   {
    "date": "2026-05-08",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1308
+   "total_holders": 1310
   },
   {
    "date": "2026-05-07",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1304
+   "total_holders": 1306
   },
   {
    "date": "2026-05-06",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1302
+   "total_holders": 1304
   },
   {
    "date": "2026-05-05",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-05-04",
    "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1299
+   "total_holders": 1301
   },
   {
    "date": "2026-05-03",
    "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-05-02",
    "exited_holders": 2,
    "new_holders": 5,
-   "total_holders": 1303
+   "total_holders": 1305
   },
   {
    "date": "2026-05-01",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-04-30",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-04-29",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1298
+   "total_holders": 1300
   },
   {
    "date": "2026-04-28",
    "exited_holders": 0,
    "new_holders": 0,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-04-27",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-04-26",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1298
+   "total_holders": 1300
   },
   {
    "date": "2026-04-25",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-04-24",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1301
+   "total_holders": 1303
   },
   {
    "date": "2026-04-23",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1299
+   "total_holders": 1301
   },
   {
    "date": "2026-04-22",
    "exited_holders": 0,
    "new_holders": 8,
-   "total_holders": 1300
+   "total_holders": 1302
   },
   {
    "date": "2026-04-21",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1292
+   "total_holders": 1294
   },
   {
    "date": "2026-04-20",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1289
+   "total_holders": 1291
   },
   {
    "date": "2026-04-19",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1290
+   "total_holders": 1292
   },
   {
    "date": "2026-04-18",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1290
+   "total_holders": 1292
   },
   {
    "date": "2026-04-17",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1293
+   "total_holders": 1295
   },
   {
    "date": "2026-04-16",
    "exited_holders": 0,
    "new_holders": 5,
-   "total_holders": 1291
+   "total_holders": 1293
   },
   {
    "date": "2026-04-15",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1286
+   "total_holders": 1288
   },
   {
    "date": "2026-04-14",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1287
+   "total_holders": 1289
   },
   {
    "date": "2026-04-13",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1286
+   "total_holders": 1288
   },
   {
    "date": "2026-04-12",
    "exited_holders": 5,
    "new_holders": 1,
-   "total_holders": 1286
+   "total_holders": 1288
   },
   {
    "date": "2026-04-11",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1290
+   "total_holders": 1292
   },
   {
    "date": "2026-04-10",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1289
+   "total_holders": 1291
   },
   {
    "date": "2026-04-09",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1289
+   "total_holders": 1291
   },
   {
    "date": "2026-04-08",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1288
+   "total_holders": 1290
   },
   {
    "date": "2026-04-07",
    "exited_holders": 0,
    "new_holders": 4,
-   "total_holders": 1287
+   "total_holders": 1289
   },
   {
    "date": "2026-04-06",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-04-05",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-04-04",
    "exited_holders": 4,
    "new_holders": 2,
-   "total_holders": 1281
+   "total_holders": 1283
   },
   {
    "date": "2026-04-03",
    "exited_holders": 4,
    "new_holders": 0,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-04-02",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1287
+   "total_holders": 1289
   },
   {
    "date": "2026-04-01",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1287
+   "total_holders": 1289
   },
   {
    "date": "2026-03-31",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1288
+   "total_holders": 1290
   },
   {
    "date": "2026-03-30",
    "exited_holders": 2,
    "new_holders": 10,
-   "total_holders": 1291
+   "total_holders": 1293
   },
   {
    "date": "2026-03-29",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-03-28",
    "exited_holders": 1,
-   "new_holders": 4,
-   "total_holders": 1281
+   "new_holders": 3,
+   "total_holders": 1283
   },
   {
    "date": "2026-03-27",
    "exited_holders": 5,
    "new_holders": 2,
-   "total_holders": 1278
+   "total_holders": 1281
   },
   {
    "date": "2026-03-26",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1281
+   "total_holders": 1284
   },
   {
    "date": "2026-03-25",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1282
+   "total_holders": 1285
   },
   {
    "date": "2026-03-24",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1281
+   "total_holders": 1284
   },
   {
    "date": "2026-03-23",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1281
+   "total_holders": 1284
   },
   {
    "date": "2026-03-22",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1280
+   "total_holders": 1283
   },
   {
    "date": "2026-03-21",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1280
+   "total_holders": 1283
   },
   {
    "date": "2026-03-20",
    "exited_holders": 4,
    "new_holders": 0,
-   "total_holders": 1279
+   "total_holders": 1282
   },
   {
    "date": "2026-03-19",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1283
+   "total_holders": 1286
   },
   {
    "date": "2026-03-18",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1283
+   "total_holders": 1286
   },
   {
    "date": "2026-03-17",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1285
+   "total_holders": 1288
   },
   {
    "date": "2026-03-16",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1284
+   "total_holders": 1287
   },
   {
    "date": "2026-03-15",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1287
+   "total_holders": 1290
   },
   {
    "date": "2026-03-14",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1286
+   "total_holders": 1289
   },
   {
    "date": "2026-03-13",
-   "exited_holders": 2,
+   "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1284
+   "total_holders": 1287
   },
   {
    "date": "2026-03-12",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-03-11",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-03-10",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1281
+   "total_holders": 1283
   },
   {
    "date": "2026-03-09",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-03-08",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1286
+   "total_holders": 1288
   },
   {
    "date": "2026-03-07",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1285
+   "total_holders": 1287
   },
   {
    "date": "2026-03-06",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1284
+   "total_holders": 1286
   },
   {
    "date": "2026-03-05",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1286
+   "total_holders": 1288
   },
   {
    "date": "2026-03-04",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-03-03",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-03-02",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-03-01",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-02-28",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1284
+   "total_holders": 1286
   },
   {
    "date": "2026-02-27",
    "exited_holders": 4,
    "new_holders": 4,
-   "total_holders": 1281
+   "total_holders": 1283
   },
   {
    "date": "2026-02-26",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1281
+   "total_holders": 1283
   },
   {
    "date": "2026-02-25",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-02-24",
    "exited_holders": 3,
    "new_holders": 0,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-02-23",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-02-22",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-02-21",
    "exited_holders": 5,
    "new_holders": 4,
-   "total_holders": 1278
+   "total_holders": 1280
   },
   {
    "date": "2026-02-20",
    "exited_holders": 4,
    "new_holders": 0,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-02-19",
    "exited_holders": 3,
    "new_holders": 4,
-   "total_holders": 1283
+   "total_holders": 1285
   },
   {
    "date": "2026-02-18",
    "exited_holders": 4,
    "new_holders": 14,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-02-17",
    "exited_holders": 5,
    "new_holders": 4,
-   "total_holders": 1272
+   "total_holders": 1274
   },
   {
    "date": "2026-02-16",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-15",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-14",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1275
+   "total_holders": 1277
   },
   {
    "date": "2026-02-13",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1275
+   "total_holders": 1277
   },
   {
    "date": "2026-02-12",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-11",
    "exited_holders": 5,
    "new_holders": 3,
-   "total_holders": 1272
+   "total_holders": 1274
   },
   {
    "date": "2026-02-10",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-02-09",
    "exited_holders": 3,
    "new_holders": 4,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-08",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1272
+   "total_holders": 1274
   },
   {
    "date": "2026-02-07",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-06",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-02-05",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-04",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-02-03",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1272
+   "total_holders": 1274
   },
   {
    "date": "2026-02-02",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-02-01",
    "exited_holders": 7,
    "new_holders": 1,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-01-31",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1280
+   "total_holders": 1282
   },
   {
    "date": "2026-01-30",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-01-29",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1282
+   "total_holders": 1284
   },
   {
    "date": "2026-01-28",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-01-27",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1280
+   "total_holders": 1282
   },
   {
    "date": "2026-01-26",
    "exited_holders": 0,
    "new_holders": 3,
-   "total_holders": 1281
+   "total_holders": 1283
   },
   {
    "date": "2026-01-25",
    "exited_holders": 0,
    "new_holders": 1,
-   "total_holders": 1278
+   "total_holders": 1280
   },
   {
    "date": "2026-01-24",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1277
+   "total_holders": 1279
   },
   {
    "date": "2026-01-23",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1278
+   "total_holders": 1280
   },
   {
    "date": "2026-01-22",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1276
+   "total_holders": 1278
   },
   {
    "date": "2026-01-21",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1277
+   "total_holders": 1279
   },
   {
    "date": "2026-01-20",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1278
+   "total_holders": 1280
   },
   {
    "date": "2026-01-19",
    "exited_holders": 4,
    "new_holders": 7,
-   "total_holders": 1279
+   "total_holders": 1281
   },
   {
    "date": "2026-01-18",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1276
+   "total_holders": 1278
   },
   {
    "date": "2026-01-17",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1277
+   "total_holders": 1279
   },
   {
    "date": "2026-01-16",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1276
+   "total_holders": 1278
   },
   {
    "date": "2026-01-15",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1276
+   "total_holders": 1278
   },
   {
    "date": "2026-01-14",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1276
+   "total_holders": 1278
   },
   {
    "date": "2026-01-13",
    "exited_holders": 4,
    "new_holders": 1,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-01-12",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1277
+   "total_holders": 1279
   },
   {
    "date": "2026-01-11",
    "exited_holders": 1,
    "new_holders": 6,
-   "total_holders": 1278
+   "total_holders": 1280
   },
   {
    "date": "2026-01-10",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1273
+   "total_holders": 1275
   },
   {
    "date": "2026-01-09",
-   "exited_holders": 2,
+   "exited_holders": 1,
    "new_holders": 6,
-   "total_holders": 1274
+   "total_holders": 1276
   },
   {
    "date": "2026-01-08",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1270
+   "total_holders": 1271
   },
   {
    "date": "2026-01-07",
    "exited_holders": 2,
    "new_holders": 0,
-   "total_holders": 1272
+   "total_holders": 1273
   },
   {
    "date": "2026-01-06",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1274
+   "total_holders": 1275
   },
   {
    "date": "2026-01-05",
    "exited_holders": 6,
    "new_holders": 5,
-   "total_holders": 1275
+   "total_holders": 1276
   },
   {
    "date": "2026-01-04",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1276
+   "total_holders": 1277
   },
   {
    "date": "2026-01-03",
    "exited_holders": 4,
    "new_holders": 4,
-   "total_holders": 1277
+   "total_holders": 1278
   },
   {
    "date": "2026-01-02",
    "exited_holders": 5,
    "new_holders": 6,
-   "total_holders": 1277
+   "total_holders": 1278
   },
   {
    "date": "2026-01-01",
    "exited_holders": 6,
    "new_holders": 19,
-   "total_holders": 1276
+   "total_holders": 1277
   },
   {
    "date": "2025-12-31",
    "exited_holders": 2,
    "new_holders": 47,
-   "total_holders": 1263
+   "total_holders": 1264
   },
   {
    "date": "2025-12-30",
    "exited_holders": 5,
    "new_holders": 17,
-   "total_holders": 1218
+   "total_holders": 1219
   },
   {
    "date": "2025-12-29",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1206
+   "total_holders": 1207
   },
   {
    "date": "2025-12-28",
    "exited_holders": 7,
    "new_holders": 1,
-   "total_holders": 1205
+   "total_holders": 1206
   },
   {
    "date": "2025-12-27",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1211
+   "total_holders": 1212
   },
   {
    "date": "2025-12-26",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1211
+   "total_holders": 1212
   },
   {
    "date": "2025-12-25",
    "exited_holders": 1,
    "new_holders": 3,
-   "total_holders": 1210
+   "total_holders": 1211
   },
   {
    "date": "2025-12-24",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1208
+   "total_holders": 1209
   },
   {
    "date": "2025-12-23",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1210
+   "total_holders": 1211
   },
   {
    "date": "2025-12-22",
    "exited_holders": 1,
    "new_holders": 1,
-   "total_holders": 1208
+   "total_holders": 1209
   },
   {
    "date": "2025-12-21",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1208
+   "total_holders": 1209
   },
   {
    "date": "2025-12-20",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1207
+   "total_holders": 1208
   },
   {
    "date": "2025-12-19",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1209
+   "total_holders": 1210
   },
   {
    "date": "2025-12-18",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1210
+   "total_holders": 1211
   },
   {
    "date": "2025-12-17",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1211
+   "total_holders": 1212
   },
   {
    "date": "2025-12-16",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1211
+   "total_holders": 1212
   },
   {
    "date": "2025-12-15",
    "exited_holders": 4,
    "new_holders": 6,
-   "total_holders": 1211
+   "total_holders": 1212
   },
   {
    "date": "2025-12-14",
    "exited_holders": 2,
    "new_holders": 12,
-   "total_holders": 1209
+   "total_holders": 1210
   },
   {
    "date": "2025-12-13",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1199
+   "total_holders": 1200
   },
   {
    "date": "2025-12-12",
    "exited_holders": 6,
    "new_holders": 8,
-   "total_holders": 1198
+   "total_holders": 1199
   },
   {
    "date": "2025-12-11",
    "exited_holders": 4,
    "new_holders": 6,
-   "total_holders": 1196
+   "total_holders": 1197
   },
   {
    "date": "2025-12-10",
    "exited_holders": 3,
    "new_holders": 27,
-   "total_holders": 1194
+   "total_holders": 1195
   },
   {
    "date": "2025-12-09",
    "exited_holders": 3,
    "new_holders": 1,
-   "total_holders": 1170
+   "total_holders": 1171
   },
   {
    "date": "2025-12-08",
    "exited_holders": 2,
    "new_holders": 3,
-   "total_holders": 1172
+   "total_holders": 1173
   },
   {
    "date": "2025-12-07",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1171
+   "total_holders": 1172
   },
   {
    "date": "2025-12-06",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1169
+   "total_holders": 1170
   },
   {
    "date": "2025-12-05",
    "exited_holders": 2,
    "new_holders": 1,
-   "total_holders": 1170
+   "total_holders": 1171
   },
   {
    "date": "2025-12-04",
    "exited_holders": 3,
    "new_holders": 4,
-   "total_holders": 1171
+   "total_holders": 1172
   },
   {
    "date": "2025-12-03",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1170
+   "total_holders": 1171
   },
   {
    "date": "2025-12-02",
    "exited_holders": 4,
    "new_holders": 2,
-   "total_holders": 1167
+   "total_holders": 1168
   },
   {
    "date": "2025-12-01",
    "exited_holders": 4,
    "new_holders": 3,
-   "total_holders": 1169
+   "total_holders": 1170
   },
   {
    "date": "2025-11-30",
    "exited_holders": 3,
    "new_holders": 2,
-   "total_holders": 1170
+   "total_holders": 1171
   },
   {
    "date": "2025-11-29",
    "exited_holders": 0,
    "new_holders": 2,
-   "total_holders": 1171
+   "total_holders": 1172
   },
   {
    "date": "2025-11-28",
    "exited_holders": 0,
    "new_holders": 5,
-   "total_holders": 1169
+   "total_holders": 1170
   },
   {
    "date": "2025-11-27",
    "exited_holders": 1,
    "new_holders": 0,
-   "total_holders": 1164
+   "total_holders": 1165
   },
   {
    "date": "2025-11-26",
    "exited_holders": 4,
    "new_holders": 5,
-   "total_holders": 1165
+   "total_holders": 1166
   },
   {
    "date": "2025-11-25",
    "exited_holders": 3,
    "new_holders": 3,
-   "total_holders": 1164
+   "total_holders": 1165
   },
   {
    "date": "2025-11-24",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1164
+   "total_holders": 1165
   },
   {
    "date": "2025-11-23",
    "exited_holders": 6,
    "new_holders": 2,
-   "total_holders": 1161
+   "total_holders": 1162
   },
   {
    "date": "2025-11-22",
    "exited_holders": 0,
    "new_holders": 8,
-   "total_holders": 1165
+   "total_holders": 1166
   },
   {
    "date": "2025-11-21",
    "exited_holders": 7,
    "new_holders": 4,
-   "total_holders": 1157
+   "total_holders": 1158
   },
   {
    "date": "2025-11-20",
    "exited_holders": 6,
    "new_holders": 6,
-   "total_holders": 1160
+   "total_holders": 1161
   },
   {
    "date": "2025-11-19",
    "exited_holders": 2,
    "new_holders": 2,
-   "total_holders": 1160
+   "total_holders": 1161
   },
   {
    "date": "2025-11-18",
    "exited_holders": 1,
    "new_holders": 8,
-   "total_holders": 1160
+   "total_holders": 1161
   },
   {
    "date": "2025-11-17",
    "exited_holders": 3,
    "new_holders": 6,
-   "total_holders": 1153
+   "total_holders": 1154
   },
   {
    "date": "2025-11-16",
    "exited_holders": 3,
    "new_holders": 4,
-   "total_holders": 1150
+   "total_holders": 1151
   },
   {
    "date": "2025-11-15",
    "exited_holders": 12,
    "new_holders": 10,
-   "total_holders": 1149
+   "total_holders": 1150
   },
   {
    "date": "2025-11-14",
    "exited_holders": 7,
    "new_holders": 2,
-   "total_holders": 1151
+   "total_holders": 1152
   },
   {
    "date": "2025-11-13",
    "exited_holders": 8,
    "new_holders": 13,
-   "total_holders": 1156
+   "total_holders": 1157
   },
   {
    "date": "2025-11-12",
    "exited_holders": 14,
    "new_holders": 28,
-   "total_holders": 1151
+   "total_holders": 1152
   },
   {
    "date": "2025-11-11",
    "exited_holders": 35,
    "new_holders": 43,
-   "total_holders": 1137
+   "total_holders": 1138
   },
   {
    "date": "2025-11-10",
    "exited_holders": 8,
    "new_holders": 65,
-   "total_holders": 1129
+   "total_holders": 1130
   },
   {
    "date": "2025-11-09",
    "exited_holders": 7,
    "new_holders": 7,
-   "total_holders": 1072
+   "total_holders": 1073
   },
   {
    "date": "2025-11-08",
    "exited_holders": 7,
    "new_holders": 7,
-   "total_holders": 1072
+   "total_holders": 1073
   },
   {
    "date": "2025-11-07",
    "exited_holders": 1,
    "new_holders": 10,
-   "total_holders": 1072
+   "total_holders": 1073
   },
   {
    "date": "2025-11-06",
    "exited_holders": 2,
    "new_holders": 4,
-   "total_holders": 1063
+   "total_holders": 1064
   },
   {
    "date": "2025-11-05",
    "exited_holders": 0,
    "new_holders": 5,
-   "total_holders": 1061
+   "total_holders": 1062
   },
   {
    "date": "2025-11-04",
    "exited_holders": 4,
    "new_holders": 2,
-   "total_holders": 1056
+   "total_holders": 1057
   },
   {
    "date": "2025-11-03",
    "exited_holders": 4,
    "new_holders": 5,
-   "total_holders": 1058
+   "total_holders": 1059
   },
   {
    "date": "2025-11-02",
    "exited_holders": 1,
    "new_holders": 2,
-   "total_holders": 1057
+   "total_holders": 1058
   },
   {
    "date": "2025-11-01",
    "exited_holders": 1,
    "new_holders": 4,
-   "total_holders": 1056
+   "total_holders": 1057
   },
   {
    "date": "2025-10-31",
    "exited_holders": 3,
    "new_holders": 65,
-   "total_holders": 1053
+   "total_holders": 1054
   },
   {
    "date": "2025-10-30",
    "exited_holders": 1,
    "new_holders": 53,
-   "total_holders": 991
+   "total_holders": 992
   },
   {
    "date": "2025-10-29",
    "exited_holders": 1,
    "new_holders": 42,
-   "total_holders": 939
+   "total_holders": 940
   },
   {
    "date": "2025-10-28",
    "exited_holders": 0,
    "new_holders": 45,
-   "total_holders": 898
+   "total_holders": 899
   },
   {
    "date": "2025-10-27",
    "exited_holders": 3,
    "new_holders": 30,
-   "total_holders": 853
+   "total_holders": 854
   },
   {
    "date": "2025-10-26",
    "exited_holders": 2,
    "new_holders": 29,
-   "total_holders": 826
+   "total_holders": 827
   },
   {
    "date": "2025-10-25",
    "exited_holders": 0,
    "new_holders": 23,
-   "total_holders": 799
+   "total_holders": 800
   },
   {
    "date": "2025-10-24",
    "exited_holders": 1,
    "new_holders": 16,
-   "total_holders": 776
+   "total_holders": 777
   },
   {
    "date": "2025-10-23",
    "exited_holders": 1,
    "new_holders": 29,
-   "total_holders": 761
+   "total_holders": 762
   },
   {
    "date": "2025-10-22",
-   "exited_holders": 3,
+   "exited_holders": 2,
    "new_holders": 35,
-   "total_holders": 733
+   "total_holders": 734
   },
   {
    "date": "2025-10-21",

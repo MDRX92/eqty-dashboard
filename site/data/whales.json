@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:50:44+00:00",
+ "updated_at": "2026-12-09T18:19:32+00:00",
  "kpis": {
   "large_30d": 3,
   "large_30d_eqty": 3348567.64,
@@ -1433,7 +1433,7 @@
   "usd_min": 10000
  },
  "coverage": {
-  "candidates": 831,
+  "candidates": 832,
   "limit": 5000,
   "truncated": false
  }
