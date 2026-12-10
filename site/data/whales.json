@@ -1,23 +1,34 @@
 {
- "updated_at": "2026-12-09T18:19:32+00:00",
+ "updated_at": "2026-12-10T20:04:48+00:00",
  "kpis": {
-  "large_30d": 3,
-  "large_30d_eqty": 3348567.64,
-  "large_all": 122,
+  "large_30d": 2,
+  "large_30d_eqty": 75624308.85,
+  "large_all": 124,
   "largest_30d": {
-   "time": "2026-11-10T16:20:23.000Z",
-   "tx_hash": "0x0102716d3f018b11682e70fcd340a4b69801760d7ed55c603db90e2252dfaa66",
-   "sender": "0x3782ee596b94538c0a17926488e52098d15f51d3",
-   "sender_label": "",
-   "recipient": "0x7f15700f3ac0d5f7c445b99c5f8546d0f0552d3e",
+   "time": "2026-12-10T10:36:06.000Z",
+   "tx_hash": "0x1b4d3e8d388e98e347c739470759dff4db30078654244606e3ea720871d8cdd1",
+   "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "sender_label": "Gate.io (exchange)",
+   "recipient": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
    "recipient_label": "",
-   "eqty": 1234624.0,
-   "pct_supply": 0.424,
-   "usd": 1561.49
+   "eqty": 74510365.21,
+   "pct_supply": 25.585,
+   "usd": 104514.47
   },
-  "threshold_eqty": 727612.0
+  "threshold_eqty": 728069.0
  },
  "latest": [
+  {
+   "time": "2026-12-10T10:36:06.000Z",
+   "tx_hash": "0x1b4d3e8d388e98e347c739470759dff4db30078654244606e3ea720871d8cdd1",
+   "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "sender_label": "Gate.io (exchange)",
+   "recipient": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "recipient_label": "",
+   "eqty": 74510365.21,
+   "pct_supply": 25.585,
+   "usd": 104514.47
+  },
   {
    "time": "2026-11-28T23:23:24.000Z",
    "tx_hash": "0xba5bc6b4ace52f2cc90d656b7044e447925ff3aff9ab7b8abbeb9e094a97aabd",
@@ -26,7 +37,7 @@
    "recipient": "0x6c1fdfd566a0aa53e08ff5de0d064d301711dd78",
    "recipient_label": "",
    "eqty": 1113943.64,
-   "pct_supply": 0.383,
+   "pct_supply": 0.382,
    "usd": 1251.08
   },
   {
@@ -37,7 +48,7 @@
    "recipient": "0x7f15700f3ac0d5f7c445b99c5f8546d0f0552d3e",
    "recipient_label": "",
    "eqty": 1000000.0,
-   "pct_supply": 0.344,
+   "pct_supply": 0.343,
    "usd": 1264.75
   },
   {
@@ -59,7 +70,7 @@
    "recipient": "0x08843960ebb5780f605645ba4fe00dd926a1ca0e",
    "recipient_label": "",
    "eqty": 2060000.0,
-   "pct_supply": 0.708,
+   "pct_supply": 0.707,
    "usd": 3206.97
   },
   {
@@ -92,7 +103,7 @@
    "recipient": "0x32eef6c0ab7267e474051351e8c82066d93f4948",
    "recipient_label": "",
    "eqty": 21467831.26,
-   "pct_supply": 7.376,
+   "pct_supply": 7.372,
    "usd": 35989.19
   },
   {
@@ -158,7 +169,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 799283.11,
-   "pct_supply": 0.275,
+   "pct_supply": 0.274,
    "usd": 1207.34
   },
   {
@@ -180,7 +191,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 2001234.12,
-   "pct_supply": 0.688,
+   "pct_supply": 0.687,
    "usd": 3406.9
   },
   {
@@ -213,7 +224,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 5159811.0,
-   "pct_supply": 1.773,
+   "pct_supply": 1.772,
    "usd": 9868.83
   },
   {
@@ -235,7 +246,7 @@
    "recipient": "0xfaace646ee2b59b08dbf1a4faa60d47cec1a92ec",
    "recipient_label": "",
    "eqty": 5159811.0,
-   "pct_supply": 1.773,
+   "pct_supply": 1.772,
    "usd": 10337.46
   },
   {
@@ -246,7 +257,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 13215514.83,
-   "pct_supply": 4.541,
+   "pct_supply": 4.538,
    "usd": 25001.4
   },
   {
@@ -257,7 +268,7 @@
    "recipient": "0x198510b7d7033cffb45d23d034ca946c8e5a072e",
    "recipient_label": "",
    "eqty": 13215514.83,
-   "pct_supply": 4.541,
+   "pct_supply": 4.538,
    "usd": 25359.58
   },
   {
@@ -279,7 +290,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 1314860.51,
-   "pct_supply": 0.452,
+   "pct_supply": 0.451,
    "usd": 2420.51
   },
   {
@@ -290,7 +301,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 837256.6,
-   "pct_supply": 0.288,
+   "pct_supply": 0.287,
    "usd": 1531.07
   },
   {
@@ -312,7 +323,7 @@
    "recipient": "0x67053e9d7584974282801e76b0594ecafae11f84",
    "recipient_label": "",
    "eqty": 837256.6,
-   "pct_supply": 0.288,
+   "pct_supply": 0.287,
    "usd": 1473.64
   },
   {
@@ -323,7 +334,7 @@
    "recipient": "0x4207837d4cd914467eb76bf88c4d6e7ba11ccdf9",
    "recipient_label": "CoinSpot (exchange)",
    "eqty": 4308230.27,
-   "pct_supply": 1.48,
+   "pct_supply": 1.479,
    "usd": 7643.29
   },
   {
@@ -334,7 +345,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 16636545.79,
-   "pct_supply": 5.716,
+   "pct_supply": 5.713,
    "usd": 29515.13
   },
   {
@@ -367,7 +378,7 @@
    "recipient": "0x4207837d4cd914467eb76bf88c4d6e7ba11ccdf9",
    "recipient_label": "CoinSpot (exchange)",
    "eqty": 5999563.5,
-   "pct_supply": 2.061,
+   "pct_supply": 2.06,
    "usd": 10832.46
   },
   {
@@ -378,7 +389,7 @@
    "recipient": "0x4207837d4cd914467eb76bf88c4d6e7ba11ccdf9",
    "recipient_label": "CoinSpot (exchange)",
    "eqty": 3999563.5,
-   "pct_supply": 1.374,
+   "pct_supply": 1.373,
    "usd": 7221.38
   },
   {
@@ -389,7 +400,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 13215514.83,
-   "pct_supply": 4.541,
+   "pct_supply": 4.538,
    "usd": 28206.51
   },
   {
@@ -400,7 +411,7 @@
    "recipient": "0x198510b7d7033cffb45d23d034ca946c8e5a072e",
    "recipient_label": "",
    "eqty": 16631819.05,
-   "pct_supply": 5.715,
+   "pct_supply": 5.711,
    "usd": 35498.09
   },
   {
@@ -411,7 +422,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 16631819.05,
-   "pct_supply": 5.715,
+   "pct_supply": 5.711,
    "usd": 35498.09
   },
   {
@@ -521,7 +532,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 967808.94,
-   "pct_supply": 0.333,
+   "pct_supply": 0.332,
    "usd": 2018.14
   },
   {
@@ -543,7 +554,7 @@
    "recipient": "0xc98f51f7179953b01a4d7f5a2801b3f0ba87f77d",
    "recipient_label": "",
    "eqty": 1000000.0,
-   "pct_supply": 0.344,
+   "pct_supply": 0.343,
    "usd": 2085.26
   },
   {
@@ -576,7 +587,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 17575554.12,
-   "pct_supply": 6.039,
+   "pct_supply": 6.035,
    "usd": 36271.52
   },
   {
@@ -587,7 +598,7 @@
    "recipient": "0xb534add93db666fb76585338665b8278b364f009",
    "recipient_label": "",
    "eqty": 17575554.12,
-   "pct_supply": 6.039,
+   "pct_supply": 6.035,
    "usd": 36271.52
   },
   {
@@ -642,7 +653,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 1081593.76,
-   "pct_supply": 0.372,
+   "pct_supply": 0.371,
    "usd": 2876.76
   },
   {
@@ -664,7 +675,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 1806723.9,
-   "pct_supply": 0.621,
+   "pct_supply": 0.62,
    "usd": 5139.02
   },
   {
@@ -675,7 +686,7 @@
    "recipient": "0xb534add93db666fb76585338665b8278b364f009",
    "recipient_label": "",
    "eqty": 1806723.9,
-   "pct_supply": 0.621,
+   "pct_supply": 0.62,
    "usd": 5139.02
   },
   {
@@ -697,7 +708,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 898377.35,
-   "pct_supply": 0.309,
+   "pct_supply": 0.308,
    "usd": 2579.1
   },
   {
@@ -719,7 +730,7 @@
    "recipient": "0x31722ae60fcba067529d9ff7cf3e4fc6cc2fb04a",
    "recipient_label": "Coinbase Smart Wallet",
    "eqty": 1000000.0,
-   "pct_supply": 0.344,
+   "pct_supply": 0.343,
    "usd": 2784.82
   },
   {
@@ -730,7 +741,7 @@
    "recipient": "0x63382e8345e1b593a4b4fd60b66eb5e27329c4f2",
    "recipient_label": "",
    "eqty": 3133208.77,
-   "pct_supply": 1.077,
+   "pct_supply": 1.076,
    "usd": 8725.41
   },
   {
@@ -741,7 +752,7 @@
    "recipient": "0x63382e8345e1b593a4b4fd60b66eb5e27329c4f2",
    "recipient_label": "",
    "eqty": 1040672.8,
-   "pct_supply": 0.358,
+   "pct_supply": 0.357,
    "usd": 2898.08
   },
   {
@@ -774,7 +785,7 @@
    "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "recipient_label": "Gate.io (exchange)",
    "eqty": 4773810.99,
-   "pct_supply": 1.64,
+   "pct_supply": 1.639,
    "usd": 11806.66
   },
   {
@@ -785,7 +796,7 @@
    "recipient": "0x4637ac1282a183dcc2e254543437fb6f95bf959e",
    "recipient_label": "",
    "eqty": 3999979.64,
-   "pct_supply": 1.374,
+   "pct_supply": 1.373,
    "usd": 9858.15
   },
   {
@@ -796,7 +807,7 @@
    "recipient": "0x375e142646dce6517cf5b135155f9d773b8fb662",
    "recipient_label": "",
    "eqty": 4773810.99,
-   "pct_supply": 1.64,
+   "pct_supply": 1.639,
    "usd": 13461.68
   },
   {
@@ -807,7 +818,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 3311963.76,
-   "pct_supply": 1.138,
+   "pct_supply": 1.137,
    "usd": 9339.41
   },
   {
@@ -818,7 +829,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 3315287.12,
-   "pct_supply": 1.139,
+   "pct_supply": 1.138,
    "usd": 9972.55
   },
   {
@@ -829,7 +840,7 @@
    "recipient": "0xb534add93db666fb76585338665b8278b364f009",
    "recipient_label": "",
    "eqty": 3315287.12,
-   "pct_supply": 1.139,
+   "pct_supply": 1.138,
    "usd": 9972.55
   },
   {
@@ -851,7 +862,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 1000000.0,
-   "pct_supply": 0.344,
+   "pct_supply": 0.343,
    "usd": 3696.03
   },
   {
@@ -862,7 +873,7 @@
    "recipient": "0xb534add93db666fb76585338665b8278b364f009",
    "recipient_label": "",
    "eqty": 1000000.0,
-   "pct_supply": 0.344,
+   "pct_supply": 0.343,
    "usd": 3696.03
   },
   {
@@ -873,7 +884,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 1311317.07,
-   "pct_supply": 0.451,
+   "pct_supply": 0.45,
    "usd": 4846.66
   },
   {
@@ -917,7 +928,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 5932173.62,
-   "pct_supply": 2.038,
+   "pct_supply": 2.037,
    "usd": 25441.94
   },
   {
@@ -928,7 +939,7 @@
    "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
    "recipient_label": "Distribution wallet",
    "eqty": 6000000.0,
-   "pct_supply": 2.062,
+   "pct_supply": 2.06,
    "usd": 24706.42
   },
   {
@@ -939,7 +950,7 @@
    "recipient": "0xb534add93db666fb76585338665b8278b364f009",
    "recipient_label": "",
    "eqty": 6000000.0,
-   "pct_supply": 2.062,
+   "pct_supply": 2.06,
    "usd": 24706.42
   },
   {
@@ -961,7 +972,7 @@
    "recipient": "0x568a29dfb227afeb2edbf3b0b7cffc4644e0e9a4",
    "recipient_label": "",
    "eqty": 4968965.11,
-   "pct_supply": 1.707,
+   "pct_supply": 1.706,
    "usd": 18775.97
   },
   {
@@ -972,7 +983,7 @@
    "recipient": "0x5f92bd1542660604a2a77a4a13a577254007d948",
    "recipient_label": "",
    "eqty": 1005740.0,
-   "pct_supply": 0.346,
+   "pct_supply": 0.345,
    "usd": 3922.32
   },
   {
@@ -994,7 +1005,7 @@
    "recipient": "0x2bc456799f3cf071b10ce7216269471e0a40381a",
    "recipient_label": "EQTY DAO Treasury",
    "eqty": 18410772.0,
-   "pct_supply": 6.326,
+   "pct_supply": 6.322,
    "usd": 73673.86
   },
   {
@@ -1049,7 +1060,7 @@
    "recipient": "0xc4e597f76e60a0e6a2aa4368306ce98a47a6812e",
    "recipient_label": "",
    "eqty": 1168713.37,
-   "pct_supply": 0.402,
+   "pct_supply": 0.401,
    "usd": 3896.6
   },
   {
@@ -1060,7 +1071,7 @@
    "recipient": "0xc4e597f76e60a0e6a2aa4368306ce98a47a6812e",
    "recipient_label": "",
    "eqty": 3055495.18,
-   "pct_supply": 1.05,
+   "pct_supply": 1.049,
    "usd": 10187.3
   },
   {
@@ -1071,7 +1082,7 @@
    "recipient": "0xc4e597f76e60a0e6a2aa4368306ce98a47a6812e",
    "recipient_label": "",
    "eqty": 13355152.64,
-   "pct_supply": 4.589,
+   "pct_supply": 4.586,
    "usd": 44527.32
   },
   {
@@ -1082,7 +1093,7 @@
    "recipient": "0x636858d62f2e81deb7fd563621faef1a6a14d6c5",
    "recipient_label": "",
    "eqty": 20992400.21,
-   "pct_supply": 7.213,
+   "pct_supply": 7.208,
    "usd": 71592.38
   },
   {
@@ -1106,17 +1117,6 @@
    "eqty": 818331.8,
    "pct_supply": 0.281,
    "usd": 2832.56
-  },
-  {
-   "time": "2025-12-12T05:14:25.000Z",
-   "tx_hash": "0x659db1a996136c215ec675e1e463400a89879085544e9baabe4113334d481ab9",
-   "sender": "0x07be1254c2933a6a1407f99090cdfa6b581bc8d6",
-   "sender_label": "",
-   "recipient": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "recipient_label": "Gate.io (exchange)",
-   "eqty": 766516.0,
-   "pct_supply": 0.263,
-   "usd": 2848.56
   }
  ],
  "monthly": [
@@ -1132,8 +1132,8 @@
   },
   {
    "month": "2025-12",
-   "count": 17,
-   "eqty": 54314957.8
+   "count": 18,
+   "eqty": 55499653.9
   },
   {
    "month": "2026-01",
@@ -1189,6 +1189,11 @@
    "month": "2026-11",
    "count": 3,
    "eqty": 3348567.64
+  },
+  {
+   "month": "2026-12",
+   "count": 1,
+   "eqty": 74510365.21
   }
  ],
  "pivot": [
@@ -1218,6 +1223,15 @@
    "avg_eqty": 6139513.03,
    "recipients": 1,
    "last": "2026-06-02T07:20:59.000Z"
+  },
+  {
+   "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "label": "Gate.io (exchange)",
+   "count": 3,
+   "total_eqty": 80371699.05,
+   "avg_eqty": 26790566.35,
+   "recipients": 3,
+   "last": "2026-12-10T10:36:06.000Z"
   },
   {
    "sender": "0x039ac6fbcebf02b54259bc690e13540693d9eb8d",
@@ -1254,15 +1268,6 @@
    "avg_eqty": 3388927.78,
    "recipients": 2,
    "last": "2025-12-12T02:50:33.000Z"
-  },
-  {
-   "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "label": "Gate.io (exchange)",
-   "count": 2,
-   "total_eqty": 5861333.84,
-   "avg_eqty": 2930666.92,
-   "recipients": 2,
-   "last": "2026-02-13T12:38:11.000Z"
   },
   {
    "sender": "0x0a7c1dc216264437a8986a3301cef56c01802c0d",
@@ -1433,7 +1438,7 @@
   "usd_min": 10000
  },
  "coverage": {
-  "candidates": 832,
+  "candidates": 834,
   "limit": 5000,
   "truncated": false
  }
