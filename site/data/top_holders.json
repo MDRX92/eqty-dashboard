@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:04:48+00:00",
+ "updated_at": "2026-12-11T21:19:35+00:00",
  "rows": [
   {
    "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
@@ -53,9 +53,9 @@
   },
   {
    "address": "0x498581ff718922c3f8e6a244956af099b2652b2b",
-   "balance": 6542232.45,
-   "cumulative_pct": 48.01,
-   "pct_of_supply": 2.24,
+   "balance": 6471441.32,
+   "cumulative_pct": 47.98,
+   "pct_of_supply": 2.21,
    "rank": 6,
    "total_holders": 1419,
    "label": "Uniswap v4 PoolManager",
@@ -64,7 +64,7 @@
   {
    "address": "0x31722ae60fcba067529d9ff7cf3e4fc6cc2fb04a",
    "balance": 6015780.44,
-   "cumulative_pct": 50.06,
+   "cumulative_pct": 50.04,
    "pct_of_supply": 2.06,
    "rank": 7,
    "total_holders": 1419,
@@ -74,7 +74,7 @@
   {
    "address": "0x568a29dfb227afeb2edbf3b0b7cffc4644e0e9a4",
    "balance": 4454073.22,
-   "cumulative_pct": 51.59,
+   "cumulative_pct": 51.56,
    "pct_of_supply": 1.52,
    "rank": 8,
    "total_holders": 1419,
@@ -84,7 +84,7 @@
   {
    "address": "0x83fbde0ac75ab02b17bd3ce9f0006cf732fc0f0d",
    "balance": 3268343.8,
-   "cumulative_pct": 52.71,
+   "cumulative_pct": 52.68,
    "pct_of_supply": 1.12,
    "rank": 9,
    "total_holders": 1419,
@@ -93,9 +93,9 @@
   },
   {
    "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "balance": 2889030.33,
-   "cumulative_pct": 53.69,
-   "pct_of_supply": 0.99,
+   "balance": 2975821.46,
+   "cumulative_pct": 53.7,
+   "pct_of_supply": 1.02,
    "rank": 10,
    "total_holders": 1419,
    "label": "Gate.io (exchange)",
@@ -114,7 +114,7 @@
   {
    "address": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
    "balance": 2567304.78,
-   "cumulative_pct": 55.51,
+   "cumulative_pct": 55.52,
    "pct_of_supply": 0.88,
    "rank": 12,
    "total_holders": 1419,
@@ -124,7 +124,7 @@
   {
    "address": "0x37ca7fa6b0032213e2de9e3237210eaf2604cd69",
    "balance": 2564995.91,
-   "cumulative_pct": 56.39,
+   "cumulative_pct": 56.4,
    "pct_of_supply": 0.88,
    "rank": 13,
    "total_holders": 1419,
@@ -144,7 +144,7 @@
   {
    "address": "0x7f15700f3ac0d5f7c445b99c5f8546d0f0552d3e",
    "balance": 2235024,
-   "cumulative_pct": 57.98,
+   "cumulative_pct": 57.99,
    "pct_of_supply": 0.76,
    "rank": 15,
    "total_holders": 1419,
@@ -164,7 +164,7 @@
   {
    "address": "0x08843960ebb5780f605645ba4fe00dd926a1ca0e",
    "balance": 2063333,
-   "cumulative_pct": 59.4,
+   "cumulative_pct": 59.41,
    "pct_of_supply": 0.71,
    "rank": 17,
    "total_holders": 1419,
@@ -174,7 +174,7 @@
   {
    "address": "0xa9b04c15540a668ecde0b02d68d97f75d25917f6",
    "balance": 2047470.26,
-   "cumulative_pct": 60.1,
+   "cumulative_pct": 60.11,
    "pct_of_supply": 0.7,
    "rank": 18,
    "total_holders": 1419,
@@ -194,7 +194,7 @@
   {
    "address": "0x34de214e763e06f4fd3aee2b27eca1659685df01",
    "balance": 2000000,
-   "cumulative_pct": 61.47,
+   "cumulative_pct": 61.48,
    "pct_of_supply": 0.68,
    "rank": 20,
    "total_holders": 1419,
@@ -224,7 +224,7 @@
   {
    "address": "0xd4251463da439108c56ac40427f110d0b99f1cf0",
    "balance": 1674265.53,
-   "cumulative_pct": 63.29,
+   "cumulative_pct": 63.3,
    "pct_of_supply": 0.57,
    "rank": 23,
    "total_holders": 1419,
@@ -264,7 +264,7 @@
   {
    "address": "0xc4e597f76e60a0e6a2aa4368306ce98a47a6812e",
    "balance": 1510010.19,
-   "cumulative_pct": 65.44,
+   "cumulative_pct": 65.45,
    "pct_of_supply": 0.52,
    "rank": 27,
    "total_holders": 1419,
@@ -314,7 +314,7 @@
   {
    "address": "0xc3b70ba34091337a5bb211e847982f5dc3238ed5",
    "balance": 1320000,
-   "cumulative_pct": 67.85,
+   "cumulative_pct": 67.86,
    "pct_of_supply": 0.45,
    "rank": 32,
    "total_holders": 1419,
@@ -344,7 +344,7 @@
   {
    "address": "0xa0ba601c986493416713b5423d30b2a390e55d73",
    "balance": 1213569.86,
-   "cumulative_pct": 69.13,
+   "cumulative_pct": 69.14,
    "pct_of_supply": 0.42,
    "rank": 35,
    "total_holders": 1419,
@@ -354,7 +354,7 @@
   {
    "address": "0x65432f3c4ab64d19555fecc717da494033721df4",
    "balance": 1192082,
-   "cumulative_pct": 69.54,
+   "cumulative_pct": 69.55,
    "pct_of_supply": 0.41,
    "rank": 36,
    "total_holders": 1419,
@@ -374,7 +374,7 @@
   {
    "address": "0x426f98f22faa9670a81d7ad055417d6e102692da",
    "balance": 1129871.87,
-   "cumulative_pct": 70.33,
+   "cumulative_pct": 70.34,
    "pct_of_supply": 0.39,
    "rank": 38,
    "total_holders": 1419,
@@ -384,7 +384,7 @@
   {
    "address": "0x84a5a1c35b06ed7345566be676157375b8cfa634",
    "balance": 1126407,
-   "cumulative_pct": 71.1,
+   "cumulative_pct": 71.11,
    "pct_of_supply": 0.39,
    "rank": 39,
    "total_holders": 1419,
@@ -394,7 +394,7 @@
   {
    "address": "0xe538db22da27f5238df46132a3593389151a9f36",
    "balance": 1126407,
-   "cumulative_pct": 71.1,
+   "cumulative_pct": 71.11,
    "pct_of_supply": 0.39,
    "rank": 40,
    "total_holders": 1419,
@@ -404,7 +404,7 @@
   {
    "address": "0x145854cedce8ea4a97f6b2c642b6e5c1d46415fb",
    "balance": 1055164.88,
-   "cumulative_pct": 71.46,
+   "cumulative_pct": 71.47,
    "pct_of_supply": 0.36,
    "rank": 41,
    "total_holders": 1419,
@@ -414,7 +414,7 @@
   {
    "address": "0x69b7faafcf804445026cbcabd49a1dfd6af7a880",
    "balance": 1053429,
-   "cumulative_pct": 71.82,
+   "cumulative_pct": 71.83,
    "pct_of_supply": 0.36,
    "rank": 42,
    "total_holders": 1419,
@@ -424,7 +424,7 @@
   {
    "address": "0x6fc8b695c2cb4bc26912e5e6461fb70681071f9e",
    "balance": 1039733.68,
-   "cumulative_pct": 72.18,
+   "cumulative_pct": 72.19,
    "pct_of_supply": 0.36,
    "rank": 43,
    "total_holders": 1419,
@@ -434,7 +434,7 @@
   {
    "address": "0x36178096f4635e16ba638773ece4ddfc038a703c",
    "balance": 1004263.9,
-   "cumulative_pct": 72.52,
+   "cumulative_pct": 72.53,
    "pct_of_supply": 0.34,
    "rank": 44,
    "total_holders": 1419,
@@ -454,7 +454,7 @@
   {
    "address": "0x156cca089b23f15e427041996a76554cb68dcc89",
    "balance": 952952,
-   "cumulative_pct": 73.18,
+   "cumulative_pct": 73.19,
    "pct_of_supply": 0.33,
    "rank": 46,
    "total_holders": 1419,
@@ -474,7 +474,7 @@
   {
    "address": "0xfa376f71cee096cf21a3c43900ae6c738a1d7bd9",
    "balance": 943048.39,
-   "cumulative_pct": 73.83,
+   "cumulative_pct": 73.84,
    "pct_of_supply": 0.32,
    "rank": 48,
    "total_holders": 1419,
@@ -494,7 +494,7 @@
   {
    "address": "0x98e7b2360f25de7479e5ea97a48bae136a5d9f9a",
    "balance": 915266.88,
-   "cumulative_pct": 74.46,
+   "cumulative_pct": 74.47,
    "pct_of_supply": 0.31,
    "rank": 50,
    "total_holders": 1419,
