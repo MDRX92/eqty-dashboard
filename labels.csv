@@ -7,6 +7,7 @@ address,label,type,confidence,note
 0x31722ae60fcba067529d9ff7cf3e4fc6cc2fb04a,Coinbase Smart Wallet,wallet,verified,Detected from AddOwner/Upgraded events
 0x66b277092e8ad5c0f136e299265826b4f1539283,Coinbase Smart Wallet,wallet,verified,Detected from AddOwner/Upgraded events
 0x0d0707963952f2fba59dd06f2b425ace40b492fe,Gate.io (exchange),exchange,verified,Gate.io hot wallet – tagged "Gate 1" on Etherscan-family explorers; holds EQTY deposited by Gate.io users
+0xc882b111a75c0c657fc507c04fbfcd2cc984f071,Gate.io (exchange),exchange,verified,Gate.io wallet – tagged "Gate 5" (#Gate #Exchange) on BaseScan and funded by Gate 1; received 74.5M EQTY from Gate 1 on 2026-12-10 (internal move)
 0x4207837d4cd914467eb76bf88c4d6e7ba11ccdf9,CoinSpot (exchange),exchange,verified,CoinSpot exchange wallet – tagged "CoinSpot 17" on BscScan; holds EQTY deposited by CoinSpot users
 0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f,Distribution wallet,distribution,estimated,Received 83.9M EQTY in one transfer and passed large amounts on to other top wallets
 0x2b253a24600ccd524a7264c2360cae49679a9495,Automated trader,trader,estimated,Very frequent trades of similar size – likely a market-making or trading bot
