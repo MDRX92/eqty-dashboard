@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:45:23+00:00",
+ "updated_at": "2026-12-18T15:04:36+00:00",
  "kpis": {
   "large_30d": 2,
   "large_30d_eqty": 75624308.85,
@@ -10,7 +10,7 @@
    "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "sender_label": "Gate.io (exchange)",
    "recipient": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
-   "recipient_label": "",
+   "recipient_label": "Gate.io (exchange)",
    "eqty": 74510365.21,
    "pct_supply": 25.585,
    "usd": 104816.72
@@ -24,7 +24,7 @@
    "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "sender_label": "Gate.io (exchange)",
    "recipient": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
-   "recipient_label": "",
+   "recipient_label": "Gate.io (exchange)",
    "eqty": 74510365.21,
    "pct_supply": 25.585,
    "usd": 104816.72

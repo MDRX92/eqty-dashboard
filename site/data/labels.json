@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:45:23+00:00",
+ "updated_at": "2026-12-18T15:04:36+00:00",
  "labels": {
   "0x2b253a24600ccd524a7264c2360cae49679a9495": {
    "label": "Automated trader",
@@ -12,7 +12,7 @@
    "label": "Automated trader",
    "type": "trader",
    "confidence": "estimated",
-   "note": "70 trades in 30d \u2013 very frequent trading, likely automated",
+   "note": "71 trades in 30d \u2013 very frequent trading, likely automated",
    "source": "auto"
   },
   "0x2f6c24fcace697f8f52d14c94a57e9eb1e2666a1": {
@@ -26,7 +26,7 @@
    "label": "Automated trader",
    "type": "trader",
    "confidence": "estimated",
-   "note": "63 trades in 30d \u2013 very frequent trading, likely automated",
+   "note": "64 trades in 30d \u2013 very frequent trading, likely automated",
    "source": "auto"
   },
   "0x14bb312b582252495aaf56f6eedeee5242fc3604": {
@@ -125,6 +125,13 @@
    "type": "exchange",
    "confidence": "verified",
    "note": "Gate.io hot wallet \u2013 tagged \"Gate 1\" on Etherscan-family explorers; holds EQTY deposited by Gate.io users",
+   "source": "manual"
+  },
+  "0xc882b111a75c0c657fc507c04fbfcd2cc984f071": {
+   "label": "Gate.io (exchange)",
+   "type": "exchange",
+   "confidence": "verified",
+   "note": "Gate.io wallet \u2013 tagged \"Gate 5\" (#Gate #Exchange) on BaseScan and funded by Gate 1; received 74.5M EQTY from Gate 1 on 2026-12-10 (internal move)",
    "source": "manual"
   },
   "0x4207837d4cd914467eb76bf88c4d6e7ba11ccdf9": {
