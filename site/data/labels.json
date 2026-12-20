@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:15:58+00:00",
+ "updated_at": "2026-12-20T10:22:10+00:00",
  "labels": {
   "0x2b253a24600ccd524a7264c2360cae49679a9495": {
    "label": "Automated trader",
@@ -19,14 +19,14 @@
    "label": "Automated trader",
    "type": "trader",
    "confidence": "estimated",
-   "note": "150 trades in 90d \u2013 very frequent trading, likely automated",
+   "note": "82 trades in 30d \u2013 very frequent trading, likely automated",
    "source": "auto"
   },
   "0xb6ff6531094d36c0f5b79d85836f2805993c1653": {
    "label": "Automated trader",
    "type": "trader",
    "confidence": "estimated",
-   "note": "65 trades in 30d \u2013 very frequent trading, likely automated",
+   "note": "67 trades in 30d \u2013 very frequent trading, likely automated",
    "source": "auto"
   },
   "0x14bb312b582252495aaf56f6eedeee5242fc3604": {
