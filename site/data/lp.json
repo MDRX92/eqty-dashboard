@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:22:10+00:00",
+ "updated_at": "2026-12-21T12:15:53+00:00",
  "kpis": {
   "owner": "EQTY DAO",
   "wallet": "0xa0f71c74054bcd9b1009b63770b7c6bdb227297c",
@@ -11,30 +11,30 @@
   "deposit_eqty": 4345361.71,
   "deposit_usd": 56662.36,
   "deposit_source": "on-chain transfers",
-  "now_eth": 5.238,
-  "now_eqty": 5629140.01,
-  "position_value_usd": 16237.62,
+  "now_eth": 5.249,
+  "now_eqty": 5617407.27,
+  "position_value_usd": 15839.85,
   "now_source": "on-chain (Uniswap v4 position)",
-  "hodl_value_usd": 16836.43,
-  "impermanent_loss_usd": -598.81,
-  "fees_usd": 3405.51,
-  "fees_eth": 1.24,
-  "fees_eqty": 1028620.0,
+  "hodl_value_usd": 16415.27,
+  "impermanent_loss_usd": -575.42,
+  "fees_usd": 3323.54,
+  "fees_eth": 1.2408,
+  "fees_eqty": 1029434.0,
   "fees_source": "on-chain (earned since deposit)",
-  "fees_hist_usd": 5884.35,
-  "fees_model_eth": 1.2401,
-  "fees_model_eqty": 1028629.0,
-  "eth_usd": 1549.97,
-  "eqty_usd": 0.0014422821940717346,
+  "fees_hist_usd": 5886.7,
+  "fees_model_eth": 1.2409,
+  "fees_model_eqty": 1029443.0,
+  "eth_usd": 1508.85,
+  "eqty_usd": 0.0014098902058944428,
   "position_nft": 367456,
   "fees_status": "ok",
   "fees_collected_eth": 0.0,
   "fees_collected_eqty": 0.0,
-  "fees_uncollected_eth": 1.24,
-  "fees_uncollected_eqty": 1028620.0,
-  "net_vs_deposit_usd": -37019.23,
-  "net_vs_hodl_usd": 2806.7,
-  "return_pct": -65.3,
+  "fees_uncollected_eth": 1.2408,
+  "fees_uncollected_eqty": 1029434.0,
+  "net_vs_deposit_usd": -37498.97,
+  "net_vs_hodl_usd": 2748.12,
+  "return_pct": -66.2,
   "in_range_now": true
  },
  "series": [
@@ -99,7 +99,7 @@
    "hodl_value": 51882.99,
    "fees_cum": 14.18,
    "fee_eth_cum": 0.000926,
-   "fee_eqty_cum": 1870.56,
+   "fee_eqty_cum": 1870.55,
    "eth": 6.362218,
    "eqty": 4634496.28,
    "in_range": true
@@ -176,7 +176,7 @@
    "hodl_value": 51905.36,
    "fees_cum": 179.04,
    "fee_eth_cum": 0.021514,
-   "fee_eqty_cum": 16281.79,
+   "fee_eqty_cum": 16281.78,
    "eth": 6.759294,
    "eqty": 4362241.38,
    "in_range": true
@@ -198,7 +198,7 @@
    "hodl_value": 51437.17,
    "fees_cum": 189.92,
    "fee_eth_cum": 0.022449,
-   "fee_eqty_cum": 17930.99,
+   "fee_eqty_cum": 17930.98,
    "eth": 6.527055,
    "eqty": 4517454.17,
    "in_range": true
@@ -231,7 +231,7 @@
    "hodl_value": 51481.94,
    "fees_cum": 227.69,
    "fee_eth_cum": 0.026308,
-   "fee_eqty_cum": 22258.89,
+   "fee_eqty_cum": 22258.88,
    "eth": 6.107041,
    "eqty": 4828143.91,
    "in_range": true
@@ -242,7 +242,7 @@
    "hodl_value": 48099.66,
    "fees_cum": 215.88,
    "fee_eth_cum": 0.026909,
-   "fee_eqty_cum": 22745.89,
+   "fee_eqty_cum": 22745.88,
    "eth": 5.794347,
    "eqty": 5088696.65,
    "in_range": true
@@ -253,7 +253,7 @@
    "hodl_value": 48034.83,
    "fees_cum": 218.4,
    "fee_eth_cum": 0.027384,
-   "fee_eqty_cum": 22745.89,
+   "fee_eqty_cum": 22745.88,
    "eth": 5.972148,
    "eqty": 4937197.6,
    "in_range": true
@@ -286,7 +286,7 @@
    "hodl_value": 45927.32,
    "fees_cum": 225.36,
    "fee_eth_cum": 0.029534,
-   "fee_eqty_cum": 24697.42,
+   "fee_eqty_cum": 24697.41,
    "eth": 5.853753,
    "eqty": 5037054.28,
    "in_range": true
@@ -297,7 +297,7 @@
    "hodl_value": 46766.38,
    "fees_cum": 234.08,
    "fee_eth_cum": 0.030227,
-   "fee_eqty_cum": 24970.42,
+   "fee_eqty_cum": 24970.41,
    "eth": 5.976354,
    "eqty": 4933722.75,
    "in_range": true
@@ -308,7 +308,7 @@
    "hodl_value": 45474.08,
    "fees_cum": 232.78,
    "fee_eth_cum": 0.030889,
-   "fee_eqty_cum": 25436.73,
+   "fee_eqty_cum": 25436.72,
    "eth": 6.087767,
    "eqty": 4843430.31,
    "in_range": true
@@ -319,7 +319,7 @@
    "hodl_value": 41675.52,
    "fees_cum": 217.71,
    "fee_eth_cum": 0.031431,
-   "fee_eqty_cum": 26080.52,
+   "fee_eqty_cum": 26080.51,
    "eth": 6.043257,
    "eqty": 4879102.76,
    "in_range": true
@@ -330,7 +330,7 @@
    "hodl_value": 41463.03,
    "fees_cum": 219.77,
    "fee_eth_cum": 0.032059,
-   "fee_eqty_cum": 26223.4,
+   "fee_eqty_cum": 26223.39,
    "eth": 6.13905,
    "eqty": 4802969.94,
    "in_range": true
@@ -352,7 +352,7 @@
    "hodl_value": 43176.95,
    "fees_cum": 249.51,
    "fee_eth_cum": 0.035279,
-   "fee_eqty_cum": 28029.58,
+   "fee_eqty_cum": 28029.57,
    "eth": 6.453323,
    "eqty": 4569068.1,
    "in_range": true
@@ -374,7 +374,7 @@
    "hodl_value": 51415.39,
    "fees_cum": 368.92,
    "fee_eth_cum": 0.046023,
-   "fee_eqty_cum": 32762.01,
+   "fee_eqty_cum": 32762.0,
    "eth": 7.348937,
    "eqty": 4012236.39,
    "in_range": true
@@ -385,7 +385,7 @@
    "hodl_value": 62709.54,
    "fees_cum": 731.85,
    "fee_eth_cum": 0.086477,
-   "fee_eqty_cum": 47897.16,
+   "fee_eqty_cum": 47897.15,
    "eth": 8.505725,
    "eqty": 3466567.81,
    "in_range": true
@@ -396,7 +396,7 @@
    "hodl_value": 55311.68,
    "fees_cum": 779.41,
    "fee_eth_cum": 0.103551,
-   "fee_eqty_cum": 57567.79,
+   "fee_eqty_cum": 57567.77,
    "eth": 7.757314,
    "eqty": 3801015.83,
    "in_range": true
@@ -407,7 +407,7 @@
    "hodl_value": 49336.91,
    "fees_cum": 749.29,
    "fee_eth_cum": 0.110394,
-   "fee_eqty_cum": 62004.69,
+   "fee_eqty_cum": 62004.67,
    "eth": 7.113619,
    "eqty": 4144961.27,
    "in_range": true
@@ -418,7 +418,7 @@
    "hodl_value": 45157.11,
    "fees_cum": 742.13,
    "fee_eth_cum": 0.117478,
-   "fee_eqty_cum": 67790.78,
+   "fee_eqty_cum": 67790.77,
    "eth": 6.646556,
    "eqty": 4436233.38,
    "in_range": true
@@ -429,7 +429,7 @@
    "hodl_value": 40866.54,
    "fees_cum": 700.67,
    "fee_eth_cum": 0.121762,
-   "fee_eqty_cum": 71000.61,
+   "fee_eqty_cum": 71000.59,
    "eth": 6.40045,
    "eqty": 4606812.85,
    "in_range": true
@@ -440,7 +440,7 @@
    "hodl_value": 45473.79,
    "fees_cum": 864.49,
    "fee_eth_cum": 0.136795,
-   "fee_eqty_cum": 78463.58,
+   "fee_eqty_cum": 78463.56,
    "eth": 7.146424,
    "eqty": 4125933.97,
    "in_range": true
@@ -451,7 +451,7 @@
    "hodl_value": 45127.2,
    "fees_cum": 917.44,
    "fee_eth_cum": 0.145814,
-   "fee_eqty_cum": 84203.64,
+   "fee_eqty_cum": 84203.61,
    "eth": 7.164309,
    "eqty": 4115634.11,
    "in_range": true
@@ -462,7 +462,7 @@
    "hodl_value": 43012.67,
    "fees_cum": 939.93,
    "fee_eth_cum": 0.156189,
-   "fee_eqty_cum": 90475.15,
+   "fee_eqty_cum": 90475.13,
    "eth": 6.882623,
    "eqty": 4284075.29,
    "in_range": true
@@ -473,7 +473,7 @@
    "hodl_value": 42763.76,
    "fees_cum": 988.2,
    "fee_eth_cum": 0.164949,
-   "fee_eqty_cum": 95924.38,
+   "fee_eqty_cum": 95924.36,
    "eth": 6.968975,
    "eqty": 4230991.59,
    "in_range": true
@@ -483,8 +483,8 @@
    "pos_value": 41266.1,
    "hodl_value": 41367.81,
    "fees_cum": 970.46,
-   "fee_eth_cum": 0.166989,
-   "fee_eqty_cum": 97481.21,
+   "fee_eth_cum": 0.166988,
+   "fee_eqty_cum": 97481.18,
    "eth": 6.825379,
    "eqty": 4320005.36,
    "in_range": true
@@ -495,7 +495,7 @@
    "hodl_value": 39442.29,
    "fees_cum": 979.36,
    "fee_eth_cum": 0.175937,
-   "fee_eqty_cum": 103492.24,
+   "fee_eqty_cum": 103492.21,
    "eth": 6.668922,
    "eqty": 4421355.47,
    "in_range": true
@@ -506,7 +506,7 @@
    "hodl_value": 36599.37,
    "fees_cum": 917.52,
    "fee_eth_cum": 0.177457,
-   "fee_eqty_cum": 104538.63,
+   "fee_eqty_cum": 104538.6,
    "eth": 6.620088,
    "eqty": 4453969.72,
    "in_range": true
@@ -517,7 +517,7 @@
    "hodl_value": 33199.08,
    "fees_cum": 883.37,
    "fee_eth_cum": 0.184996,
-   "fee_eqty_cum": 112672.91,
+   "fee_eqty_cum": 112672.88,
    "eth": 5.982029,
    "eqty": 4929042.41,
    "in_range": true
@@ -528,7 +528,7 @@
    "hodl_value": 33382.11,
    "fees_cum": 894.59,
    "fee_eth_cum": 0.186048,
-   "fee_eqty_cum": 113568.86,
+   "fee_eqty_cum": 113568.83,
    "eth": 5.843184,
    "eqty": 5046165.38,
    "in_range": true
@@ -539,7 +539,7 @@
    "hodl_value": 33756.44,
    "fees_cum": 927.68,
    "fee_eth_cum": 0.189855,
-   "fee_eqty_cum": 117251.85,
+   "fee_eqty_cum": 117251.82,
    "eth": 5.817153,
    "eqty": 5068746.7,
    "in_range": true
@@ -550,7 +550,7 @@
    "hodl_value": 33784.03,
    "fees_cum": 932.8,
    "fee_eth_cum": 0.190368,
-   "fee_eqty_cum": 118045.47,
+   "fee_eqty_cum": 118045.43,
    "eth": 5.680843,
    "eqty": 5190368.9,
    "in_range": true
@@ -561,7 +561,7 @@
    "hodl_value": 33711.85,
    "fees_cum": 940.79,
    "fee_eth_cum": 0.191847,
-   "fee_eqty_cum": 119764.55,
+   "fee_eqty_cum": 119764.52,
    "eth": 5.568181,
    "eqty": 5295387.11,
    "in_range": true
@@ -572,7 +572,7 @@
    "hodl_value": 34344.58,
    "fees_cum": 961.35,
    "fee_eth_cum": 0.192411,
-   "fee_eqty_cum": 120131.28,
+   "fee_eqty_cum": 120131.25,
    "eth": 5.545821,
    "eqty": 5316736.9,
    "in_range": true
@@ -583,7 +583,7 @@
    "hodl_value": 35893.32,
    "fees_cum": 1027.88,
    "fee_eth_cum": 0.196422,
-   "fee_eqty_cum": 123419.13,
+   "fee_eqty_cum": 123419.1,
    "eth": 5.828509,
    "eqty": 5058870.74,
    "in_range": true
@@ -594,7 +594,7 @@
    "hodl_value": 35441.03,
    "fees_cum": 1021.25,
    "fee_eth_cum": 0.197641,
-   "fee_eqty_cum": 124182.02,
+   "fee_eqty_cum": 124181.99,
    "eth": 5.798091,
    "eqty": 5085410.55,
    "in_range": true
@@ -605,7 +605,7 @@
    "hodl_value": 35380.43,
    "fees_cum": 1034.75,
    "fee_eth_cum": 0.200287,
-   "fee_eqty_cum": 126303.51,
+   "fee_eqty_cum": 126303.48,
    "eth": 5.767778,
    "eqty": 5112137.51,
    "in_range": true
@@ -616,7 +616,7 @@
    "hodl_value": 31170.0,
    "fees_cum": 947.59,
    "fee_eth_cum": 0.206316,
-   "fee_eqty_cum": 133079.16,
+   "fee_eqty_cum": 133079.13,
    "eth": 5.381394,
    "eqty": 5479188.39,
    "in_range": true
@@ -627,7 +627,7 @@
    "hodl_value": 31925.91,
    "fees_cum": 982.5,
    "fee_eth_cum": 0.20802,
-   "fee_eqty_cum": 135594.16,
+   "fee_eqty_cum": 135594.12,
    "eth": 5.332846,
    "eqty": 5529068.98,
    "in_range": true
@@ -638,7 +638,7 @@
    "hodl_value": 34906.23,
    "fees_cum": 1088.75,
    "fee_eth_cum": 0.210433,
-   "fee_eqty_cum": 137693.09,
+   "fee_eqty_cum": 137693.05,
    "eth": 5.517471,
    "eqty": 5344056.01,
    "in_range": true
@@ -649,7 +649,7 @@
    "hodl_value": 36385.1,
    "fees_cum": 1159.96,
    "fee_eth_cum": 0.214625,
-   "fee_eqty_cum": 141088.18,
+   "fee_eqty_cum": 141088.15,
    "eth": 5.614579,
    "eqty": 5251627.15,
    "in_range": true
@@ -660,7 +660,7 @@
    "hodl_value": 35817.47,
    "fees_cum": 1163.53,
    "fee_eth_cum": 0.218067,
-   "fee_eqty_cum": 144287.66,
+   "fee_eqty_cum": 144287.62,
    "eth": 5.674559,
    "eqty": 5196116.88,
    "in_range": true
@@ -671,7 +671,7 @@
    "hodl_value": 34468.24,
    "fees_cum": 1129.35,
    "fee_eth_cum": 0.219546,
-   "fee_eqty_cum": 146071.71,
+   "fee_eqty_cum": 146071.67,
    "eth": 5.541416,
    "eqty": 5320963.54,
    "in_range": true
@@ -682,7 +682,7 @@
    "hodl_value": 34666.16,
    "fees_cum": 1142.23,
    "fee_eth_cum": 0.220717,
-   "fee_eqty_cum": 146938.49,
+   "fee_eqty_cum": 146938.46,
    "eth": 5.553371,
    "eqty": 5309508.7,
    "in_range": true
@@ -693,7 +693,7 @@
    "hodl_value": 34689.31,
    "fees_cum": 1155.68,
    "fee_eth_cum": 0.222579,
-   "fee_eqty_cum": 149395.1,
+   "fee_eqty_cum": 149395.06,
    "eth": 5.393494,
    "eqty": 5466896.6,
    "in_range": true
@@ -704,7 +704,7 @@
    "hodl_value": 36459.27,
    "fees_cum": 1229.81,
    "fee_eth_cum": 0.224814,
-   "fee_eqty_cum": 151567.11,
+   "fee_eqty_cum": 151567.07,
    "eth": 5.523364,
    "eqty": 5338354.43,
    "in_range": true
@@ -715,7 +715,7 @@
    "hodl_value": 43294.34,
    "fees_cum": 1630.55,
    "fee_eth_cum": 0.250977,
-   "fee_eqty_cum": 167775.86,
+   "fee_eqty_cum": 167775.82,
    "eth": 6.443952,
    "eqty": 4575712.46,
    "in_range": true
@@ -726,7 +726,7 @@
    "hodl_value": 40687.45,
    "fees_cum": 1571.85,
    "fee_eth_cum": 0.256584,
-   "fee_eqty_cum": 172935.14,
+   "fee_eqty_cum": 172935.09,
    "eth": 6.298237,
    "eqty": 4681575.94,
    "in_range": true
@@ -737,7 +737,7 @@
    "hodl_value": 37765.01,
    "fees_cum": 1467.04,
    "fee_eth_cum": 0.258032,
-   "fee_eqty_cum": 174624.47,
+   "fee_eqty_cum": 174624.42,
    "eth": 5.879268,
    "eqty": 5015195.01,
    "in_range": true
@@ -748,7 +748,7 @@
    "hodl_value": 36317.08,
    "fees_cum": 1418.41,
    "fee_eth_cum": 0.259363,
-   "fee_eqty_cum": 175895.13,
+   "fee_eqty_cum": 175895.09,
    "eth": 5.748367,
    "eqty": 5129400.36,
    "in_range": true
@@ -758,8 +758,8 @@
    "pos_value": 38229.32,
    "hodl_value": 38501.72,
    "fees_cum": 1550.31,
-   "fee_eth_cum": 0.267334,
-   "fee_eqty_cum": 180536.2,
+   "fee_eth_cum": 0.267333,
+   "fee_eqty_cum": 180536.16,
    "eth": 6.176799,
    "eqty": 4773616.97,
    "in_range": true
@@ -770,7 +770,7 @@
    "hodl_value": 38653.13,
    "fees_cum": 1588.3,
    "fee_eth_cum": 0.272547,
-   "fee_eqty_cum": 184178.61,
+   "fee_eqty_cum": 184178.57,
    "eth": 6.319712,
    "eqty": 4665667.03,
    "in_range": true
@@ -781,7 +781,7 @@
    "hodl_value": 36423.65,
    "fees_cum": 1511.74,
    "fee_eth_cum": 0.274614,
-   "fee_eqty_cum": 186877.92,
+   "fee_eqty_cum": 186877.87,
    "eth": 6.147081,
    "eqty": 4796695.36,
    "in_range": true
@@ -792,7 +792,7 @@
    "hodl_value": 35447.17,
    "fees_cum": 1479.36,
    "fee_eth_cum": 0.276344,
-   "fee_eqty_cum": 187973.03,
+   "fee_eqty_cum": 187972.98,
    "eth": 6.043251,
    "eqty": 4879107.68,
    "in_range": true
@@ -803,7 +803,7 @@
    "hodl_value": 35432.6,
    "fees_cum": 1488.93,
    "fee_eth_cum": 0.27808,
-   "fee_eqty_cum": 189187.26,
+   "fee_eqty_cum": 189187.22,
    "eth": 6.140645,
    "eqty": 4801722.41,
    "in_range": true
@@ -814,7 +814,7 @@
    "hodl_value": 35798.18,
    "fees_cum": 1516.11,
    "fee_eth_cum": 0.279976,
-   "fee_eqty_cum": 191164.28,
+   "fee_eqty_cum": 191164.23,
    "eth": 6.025966,
    "eqty": 4893102.98,
    "in_range": true
@@ -825,7 +825,7 @@
    "hodl_value": 35974.73,
    "fees_cum": 1525.57,
    "fee_eth_cum": 0.280443,
-   "fee_eqty_cum": 191460.17,
+   "fee_eqty_cum": 191460.12,
    "eth": 5.970793,
    "eqty": 4938318.16,
    "in_range": true
@@ -836,7 +836,7 @@
    "hodl_value": 35373.72,
    "fees_cum": 1512.22,
    "fee_eth_cum": 0.28242,
-   "fee_eqty_cum": 193559.93,
+   "fee_eqty_cum": 193559.88,
    "eth": 5.85047,
    "eqty": 5039880.94,
    "in_range": true
@@ -847,7 +847,7 @@
    "hodl_value": 35693.25,
    "fees_cum": 1529.39,
    "fee_eth_cum": 0.282893,
-   "fee_eqty_cum": 194274.77,
+   "fee_eqty_cum": 194274.72,
    "eth": 5.807921,
    "eqty": 5076803.08,
    "in_range": true
@@ -858,7 +858,7 @@
    "hodl_value": 35133.38,
    "fees_cum": 1515.61,
    "fee_eth_cum": 0.284622,
-   "fee_eqty_cum": 195651.98,
+   "fee_eqty_cum": 195651.93,
    "eth": 5.846013,
    "eqty": 5043723.47,
    "in_range": true
@@ -868,8 +868,8 @@
    "pos_value": 34359.05,
    "hodl_value": 34832.99,
    "fees_cum": 1506.33,
-   "fee_eth_cum": 0.285332,
-   "fee_eqty_cum": 196097.29,
+   "fee_eth_cum": 0.285331,
+   "fee_eqty_cum": 196097.24,
    "eth": 5.853351,
    "eqty": 5037400.42,
    "in_range": true
@@ -880,7 +880,7 @@
    "hodl_value": 34555.56,
    "fees_cum": 1496.61,
    "fee_eth_cum": 0.285717,
-   "fee_eqty_cum": 196625.02,
+   "fee_eqty_cum": 196624.97,
    "eth": 5.789107,
    "eqty": 5093302.77,
    "in_range": true
@@ -891,7 +891,7 @@
    "hodl_value": 34933.56,
    "fees_cum": 1520.99,
    "fee_eth_cum": 0.287082,
-   "fee_eqty_cum": 197616.52,
+   "fee_eqty_cum": 197616.47,
    "eth": 5.849529,
    "eqty": 5040692.22,
    "in_range": true
@@ -902,7 +902,7 @@
    "hodl_value": 34433.84,
    "fees_cum": 1504.37,
    "fee_eth_cum": 0.287984,
-   "fee_eqty_cum": 198548.14,
+   "fee_eqty_cum": 198548.09,
    "eth": 5.788019,
    "eqty": 5094260.25,
    "in_range": true
@@ -913,7 +913,7 @@
    "hodl_value": 34537.64,
    "fees_cum": 1511.48,
    "fee_eth_cum": 0.288481,
-   "fee_eqty_cum": 198898.02,
+   "fee_eqty_cum": 198897.97,
    "eth": 5.782272,
    "eqty": 5099322.72,
    "in_range": true
@@ -924,7 +924,7 @@
    "hodl_value": 35021.41,
    "fees_cum": 1535.18,
    "fee_eth_cum": 0.288836,
-   "fee_eqty_cum": 199261.9,
+   "fee_eqty_cum": 199261.85,
    "eth": 5.80541,
    "eqty": 5078999.62,
    "in_range": true
@@ -935,7 +935,7 @@
    "hodl_value": 38430.88,
    "fees_cum": 1795.24,
    "fee_eth_cum": 0.30671,
-   "fee_eqty_cum": 211314.27,
+   "fee_eqty_cum": 211314.22,
    "eth": 6.460163,
    "eqty": 4564230.6,
    "in_range": true
@@ -946,7 +946,7 @@
    "hodl_value": 39327.32,
    "fees_cum": 1948.65,
    "fee_eth_cum": 0.326082,
-   "fee_eqty_cum": 223301.94,
+   "fee_eqty_cum": 223301.88,
    "eth": 6.58451,
    "eqty": 4478036.03,
    "in_range": true
@@ -957,7 +957,7 @@
    "hodl_value": 39585.53,
    "fees_cum": 1992.95,
    "fee_eth_cum": 0.331027,
-   "fee_eqty_cum": 227006.16,
+   "fee_eqty_cum": 227006.1,
    "eth": 6.617035,
    "eqty": 4456025.05,
    "in_range": true
@@ -968,7 +968,7 @@
    "hodl_value": 39898.24,
    "fees_cum": 2019.68,
    "fee_eth_cum": 0.332862,
-   "fee_eqty_cum": 228641.71,
+   "fee_eqty_cum": 228641.65,
    "eth": 6.458704,
    "eqty": 4565261.83,
    "in_range": true
@@ -979,7 +979,7 @@
    "hodl_value": 40033.83,
    "fees_cum": 2033.94,
    "fee_eth_cum": 0.334352,
-   "fee_eqty_cum": 229410.04,
+   "fee_eqty_cum": 229409.98,
    "eth": 6.410653,
    "eqty": 4599480.69,
    "in_range": true
@@ -990,7 +990,7 @@
    "hodl_value": 39848.73,
    "fees_cum": 2030.9,
    "fee_eth_cum": 0.335147,
-   "fee_eqty_cum": 230595.86,
+   "fee_eqty_cum": 230595.8,
    "eth": 6.311378,
    "eqty": 4671827.94,
    "in_range": true
@@ -1001,7 +1001,7 @@
    "hodl_value": 39029.19,
    "fees_cum": 1997.33,
    "fee_eth_cum": 0.336643,
-   "fee_eqty_cum": 232201.77,
+   "fee_eqty_cum": 232201.71,
    "eth": 6.068606,
    "eqty": 4858722.76,
    "in_range": true
@@ -1012,7 +1012,7 @@
    "hodl_value": 39511.47,
    "fees_cum": 2029.85,
    "fee_eth_cum": 0.338013,
-   "fee_eqty_cum": 233173.86,
+   "fee_eqty_cum": 233173.8,
    "eth": 6.030672,
    "eqty": 4889284.72,
    "in_range": true
@@ -1023,7 +1023,7 @@
    "hodl_value": 39500.54,
    "fees_cum": 2035.09,
    "fee_eth_cum": 0.338782,
-   "fee_eqty_cum": 233729.85,
+   "fee_eqty_cum": 233729.79,
    "eth": 6.113476,
    "eqty": 4823061.84,
    "in_range": true
@@ -1034,7 +1034,7 @@
    "hodl_value": 38255.47,
    "fees_cum": 1973.07,
    "fee_eth_cum": 0.339176,
-   "fee_eqty_cum": 234048.77,
+   "fee_eqty_cum": 234048.71,
    "eth": 6.08537,
    "eqty": 4845338.07,
    "in_range": true
@@ -1045,7 +1045,7 @@
    "hodl_value": 38081.64,
    "fees_cum": 1970.81,
    "fee_eth_cum": 0.340089,
-   "fee_eqty_cum": 235025.77,
+   "fee_eqty_cum": 235025.71,
    "eth": 6.091043,
    "eqty": 4840825.28,
    "in_range": true
@@ -1056,7 +1056,7 @@
    "hodl_value": 37471.44,
    "fees_cum": 1941.91,
    "fee_eth_cum": 0.340738,
-   "fee_eqty_cum": 235487.63,
+   "fee_eqty_cum": 235487.57,
    "eth": 6.007418,
    "eqty": 4908210.45,
    "in_range": true
@@ -1067,7 +1067,7 @@
    "hodl_value": 38804.99,
    "fees_cum": 2033.11,
    "fee_eth_cum": 0.343969,
-   "fee_eqty_cum": 237817.88,
+   "fee_eqty_cum": 237817.82,
    "eth": 6.203544,
    "eqty": 4753036.52,
    "in_range": true
@@ -1078,7 +1078,7 @@
    "hodl_value": 37514.11,
    "fees_cum": 1970.91,
    "fee_eth_cum": 0.345383,
-   "fee_eqty_cum": 238983.69,
+   "fee_eqty_cum": 238983.63,
    "eth": 5.948256,
    "eqty": 4957028.28,
    "in_range": true
@@ -1089,7 +1089,7 @@
    "hodl_value": 38547.12,
    "fees_cum": 2030.99,
    "fee_eth_cum": 0.346055,
-   "fee_eqty_cum": 239675.02,
+   "fee_eqty_cum": 239674.96,
    "eth": 6.019482,
    "eqty": 4898374.25,
    "in_range": true
@@ -1100,7 +1100,7 @@
    "hodl_value": 40667.92,
    "fees_cum": 2159.6,
    "fee_eth_cum": 0.348622,
-   "fee_eqty_cum": 241654.58,
+   "fee_eqty_cum": 241654.52,
    "eth": 6.02929,
    "eqty": 4890405.6,
    "in_range": true
@@ -1111,7 +1111,7 @@
    "hodl_value": 41305.85,
    "fees_cum": 2207.63,
    "fee_eth_cum": 0.350729,
-   "fee_eqty_cum": 242838.38,
+   "fee_eqty_cum": 242838.32,
    "eth": 6.167547,
    "eqty": 4780777.99,
    "in_range": true
@@ -1122,7 +1122,7 @@
    "hodl_value": 40434.25,
    "fees_cum": 2172.95,
    "fee_eth_cum": 0.352505,
-   "fee_eqty_cum": 244599.06,
+   "fee_eqty_cum": 244599.0,
    "eth": 6.082786,
    "eqty": 4847396.07,
    "in_range": true
@@ -1133,7 +1133,7 @@
    "hodl_value": 40051.51,
    "fees_cum": 2155.99,
    "fee_eth_cum": 0.353075,
-   "fee_eqty_cum": 245331.23,
+   "fee_eqty_cum": 245331.17,
    "eth": 6.000795,
    "eqty": 4913627.54,
    "in_range": true
@@ -1144,7 +1144,7 @@
    "hodl_value": 40085.24,
    "fees_cum": 2160.64,
    "fee_eth_cum": 0.353576,
-   "fee_eqty_cum": 245797.96,
+   "fee_eqty_cum": 245797.89,
    "eth": 5.955118,
    "eqty": 4951316.05,
    "in_range": true
@@ -1155,7 +1155,7 @@
    "hodl_value": 37087.94,
    "fees_cum": 2021.4,
    "fee_eth_cum": 0.357282,
-   "fee_eqty_cum": 249988.99,
+   "fee_eqty_cum": 249988.92,
    "eth": 5.665961,
    "eqty": 5204001.77,
    "in_range": true
@@ -1166,7 +1166,7 @@
    "hodl_value": 36936.52,
    "fees_cum": 2023.37,
    "fee_eth_cum": 0.358918,
-   "fee_eqty_cum": 250354.8,
+   "fee_eqty_cum": 250354.74,
    "eth": 5.906907,
    "eqty": 4991727.97,
    "in_range": true
@@ -1177,7 +1177,7 @@
    "hodl_value": 36355.92,
    "fees_cum": 2000.32,
    "fee_eth_cum": 0.359841,
-   "fee_eqty_cum": 251297.82,
+   "fee_eqty_cum": 251297.76,
    "eth": 6.07638,
    "eqty": 4852506.47,
    "in_range": true
@@ -1188,7 +1188,7 @@
    "hodl_value": 36416.74,
    "fees_cum": 2004.16,
    "fee_eth_cum": 0.360126,
-   "fee_eqty_cum": 251340.14,
+   "fee_eqty_cum": 251340.08,
    "eth": 6.042047,
    "eqty": 4880080.17,
    "in_range": true
@@ -1199,7 +1199,7 @@
    "hodl_value": 37470.95,
    "fees_cum": 2106.42,
    "fee_eth_cum": 0.366665,
-   "fee_eqty_cum": 256514.49,
+   "fee_eqty_cum": 256514.43,
    "eth": 6.325751,
    "eqty": 4661213.35,
    "in_range": true
@@ -1210,7 +1210,7 @@
    "hodl_value": 33978.07,
    "fees_cum": 1918.22,
    "fee_eth_cum": 0.369599,
-   "fee_eqty_cum": 259549.45,
+   "fee_eqty_cum": 259549.38,
    "eth": 5.63212,
    "eqty": 5235270.85,
    "in_range": true
@@ -1221,7 +1221,7 @@
    "hodl_value": 34674.48,
    "fees_cum": 1966.4,
    "fee_eth_cum": 0.37065,
-   "fee_eqty_cum": 260085.13,
+   "fee_eqty_cum": 260085.07,
    "eth": 5.878121,
    "eqty": 5016173.68,
    "in_range": true
@@ -1232,7 +1232,7 @@
    "hodl_value": 34985.26,
    "fees_cum": 2010.34,
    "fee_eth_cum": 0.374992,
-   "fee_eqty_cum": 263493.68,
+   "fee_eqty_cum": 263493.61,
    "eth": 5.990398,
    "eqty": 4922155.75,
    "in_range": true
@@ -1243,7 +1243,7 @@
    "hodl_value": 35680.94,
    "fees_cum": 2063.77,
    "fee_eth_cum": 0.377282,
-   "fee_eqty_cum": 265289.0,
+   "fee_eqty_cum": 265288.93,
    "eth": 6.006234,
    "eqty": 4909178.19,
    "in_range": true
@@ -1254,7 +1254,7 @@
    "hodl_value": 36390.26,
    "fees_cum": 2114.31,
    "fee_eth_cum": 0.378765,
-   "fee_eqty_cum": 266792.88,
+   "fee_eqty_cum": 266792.81,
    "eth": 5.98015,
    "eqty": 4930591.16,
    "in_range": true
@@ -1265,7 +1265,7 @@
    "hodl_value": 35784.98,
    "fees_cum": 2109.52,
    "fee_eth_cum": 0.383677,
-   "fee_eqty_cum": 270466.61,
+   "fee_eqty_cum": 270466.54,
    "eth": 6.132546,
    "eqty": 4808064.02,
    "in_range": true
@@ -1276,7 +1276,7 @@
    "hodl_value": 32798.24,
    "fees_cum": 1939.21,
    "fee_eth_cum": 0.38519,
-   "fee_eqty_cum": 271902.8,
+   "fee_eqty_cum": 271902.73,
    "eth": 5.940823,
    "eqty": 4963230.51,
    "in_range": true
@@ -1287,7 +1287,7 @@
    "hodl_value": 31270.05,
    "fees_cum": 1880.8,
    "fee_eth_cum": 0.390844,
-   "fee_eqty_cum": 276876.93,
+   "fee_eqty_cum": 276876.86,
    "eth": 6.047112,
    "eqty": 4875992.66,
    "in_range": true
@@ -1298,7 +1298,7 @@
    "hodl_value": 29158.54,
    "fees_cum": 1768.38,
    "fee_eth_cum": 0.394551,
-   "fee_eqty_cum": 278597.86,
+   "fee_eqty_cum": 278597.79,
    "eth": 6.089405,
    "eqty": 4842126.94,
    "in_range": true
@@ -1309,7 +1309,7 @@
    "hodl_value": 28544.45,
    "fees_cum": 1747.35,
    "fee_eth_cum": 0.397644,
-   "fee_eqty_cum": 281168.98,
+   "fee_eqty_cum": 281168.91,
    "eth": 6.192664,
    "eqty": 4761387.76,
    "in_range": true
@@ -1320,7 +1320,7 @@
    "hodl_value": 28955.62,
    "fees_cum": 1781.48,
    "fee_eth_cum": 0.399566,
-   "fee_eqty_cum": 282027.63,
+   "fee_eqty_cum": 282027.56,
    "eth": 6.32374,
    "eqty": 4662695.38,
    "in_range": true
@@ -1331,7 +1331,7 @@
    "hodl_value": 28413.48,
    "fees_cum": 1755.97,
    "fee_eth_cum": 0.401039,
-   "fee_eqty_cum": 283115.69,
+   "fee_eqty_cum": 283115.61,
    "eth": 6.413336,
    "eqty": 4597556.17,
    "in_range": true
@@ -1342,7 +1342,7 @@
    "hodl_value": 25461.32,
    "fees_cum": 1591.15,
    "fee_eth_cum": 0.40564,
-   "fee_eqty_cum": 286801.19,
+   "fee_eqty_cum": 286801.12,
    "eth": 6.28731,
    "eqty": 4689712.41,
    "in_range": true
@@ -1353,7 +1353,7 @@
    "hodl_value": 24372.21,
    "fees_cum": 1546.85,
    "fee_eth_cum": 0.412215,
-   "fee_eqty_cum": 291455.29,
+   "fee_eqty_cum": 291455.21,
    "eth": 6.213747,
    "eqty": 4745232.48,
    "in_range": true
@@ -1364,7 +1364,7 @@
    "hodl_value": 26665.3,
    "fees_cum": 1703.6,
    "fee_eth_cum": 0.41452,
-   "fee_eqty_cum": 292497.6,
+   "fee_eqty_cum": 292497.52,
    "eth": 6.462435,
    "eqty": 4562625.69,
    "in_range": true
@@ -1375,7 +1375,7 @@
    "hodl_value": 28022.31,
    "fees_cum": 1814.98,
    "fee_eth_cum": 0.419978,
-   "fee_eqty_cum": 295891.21,
+   "fee_eqty_cum": 295891.13,
    "eth": 6.643346,
    "eqty": 4438377.2,
    "in_range": true
@@ -1386,7 +1386,7 @@
    "hodl_value": 27555.86,
    "fees_cum": 1798.38,
    "fee_eth_cum": 0.423065,
-   "fee_eqty_cum": 298315.25,
+   "fee_eqty_cum": 298315.17,
    "eth": 6.623011,
    "eqty": 4452004.26,
    "in_range": true
@@ -1397,7 +1397,7 @@
    "hodl_value": 26933.27,
    "fees_cum": 1764.39,
    "fee_eth_cum": 0.424704,
-   "fee_eqty_cum": 299494.77,
+   "fee_eqty_cum": 299494.69,
    "eth": 6.605279,
    "eqty": 4463955.88,
    "in_range": true
@@ -1408,7 +1408,7 @@
    "hodl_value": 25628.82,
    "fees_cum": 1688.53,
    "fee_eth_cum": 0.427052,
-   "fee_eqty_cum": 301698.86,
+   "fee_eqty_cum": 301698.78,
    "eth": 6.510727,
    "eqty": 4528783.81,
    "in_range": true
@@ -1419,7 +1419,7 @@
    "hodl_value": 24830.68,
    "fees_cum": 1641.13,
    "fee_eth_cum": 0.428685,
-   "fee_eqty_cum": 303376.39,
+   "fee_eqty_cum": 303376.31,
    "eth": 6.323798,
    "eqty": 4662652.96,
    "in_range": true
@@ -1430,7 +1430,7 @@
    "hodl_value": 24268.25,
    "fees_cum": 1607.3,
    "fee_eth_cum": 0.430179,
-   "fee_eqty_cum": 305051.01,
+   "fee_eqty_cum": 305050.93,
    "eth": 6.045349,
    "eqty": 4877414.91,
    "in_range": true
@@ -1440,8 +1440,8 @@
    "pos_value": 24588.06,
    "hodl_value": 24880.0,
    "fees_cum": 1652.68,
-   "fee_eth_cum": 0.431644,
-   "fee_eqty_cum": 306456.59,
+   "fee_eth_cum": 0.431643,
+   "fee_eqty_cum": 306456.52,
    "eth": 5.931694,
    "eqty": 4970868.93,
    "in_range": true
@@ -1452,7 +1452,7 @@
    "hodl_value": 24954.27,
    "fees_cum": 1668.8,
    "fee_eth_cum": 0.434062,
-   "fee_eqty_cum": 307893.73,
+   "fee_eqty_cum": 307893.65,
    "eth": 6.108712,
    "eqty": 4826823.0,
    "in_range": true
@@ -1463,7 +1463,7 @@
    "hodl_value": 24422.92,
    "fees_cum": 1642.58,
    "fee_eth_cum": 0.436333,
-   "fee_eqty_cum": 309620.18,
+   "fee_eqty_cum": 309620.1,
    "eth": 6.141929,
    "eqty": 4800718.71,
    "in_range": true
@@ -1474,7 +1474,7 @@
    "hodl_value": 26732.45,
    "fees_cum": 1846.06,
    "fee_eth_cum": 0.447619,
-   "fee_eqty_cum": 315204.48,
+   "fee_eqty_cum": 315204.4,
    "eth": 6.727328,
    "eqty": 4382969.45,
    "in_range": true
@@ -1485,7 +1485,7 @@
    "hodl_value": 31814.82,
    "fees_cum": 2409.96,
    "fee_eth_cum": 0.497355,
-   "fee_eqty_cum": 338119.4,
+   "fee_eqty_cum": 338119.31,
    "eth": 7.930146,
    "eqty": 3718175.24,
    "in_range": true
@@ -1496,7 +1496,7 @@
    "hodl_value": 28494.03,
    "fees_cum": 2182.63,
    "fee_eth_cum": 0.505,
-   "fee_eqty_cum": 342447.7,
+   "fee_eqty_cum": 342447.61,
    "eth": 7.282936,
    "eqty": 4048597.02,
    "in_range": true
@@ -1507,7 +1507,7 @@
    "hodl_value": 27491.4,
    "fees_cum": 2111.73,
    "fee_eth_cum": 0.506926,
-   "fee_eqty_cum": 343878.48,
+   "fee_eqty_cum": 343878.39,
    "eth": 7.004731,
    "eqty": 4209394.37,
    "in_range": true
@@ -1518,7 +1518,7 @@
    "hodl_value": 27853.68,
    "fees_cum": 2150.8,
    "fee_eth_cum": 0.50942,
-   "fee_eqty_cum": 345773.27,
+   "fee_eqty_cum": 345773.18,
    "eth": 7.009865,
    "eqty": 4206311.4,
    "in_range": true
@@ -1529,7 +1529,7 @@
    "hodl_value": 26559.74,
    "fees_cum": 2053.51,
    "fee_eth_cum": 0.51054,
-   "fee_eqty_cum": 346719.85,
+   "fee_eqty_cum": 346719.76,
    "eth": 6.749563,
    "eqty": 4368530.46,
    "in_range": true
@@ -1540,7 +1540,7 @@
    "hodl_value": 25540.55,
    "fees_cum": 1985.86,
    "fee_eth_cum": 0.513562,
-   "fee_eqty_cum": 348577.35,
+   "fee_eqty_cum": 348577.27,
    "eth": 6.752255,
    "eqty": 4366788.79,
    "in_range": true
@@ -1551,7 +1551,7 @@
    "hodl_value": 25020.42,
    "fees_cum": 1948.97,
    "fee_eth_cum": 0.514309,
-   "fee_eqty_cum": 349218.42,
+   "fee_eqty_cum": 349218.33,
    "eth": 6.789755,
    "eqty": 4342671.27,
    "in_range": true
@@ -1562,7 +1562,7 @@
    "hodl_value": 28068.48,
    "fees_cum": 2209.06,
    "fee_eth_cum": 0.51942,
-   "fee_eqty_cum": 352179.91,
+   "fee_eqty_cum": 352179.82,
    "eth": 7.051198,
    "eqty": 4181654.59,
    "in_range": true
@@ -1573,7 +1573,7 @@
    "hodl_value": 27798.82,
    "fees_cum": 2195.52,
    "fee_eth_cum": 0.521806,
-   "fee_eqty_cum": 353866.43,
+   "fee_eqty_cum": 353866.34,
    "eth": 6.786893,
    "eqty": 4344502.62,
    "in_range": true
@@ -1584,7 +1584,7 @@
    "hodl_value": 25985.16,
    "fees_cum": 2077.21,
    "fee_eth_cum": 0.528638,
-   "fee_eqty_cum": 358662.05,
+   "fee_eqty_cum": 358661.96,
    "eth": 6.538657,
    "eqty": 4509438.85,
    "in_range": true
@@ -1595,7 +1595,7 @@
    "hodl_value": 25357.95,
    "fees_cum": 2038.88,
    "fee_eth_cum": 0.531643,
-   "fee_eqty_cum": 360466.27,
+   "fee_eqty_cum": 360466.18,
    "eth": 6.637198,
    "eqty": 4442488.36,
    "in_range": true
@@ -1606,7 +1606,7 @@
    "hodl_value": 26188.45,
    "fees_cum": 2111.59,
    "fee_eth_cum": 0.533133,
-   "fee_eqty_cum": 361687.91,
+   "fee_eqty_cum": 361687.82,
    "eth": 6.577866,
    "eqty": 4482559.11,
    "in_range": true
@@ -1617,7 +1617,7 @@
    "hodl_value": 26453.45,
    "fees_cum": 2142.61,
    "fee_eth_cum": 0.535349,
-   "fee_eqty_cum": 363314.16,
+   "fee_eqty_cum": 363314.06,
    "eth": 6.620201,
    "eqty": 4453893.95,
    "in_range": true
@@ -1628,7 +1628,7 @@
    "hodl_value": 25966.4,
    "fees_cum": 2119.54,
    "fee_eth_cum": 0.539673,
-   "fee_eqty_cum": 366322.01,
+   "fee_eqty_cum": 366321.91,
    "eth": 6.539277,
    "eqty": 4509011.17,
    "in_range": true
@@ -1639,7 +1639,7 @@
    "hodl_value": 26120.98,
    "fees_cum": 2138.91,
    "fee_eth_cum": 0.54145,
-   "fee_eqty_cum": 368430.52,
+   "fee_eqty_cum": 368430.42,
    "eth": 6.276151,
    "eqty": 4698050.05,
    "in_range": true
@@ -1650,7 +1650,7 @@
    "hodl_value": 26471.93,
    "fees_cum": 2174.88,
    "fee_eth_cum": 0.543471,
-   "fee_eqty_cum": 369633.91,
+   "fee_eqty_cum": 369633.81,
    "eth": 6.241961,
    "eqty": 4723783.79,
    "in_range": true
@@ -1660,8 +1660,8 @@
    "pos_value": 26023.49,
    "hodl_value": 26131.93,
    "fees_cum": 2152.86,
-   "fee_eth_cum": 0.544724,
-   "fee_eqty_cum": 370148.45,
+   "fee_eth_cum": 0.544723,
+   "fee_eqty_cum": 370148.36,
    "eth": 6.416554,
    "eqty": 4595250.45,
    "in_range": true
@@ -1672,7 +1672,7 @@
    "hodl_value": 26900.88,
    "fees_cum": 2235.78,
    "fee_eth_cum": 0.54895,
-   "fee_eqty_cum": 372493.09,
+   "fee_eqty_cum": 372493.0,
    "eth": 6.785239,
    "eqty": 4345561.45,
    "in_range": true
@@ -1683,7 +1683,7 @@
    "hodl_value": 26134.53,
    "fees_cum": 2184.43,
    "fee_eth_cum": 0.552356,
-   "fee_eqty_cum": 374740.16,
+   "fee_eqty_cum": 374740.07,
    "eth": 6.692629,
    "eqty": 4405693.96,
    "in_range": true
@@ -1694,7 +1694,7 @@
    "hodl_value": 26664.37,
    "fees_cum": 2235.88,
    "fee_eth_cum": 0.554149,
-   "fee_eqty_cum": 376107.56,
+   "fee_eqty_cum": 376107.46,
    "eth": 6.642994,
    "eqty": 4438612.32,
    "in_range": true
@@ -1705,7 +1705,7 @@
    "hodl_value": 25926.62,
    "fees_cum": 2183.74,
    "fee_eth_cum": 0.557228,
-   "fee_eqty_cum": 378674.23,
+   "fee_eqty_cum": 378674.14,
    "eth": 6.29696,
    "eqty": 4682525.48,
    "in_range": true
@@ -1716,7 +1716,7 @@
    "hodl_value": 26443.02,
    "fees_cum": 2240.44,
    "fee_eth_cum": 0.560042,
-   "fee_eqty_cum": 380733.46,
+   "fee_eqty_cum": 380733.36,
    "eth": 6.432844,
    "eqty": 4583613.92,
    "in_range": true
@@ -1727,7 +1727,7 @@
    "hodl_value": 26620.41,
    "fees_cum": 2258.71,
    "fee_eth_cum": 0.560633,
-   "fee_eqty_cum": 381380.75,
+   "fee_eqty_cum": 381380.65,
    "eth": 6.44632,
    "eqty": 4574032.16,
    "in_range": true
@@ -1738,7 +1738,7 @@
    "hodl_value": 25437.81,
    "fees_cum": 2190.48,
    "fee_eth_cum": 0.569564,
-   "fee_eqty_cum": 388998.53,
+   "fee_eqty_cum": 388998.43,
    "eth": 5.909911,
    "eqty": 4989190.66,
    "in_range": true
@@ -1749,7 +1749,7 @@
    "hodl_value": 26002.74,
    "fees_cum": 2247.13,
    "fee_eth_cum": 0.570611,
-   "fee_eqty_cum": 389782.42,
+   "fee_eqty_cum": 389782.32,
    "eth": 6.201526,
    "eqty": 4754583.35,
    "in_range": true
@@ -1760,7 +1760,7 @@
    "hodl_value": 26893.77,
    "fees_cum": 2332.41,
    "fee_eth_cum": 0.571973,
-   "fee_eqty_cum": 391101.96,
+   "fee_eqty_cum": 391101.85,
    "eth": 6.327085,
    "eqty": 4660230.07,
    "in_range": true
@@ -1771,7 +1771,7 @@
    "hodl_value": 27903.79,
    "fees_cum": 2420.01,
    "fee_eth_cum": 0.572245,
-   "fee_eqty_cum": 392138.56,
+   "fee_eqty_cum": 392138.45,
    "eth": 6.065676,
    "eqty": 4861069.44,
    "in_range": true
@@ -1782,7 +1782,7 @@
    "hodl_value": 27477.63,
    "fees_cum": 2383.31,
    "fee_eth_cum": 0.573181,
-   "fee_eqty_cum": 392812.01,
+   "fee_eqty_cum": 392811.91,
    "eth": 5.806433,
    "eqty": 5078104.06,
    "in_range": true
@@ -1793,7 +1793,7 @@
    "hodl_value": 27118.28,
    "fees_cum": 2361.6,
    "fee_eth_cum": 0.574863,
-   "fee_eqty_cum": 394081.41,
+   "fee_eqty_cum": 394081.31,
    "eth": 5.962961,
    "eqty": 4944804.3,
    "in_range": true
@@ -1804,7 +1804,7 @@
    "hodl_value": 26206.0,
    "fees_cum": 2326.77,
    "fee_eth_cum": 0.585118,
-   "fee_eqty_cum": 402224.07,
+   "fee_eqty_cum": 402223.96,
    "eth": 6.031162,
    "eqty": 4888887.58,
    "in_range": true
@@ -1815,7 +1815,7 @@
    "hodl_value": 26258.38,
    "fees_cum": 2342.4,
    "fee_eth_cum": 0.587515,
-   "fee_eqty_cum": 404143.46,
+   "fee_eqty_cum": 404143.36,
    "eth": 6.079394,
    "eqty": 4850100.75,
    "in_range": true
@@ -1826,7 +1826,7 @@
    "hodl_value": 26073.79,
    "fees_cum": 2330.66,
    "fee_eth_cum": 0.589033,
-   "fee_eqty_cum": 405109.96,
+   "fee_eqty_cum": 405109.86,
    "eth": 6.005518,
    "eqty": 4909763.78,
    "in_range": true
@@ -1837,7 +1837,7 @@
    "hodl_value": 25550.91,
    "fees_cum": 2288.24,
    "fee_eth_cum": 0.589683,
-   "fee_eqty_cum": 405815.07,
+   "fee_eqty_cum": 405814.97,
    "eth": 6.084523,
    "eqty": 4846011.96,
    "in_range": true
@@ -1848,7 +1848,7 @@
    "hodl_value": 25269.22,
    "fees_cum": 2267.43,
    "fee_eth_cum": 0.591025,
-   "fee_eqty_cum": 407530.29,
+   "fee_eqty_cum": 407530.18,
    "eth": 5.895938,
    "eqty": 5001015.16,
    "in_range": true
@@ -1859,7 +1859,7 @@
    "hodl_value": 25803.71,
    "fees_cum": 2327.43,
    "fee_eth_cum": 0.593715,
-   "fee_eqty_cum": 409589.13,
+   "fee_eqty_cum": 409589.03,
    "eth": 5.959977,
    "eqty": 4947280.14,
    "in_range": true
@@ -1870,7 +1870,7 @@
    "hodl_value": 25769.01,
    "fees_cum": 2338.42,
    "fee_eth_cum": 0.59718,
-   "fee_eqty_cum": 412837.0,
+   "fee_eqty_cum": 412836.89,
    "eth": 5.85563,
    "eqty": 5035440.12,
    "in_range": true
@@ -1880,8 +1880,8 @@
    "pos_value": 25099.59,
    "hodl_value": 25358.26,
    "fees_cum": 2310.99,
-   "fee_eth_cum": 0.599241,
-   "fee_eqty_cum": 414108.08,
+   "fee_eth_cum": 0.59924,
+   "fee_eqty_cum": 414107.97,
    "eth": 6.002734,
    "eqty": 4912040.33,
    "in_range": true
@@ -1892,7 +1892,7 @@
    "hodl_value": 23996.42,
    "fees_cum": 2193.95,
    "fee_eth_cum": 0.601443,
-   "fee_eqty_cum": 415975.7,
+   "fee_eqty_cum": 415975.59,
    "eth": 5.881169,
    "eqty": 5013573.52,
    "in_range": true
@@ -1903,7 +1903,7 @@
    "hodl_value": 23885.12,
    "fees_cum": 2197.27,
    "fee_eth_cum": 0.604698,
-   "fee_eqty_cum": 418999.97,
+   "fee_eqty_cum": 418999.86,
    "eth": 5.87205,
    "eqty": 5021359.37,
    "in_range": true
@@ -1913,8 +1913,8 @@
    "pos_value": 24513.34,
    "hodl_value": 24702.34,
    "fees_cum": 2301.55,
-   "fee_eth_cum": 0.611511,
-   "fee_eqty_cum": 423425.77,
+   "fee_eth_cum": 0.61151,
+   "fee_eqty_cum": 423425.66,
    "eth": 6.140708,
    "eqty": 4801673.57,
    "in_range": true
@@ -1925,7 +1925,7 @@
    "hodl_value": 28100.53,
    "fees_cum": 2728.52,
    "fee_eth_cum": 0.635799,
-   "fee_eqty_cum": 438359.8,
+   "fee_eqty_cum": 438359.69,
    "eth": 6.859956,
    "eqty": 4298230.55,
    "in_range": true
@@ -1936,7 +1936,7 @@
    "hodl_value": 25660.94,
    "fees_cum": 2511.73,
    "fee_eth_cum": 0.642975,
-   "fee_eqty_cum": 444297.73,
+   "fee_eqty_cum": 444297.62,
    "eth": 6.157762,
    "eqty": 4788375.33,
    "in_range": true
@@ -1947,7 +1947,7 @@
    "hodl_value": 25876.79,
    "fees_cum": 2535.41,
    "fee_eth_cum": 0.64366,
-   "fee_eqty_cum": 445601.46,
+   "fee_eqty_cum": 445601.34,
    "eth": 6.018402,
    "eqty": 4899252.87,
    "in_range": true
@@ -1958,7 +1958,7 @@
    "hodl_value": 25684.99,
    "fees_cum": 2529.95,
    "fee_eth_cum": 0.64679,
-   "fee_eqty_cum": 447150.24,
+   "fee_eqty_cum": 447150.13,
    "eth": 6.179846,
    "eqty": 4771263.17,
    "in_range": true
@@ -1969,7 +1969,7 @@
    "hodl_value": 25493.62,
    "fees_cum": 2516.19,
    "fee_eth_cum": 0.647825,
-   "fee_eqty_cum": 448416.51,
+   "fee_eqty_cum": 448416.39,
    "eth": 6.156845,
    "eqty": 4789088.31,
    "in_range": true
@@ -1980,7 +1980,7 @@
    "hodl_value": 25453.18,
    "fees_cum": 2518.59,
    "fee_eth_cum": 0.649569,
-   "fee_eqty_cum": 449570.83,
+   "fee_eqty_cum": 449570.71,
    "eth": 6.142533,
    "eqty": 4800247.02,
    "in_range": true
@@ -1991,7 +1991,7 @@
    "hodl_value": 25425.71,
    "fees_cum": 2525.61,
    "fee_eth_cum": 0.651754,
-   "fee_eqty_cum": 451620.74,
+   "fee_eqty_cum": 451620.62,
    "eth": 6.135015,
    "eqty": 4806128.68,
    "in_range": true
@@ -2002,7 +2002,7 @@
    "hodl_value": 25632.69,
    "fees_cum": 2548.76,
    "fee_eth_cum": 0.653131,
-   "fee_eqty_cum": 452945.63,
+   "fee_eqty_cum": 452945.51,
    "eth": 5.921482,
    "eqty": 4979441.27,
    "in_range": true
@@ -2013,7 +2013,7 @@
    "hodl_value": 24970.8,
    "fees_cum": 2536.52,
    "fee_eth_cum": 0.665708,
-   "fee_eqty_cum": 464980.25,
+   "fee_eqty_cum": 464980.14,
    "eth": 5.796466,
    "eqty": 5086836.2,
    "in_range": true
@@ -2024,7 +2024,7 @@
    "hodl_value": 26321.68,
    "fees_cum": 2697.14,
    "fee_eth_cum": 0.671266,
-   "fee_eqty_cum": 469103.96,
+   "fee_eqty_cum": 469103.84,
    "eth": 5.818393,
    "eqty": 5067666.0,
    "in_range": true
@@ -2035,7 +2035,7 @@
    "hodl_value": 26370.34,
    "fees_cum": 2713.58,
    "fee_eth_cum": 0.673559,
-   "fee_eqty_cum": 470591.02,
+   "fee_eqty_cum": 470590.9,
    "eth": 5.938797,
    "eqty": 4964923.31,
    "in_range": true
@@ -2046,7 +2046,7 @@
    "hodl_value": 26464.19,
    "fees_cum": 2725.26,
    "fee_eth_cum": 0.673969,
-   "fee_eqty_cum": 471442.45,
+   "fee_eqty_cum": 471442.33,
    "eth": 5.886067,
    "eqty": 5009401.31,
    "in_range": true
@@ -2057,7 +2057,7 @@
    "hodl_value": 27046.27,
    "fees_cum": 2790.39,
    "fee_eth_cum": 0.675112,
-   "fee_eqty_cum": 472297.31,
+   "fee_eqty_cum": 472297.19,
    "eth": 5.900453,
    "eqty": 4997187.66,
    "in_range": true
@@ -2067,8 +2067,8 @@
    "pos_value": 26255.56,
    "hodl_value": 26562.69,
    "fees_cum": 2743.32,
-   "fee_eth_cum": 0.675651,
-   "fee_eqty_cum": 472602.95,
+   "fee_eth_cum": 0.67565,
+   "fee_eqty_cum": 472602.83,
    "eth": 5.939284,
    "eqty": 4964516.35,
    "in_range": true
@@ -2078,8 +2078,8 @@
    "pos_value": 26196.98,
    "hodl_value": 26564.25,
    "fees_cum": 2749.96,
-   "fee_eth_cum": 0.677189,
-   "fee_eqty_cum": 474547.5,
+   "fee_eth_cum": 0.677188,
+   "fee_eqty_cum": 474547.38,
    "eth": 5.844643,
    "eqty": 5044905.89,
    "in_range": true
@@ -2090,7 +2090,7 @@
    "hodl_value": 27793.18,
    "fees_cum": 2885.99,
    "fee_eth_cum": 0.679462,
-   "fee_eqty_cum": 476207.28,
+   "fee_eqty_cum": 476207.15,
    "eth": 5.800155,
    "eqty": 5083600.76,
    "in_range": true
@@ -2101,7 +2101,7 @@
    "hodl_value": 27289.79,
    "fees_cum": 2835.87,
    "fee_eth_cum": 0.680059,
-   "fee_eqty_cum": 477074.55,
+   "fee_eqty_cum": 477074.42,
    "eth": 5.734075,
    "eqty": 5142185.2,
    "in_range": true
@@ -2112,7 +2112,7 @@
    "hodl_value": 27133.61,
    "fees_cum": 2821.05,
    "fee_eth_cum": 0.680566,
-   "fee_eqty_cum": 477520.53,
+   "fee_eqty_cum": 477520.41,
    "eth": 5.694409,
    "eqty": 5178003.86,
    "in_range": true
@@ -2123,7 +2123,7 @@
    "hodl_value": 28712.6,
    "fees_cum": 3010.58,
    "fee_eth_cum": 0.685031,
-   "fee_eqty_cum": 480774.5,
+   "fee_eqty_cum": 480774.38,
    "eth": 5.916553,
    "eqty": 4983589.79,
    "in_range": true
@@ -2134,7 +2134,7 @@
    "hodl_value": 28451.16,
    "fees_cum": 2994.51,
    "fee_eth_cum": 0.687438,
-   "fee_eqty_cum": 482710.65,
+   "fee_eqty_cum": 482710.53,
    "eth": 5.923099,
    "eqty": 4978082.39,
    "in_range": true
@@ -2145,7 +2145,7 @@
    "hodl_value": 27306.7,
    "fees_cum": 2881.95,
    "fee_eth_cum": 0.689502,
-   "fee_eqty_cum": 484852.5,
+   "fee_eqty_cum": 484852.38,
    "eth": 5.813601,
    "eqty": 5071843.69,
    "in_range": true
@@ -2156,7 +2156,7 @@
    "hodl_value": 26962.21,
    "fees_cum": 2845.24,
    "fee_eth_cum": 0.689778,
-   "fee_eqty_cum": 485060.59,
+   "fee_eqty_cum": 485060.46,
    "eth": 5.749006,
    "eqty": 5128829.59,
    "in_range": true
@@ -2167,7 +2167,7 @@
    "hodl_value": 27681.28,
    "fees_cum": 2950.09,
    "fee_eth_cum": 0.695818,
-   "fee_eqty_cum": 489131.78,
+   "fee_eqty_cum": 489131.66,
    "eth": 5.907606,
    "eqty": 4991137.59,
    "in_range": true
@@ -2178,7 +2178,7 @@
    "hodl_value": 29311.87,
    "fees_cum": 3320.01,
    "fee_eth_cum": 0.735655,
-   "fee_eqty_cum": 521349.87,
+   "fee_eqty_cum": 521349.74,
    "eth": 6.082017,
    "eqty": 4848009.09,
    "in_range": true
@@ -2189,7 +2189,7 @@
    "hodl_value": 27885.71,
    "fees_cum": 3158.09,
    "fee_eth_cum": 0.736424,
-   "fee_eqty_cum": 522411.66,
+   "fee_eqty_cum": 522411.53,
    "eth": 5.897501,
    "eqty": 4999689.57,
    "in_range": true
@@ -2200,7 +2200,7 @@
    "hodl_value": 27731.17,
    "fees_cum": 3146.88,
    "fee_eth_cum": 0.73773,
-   "fee_eqty_cum": 523504.56,
+   "fee_eqty_cum": 523504.42,
    "eth": 5.906806,
    "eqty": 4991813.2,
    "in_range": true
@@ -2211,7 +2211,7 @@
    "hodl_value": 27319.88,
    "fees_cum": 3105.34,
    "fee_eth_cum": 0.739277,
-   "fee_eqty_cum": 525088.96,
+   "fee_eqty_cum": 525088.83,
    "eth": 5.811837,
    "eqty": 5073382.98,
    "in_range": true
@@ -2222,7 +2222,7 @@
    "hodl_value": 27376.6,
    "fees_cum": 3110.36,
    "fee_eth_cum": 0.739407,
-   "fee_eqty_cum": 525203.1,
+   "fee_eqty_cum": 525202.97,
    "eth": 5.741172,
    "eqty": 5135828.44,
    "in_range": true
@@ -2233,7 +2233,7 @@
    "hodl_value": 27263.94,
    "fees_cum": 3101.57,
    "fee_eth_cum": 0.740186,
-   "fee_eqty_cum": 525669.43,
+   "fee_eqty_cum": 525669.3,
    "eth": 5.775229,
    "eqty": 5105542.17,
    "in_range": true
@@ -2244,7 +2244,7 @@
    "hodl_value": 26957.29,
    "fees_cum": 3068.48,
    "fee_eth_cum": 0.740352,
-   "fee_eqty_cum": 525807.61,
+   "fee_eqty_cum": 525807.48,
    "eth": 5.812631,
    "eqty": 5072689.41,
    "in_range": true
@@ -2255,7 +2255,7 @@
    "hodl_value": 27008.95,
    "fees_cum": 3077.79,
    "fee_eth_cum": 0.741089,
-   "fee_eqty_cum": 526420.41,
+   "fee_eqty_cum": 526420.28,
    "eth": 5.81726,
    "eqty": 5068652.82,
    "in_range": true
@@ -2266,7 +2266,7 @@
    "hodl_value": 27018.91,
    "fees_cum": 3099.51,
    "fee_eth_cum": 0.745206,
-   "fee_eqty_cum": 529686.35,
+   "fee_eqty_cum": 529686.21,
    "eth": 5.908207,
    "eqty": 4990629.79,
    "in_range": true
@@ -2277,7 +2277,7 @@
    "hodl_value": 27074.29,
    "fees_cum": 3115.14,
    "fee_eth_cum": 0.747612,
-   "fee_eqty_cum": 532088.15,
+   "fee_eqty_cum": 532088.01,
    "eth": 5.818325,
    "eqty": 5067725.57,
    "in_range": true
@@ -2288,7 +2288,7 @@
    "hodl_value": 26921.51,
    "fees_cum": 3108.64,
    "fee_eth_cum": 0.750472,
-   "fee_eqty_cum": 534766.59,
+   "fee_eqty_cum": 534766.46,
    "eth": 5.735175,
    "eqty": 5141198.91,
    "in_range": true
@@ -2299,7 +2299,7 @@
    "hodl_value": 27035.04,
    "fees_cum": 3124.63,
    "fee_eth_cum": 0.751149,
-   "fee_eqty_cum": 535443.15,
+   "fee_eqty_cum": 535443.01,
    "eth": 5.720271,
    "eqty": 5154593.96,
    "in_range": true
@@ -2310,7 +2310,7 @@
    "hodl_value": 26789.38,
    "fees_cum": 3110.18,
    "fee_eth_cum": 0.754896,
-   "fee_eqty_cum": 539417.45,
+   "fee_eqty_cum": 539417.31,
    "eth": 5.563361,
    "eqty": 5299975.31,
    "in_range": true
@@ -2321,7 +2321,7 @@
    "hodl_value": 27328.01,
    "fees_cum": 3186.77,
    "fee_eth_cum": 0.757386,
-   "fee_eqty_cum": 541681.3,
+   "fee_eqty_cum": 541681.16,
    "eth": 5.637853,
    "eqty": 5229946.98,
    "in_range": true
@@ -2332,7 +2332,7 @@
    "hodl_value": 26942.36,
    "fees_cum": 3161.68,
    "fee_eth_cum": 0.762172,
-   "fee_eqty_cum": 546198.41,
+   "fee_eqty_cum": 546198.27,
    "eth": 5.552996,
    "eqty": 5309867.37,
    "in_range": true
@@ -2343,7 +2343,7 @@
    "hodl_value": 26931.64,
    "fees_cum": 3170.82,
    "fee_eth_cum": 0.763409,
-   "fee_eqty_cum": 547124.03,
+   "fee_eqty_cum": 547123.89,
    "eth": 5.713492,
    "eqty": 5160709.59,
    "in_range": true
@@ -2354,7 +2354,7 @@
    "hodl_value": 27022.02,
    "fees_cum": 3196.93,
    "fee_eth_cum": 0.76642,
-   "fee_eqty_cum": 549221.26,
+   "fee_eqty_cum": 549221.12,
    "eth": 5.810066,
    "eqty": 5074929.59,
    "in_range": true
@@ -2365,7 +2365,7 @@
    "hodl_value": 27699.55,
    "fees_cum": 3283.9,
    "fee_eth_cum": 0.767175,
-   "fee_eqty_cum": 550034.93,
+   "fee_eqty_cum": 550034.79,
    "eth": 5.897633,
    "eqty": 4999577.26,
    "in_range": true
@@ -2376,7 +2376,7 @@
    "hodl_value": 27454.62,
    "fees_cum": 3255.75,
    "fee_eth_cum": 0.768078,
-   "fee_eqty_cum": 551068.2,
+   "fee_eqty_cum": 551068.05,
    "eth": 5.775258,
    "eqty": 5105516.06,
    "in_range": true
@@ -2387,7 +2387,7 @@
    "hodl_value": 28406.08,
    "fees_cum": 3398.68,
    "fee_eth_cum": 0.773378,
-   "fee_eqty_cum": 554397.94,
+   "fee_eqty_cum": 554397.79,
    "eth": 6.019115,
    "eqty": 4898672.87,
    "in_range": true
@@ -2398,7 +2398,7 @@
    "hodl_value": 28419.85,
    "fees_cum": 3465.71,
    "fee_eth_cum": 0.786371,
-   "fee_eqty_cum": 564929.91,
+   "fee_eqty_cum": 564929.76,
    "eth": 6.159783,
    "eqty": 4786803.86,
    "in_range": true
@@ -2408,8 +2408,8 @@
    "pos_value": 26963.81,
    "hodl_value": 27292.2,
    "fees_cum": 3323.54,
-   "fee_eth_cum": 0.78699,
-   "fee_eqty_cum": 565601.94,
+   "fee_eth_cum": 0.786989,
+   "fee_eqty_cum": 565601.79,
    "eth": 5.918646,
    "eqty": 4981827.33,
    "in_range": true
@@ -2419,8 +2419,8 @@
    "pos_value": 26026.32,
    "hodl_value": 26488.15,
    "fees_cum": 3231.78,
-   "fee_eth_cum": 0.789435,
-   "fee_eqty_cum": 568496.73,
+   "fee_eth_cum": 0.789434,
+   "fee_eqty_cum": 568496.59,
    "eth": 5.71354,
    "eqty": 5160666.16,
    "in_range": true
@@ -2431,7 +2431,7 @@
    "hodl_value": 26174.19,
    "fees_cum": 3199.56,
    "fee_eth_cum": 0.790848,
-   "fee_eqty_cum": 569389.08,
+   "fee_eqty_cum": 569388.93,
    "eth": 5.733951,
    "eqty": 5142296.35,
    "in_range": true
@@ -2442,7 +2442,7 @@
    "hodl_value": 26104.66,
    "fees_cum": 3200.87,
    "fee_eth_cum": 0.79211,
-   "fee_eqty_cum": 570270.29,
+   "fee_eqty_cum": 570270.14,
    "eth": 5.879069,
    "eqty": 5015364.83,
    "in_range": true
@@ -2453,7 +2453,7 @@
    "hodl_value": 25923.25,
    "fees_cum": 3179.96,
    "fee_eth_cum": 0.792591,
-   "fee_eqty_cum": 570498.68,
+   "fee_eqty_cum": 570498.54,
    "eth": 5.86998,
    "eqty": 5023130.06,
    "in_range": true
@@ -2464,7 +2464,7 @@
    "hodl_value": 25279.17,
    "fees_cum": 3104.31,
    "fee_eth_cum": 0.793074,
-   "fee_eqty_cum": 571112.76,
+   "fee_eqty_cum": 571112.61,
    "eth": 5.895169,
    "eqty": 5001666.92,
    "in_range": true
@@ -2475,7 +2475,7 @@
    "hodl_value": 25029.34,
    "fees_cum": 3074.98,
    "fee_eth_cum": 0.793918,
-   "fee_eqty_cum": 571900.78,
+   "fee_eqty_cum": 571900.64,
    "eth": 5.820391,
    "eqty": 5065926.44,
    "in_range": true
@@ -2486,7 +2486,7 @@
    "hodl_value": 25138.65,
    "fees_cum": 3089.1,
    "fee_eth_cum": 0.794008,
-   "fee_eqty_cum": 572022.39,
+   "fee_eqty_cum": 572022.24,
    "eth": 5.826683,
    "eqty": 5060455.77,
    "in_range": true
@@ -2497,7 +2497,7 @@
    "hodl_value": 25034.49,
    "fees_cum": 3078.16,
    "fee_eth_cum": 0.794642,
-   "fee_eqty_cum": 572823.27,
+   "fee_eqty_cum": 572823.12,
    "eth": 5.782229,
    "eqty": 5099361.11,
    "in_range": true
@@ -2508,7 +2508,7 @@
    "hodl_value": 24852.34,
    "fees_cum": 3064.83,
    "fee_eth_cum": 0.796894,
-   "fee_eqty_cum": 574439.65,
+   "fee_eqty_cum": 574439.5,
    "eth": 5.795474,
    "eqty": 5087707.09,
    "in_range": true
@@ -2518,8 +2518,8 @@
    "pos_value": 24347.67,
    "hodl_value": 24656.37,
    "fees_cum": 3044.92,
-   "fee_eth_cum": 0.797122,
-   "fee_eqty_cum": 574665.17,
+   "fee_eth_cum": 0.797121,
+   "fee_eqty_cum": 574665.02,
    "eth": 5.897804,
    "eqty": 4999432.76,
    "in_range": true
@@ -2530,7 +2530,7 @@
    "hodl_value": 24689.03,
    "fees_cum": 3050.34,
    "fee_eth_cum": 0.798342,
-   "fee_eqty_cum": 575897.69,
+   "fee_eqty_cum": 575897.54,
    "eth": 5.768042,
    "eqty": 5111903.31,
    "in_range": true
@@ -2541,7 +2541,7 @@
    "hodl_value": 23932.87,
    "fees_cum": 2960.19,
    "fee_eth_cum": 0.800577,
-   "fee_eqty_cum": 578712.7,
+   "fee_eqty_cum": 578712.55,
    "eth": 5.527079,
    "eqty": 5334765.68,
    "in_range": true
@@ -2552,7 +2552,7 @@
    "hodl_value": 23546.08,
    "fees_cum": 2917.24,
    "fee_eth_cum": 0.801895,
-   "fee_eqty_cum": 580448.97,
+   "fee_eqty_cum": 580448.82,
    "eth": 5.478435,
    "eqty": 5382134.36,
    "in_range": true
@@ -2563,7 +2563,7 @@
    "hodl_value": 23053.28,
    "fees_cum": 2858.38,
    "fee_eth_cum": 0.802838,
-   "fee_eqty_cum": 581231.6,
+   "fee_eqty_cum": 581231.45,
    "eth": 5.435767,
    "eqty": 5424381.48,
    "in_range": true
@@ -2574,7 +2574,7 @@
    "hodl_value": 22524.0,
    "fees_cum": 2804.21,
    "fee_eth_cum": 0.805312,
-   "fee_eqty_cum": 583345.42,
+   "fee_eqty_cum": 583345.27,
    "eth": 5.505072,
    "eqty": 5356092.4,
    "in_range": true
@@ -2585,7 +2585,7 @@
    "hodl_value": 23448.53,
    "fees_cum": 2950.51,
    "fee_eth_cum": 0.811807,
-   "fee_eqty_cum": 588195.92,
+   "fee_eqty_cum": 588195.77,
    "eth": 5.729161,
    "eqty": 5146595.62,
    "in_range": true
@@ -2596,7 +2596,7 @@
    "hodl_value": 24000.47,
    "fees_cum": 3036.33,
    "fee_eth_cum": 0.814388,
-   "fee_eqty_cum": 591027.24,
+   "fee_eqty_cum": 591027.09,
    "eth": 5.865482,
    "eqty": 5026982.17,
    "in_range": true
@@ -2607,7 +2607,7 @@
    "hodl_value": 23100.51,
    "fees_cum": 2915.78,
    "fee_eth_cum": 0.814647,
-   "fee_eqty_cum": 591417.25,
+   "fee_eqty_cum": 591417.09,
    "eth": 5.616865,
    "eqty": 5249489.06,
    "in_range": true
@@ -2618,7 +2618,7 @@
    "hodl_value": 22729.91,
    "fees_cum": 2874.63,
    "fee_eth_cum": 0.816082,
-   "fee_eqty_cum": 593012.28,
+   "fee_eqty_cum": 593012.12,
    "eth": 5.598448,
    "eqty": 5266758.48,
    "in_range": true
@@ -2629,7 +2629,7 @@
    "hodl_value": 22188.68,
    "fees_cum": 2810.78,
    "fee_eth_cum": 0.817365,
-   "fee_eqty_cum": 593976.52,
+   "fee_eqty_cum": 593976.37,
    "eth": 5.602241,
    "eqty": 5263192.6,
    "in_range": true
@@ -2640,7 +2640,7 @@
    "hodl_value": 21421.76,
    "fees_cum": 2719.29,
    "fee_eth_cum": 0.818307,
-   "fee_eqty_cum": 594422.03,
+   "fee_eqty_cum": 594421.87,
    "eth": 5.700439,
    "eqty": 5172527.16,
    "in_range": true
@@ -2651,7 +2651,7 @@
    "hodl_value": 20870.52,
    "fees_cum": 2658.19,
    "fee_eth_cum": 0.819817,
-   "fee_eqty_cum": 596052.68,
+   "fee_eqty_cum": 596052.53,
    "eth": 5.798441,
    "eqty": 5085103.23,
    "in_range": true
@@ -2662,7 +2662,7 @@
    "hodl_value": 19124.5,
    "fees_cum": 2444.32,
    "fee_eth_cum": 0.822964,
-   "fee_eqty_cum": 598824.35,
+   "fee_eqty_cum": 598824.2,
    "eth": 5.735666,
    "eqty": 5140758.3,
    "in_range": true
@@ -2673,7 +2673,7 @@
    "hodl_value": 17525.09,
    "fees_cum": 2239.62,
    "fee_eth_cum": 0.824839,
-   "fee_eqty_cum": 601073.09,
+   "fee_eqty_cum": 601072.94,
    "eth": 5.472784,
    "eqty": 5387691.43,
    "in_range": true
@@ -2684,7 +2684,7 @@
    "hodl_value": 18306.56,
    "fees_cum": 2342.49,
    "fee_eth_cum": 0.825442,
-   "fee_eqty_cum": 602003.68,
+   "fee_eqty_cum": 602003.53,
    "eth": 5.490101,
    "eqty": 5370698.23,
    "in_range": true
@@ -2695,7 +2695,7 @@
    "hodl_value": 19154.92,
    "fees_cum": 2455.38,
    "fee_eth_cum": 0.826196,
-   "fee_eqty_cum": 602497.73,
+   "fee_eqty_cum": 602497.57,
    "eth": 5.565665,
    "eqty": 5297780.74,
    "in_range": true
@@ -2706,7 +2706,7 @@
    "hodl_value": 18829.96,
    "fees_cum": 2414.53,
    "fee_eth_cum": 0.826553,
-   "fee_eqty_cum": 602970.68,
+   "fee_eqty_cum": 602970.52,
    "eth": 5.544399,
    "eqty": 5318100.49,
    "in_range": true
@@ -2717,7 +2717,7 @@
    "hodl_value": 18017.05,
    "fees_cum": 2308.6,
    "fee_eth_cum": 0.827457,
-   "fee_eqty_cum": 604289.89,
+   "fee_eqty_cum": 604289.74,
    "eth": 5.353668,
    "eqty": 5507564.93,
    "in_range": true
@@ -2728,7 +2728,7 @@
    "hodl_value": 18320.83,
    "fees_cum": 2352.68,
    "fee_eth_cum": 0.828892,
-   "fee_eqty_cum": 605772.03,
+   "fee_eqty_cum": 605771.88,
    "eth": 5.367299,
    "eqty": 5493577.42,
    "in_range": true
@@ -2739,7 +2739,7 @@
    "hodl_value": 18630.3,
    "fees_cum": 2399.91,
    "fee_eth_cum": 0.830844,
-   "fee_eqty_cum": 607233.15,
+   "fee_eqty_cum": 607232.99,
    "eth": 5.428753,
    "eqty": 5431389.41,
    "in_range": true
@@ -2750,7 +2750,7 @@
    "hodl_value": 18755.8,
    "fees_cum": 2419.06,
    "fee_eth_cum": 0.831439,
-   "fee_eqty_cum": 608064.73,
+   "fee_eqty_cum": 608064.57,
    "eth": 5.448386,
    "eqty": 5411818.31,
    "in_range": true
@@ -2761,7 +2761,7 @@
    "hodl_value": 19500.88,
    "fees_cum": 2551.69,
    "fee_eth_cum": 0.840176,
-   "fee_eqty_cum": 615924.79,
+   "fee_eqty_cum": 615924.64,
    "eth": 5.689953,
    "eqty": 5182058.96,
    "in_range": true
@@ -2772,7 +2772,7 @@
    "hodl_value": 19662.21,
    "fees_cum": 2586.85,
    "fee_eth_cum": 0.846945,
-   "fee_eqty_cum": 623255.26,
+   "fee_eqty_cum": 623255.1,
    "eth": 5.351347,
    "eqty": 5509953.48,
    "in_range": true
@@ -2783,7 +2783,7 @@
    "hodl_value": 19371.36,
    "fees_cum": 2548.29,
    "fee_eth_cum": 0.847972,
-   "fee_eqty_cum": 624741.76,
+   "fee_eqty_cum": 624741.6,
    "eth": 5.212694,
    "eqty": 5656513.42,
    "in_range": true
@@ -2794,7 +2794,7 @@
    "hodl_value": 19222.76,
    "fees_cum": 2538.36,
    "fee_eth_cum": 0.850364,
-   "fee_eqty_cum": 627231.39,
+   "fee_eqty_cum": 627231.23,
    "eth": 5.251121,
    "eqty": 5615119.87,
    "in_range": true
@@ -2805,7 +2805,7 @@
    "hodl_value": 18726.17,
    "fees_cum": 2484.28,
    "fee_eth_cum": 0.853747,
-   "fee_eqty_cum": 630744.94,
+   "fee_eqty_cum": 630744.78,
    "eth": 5.251726,
    "eqty": 5614473.44,
    "in_range": true
@@ -2815,8 +2815,8 @@
    "pos_value": 17900.22,
    "hodl_value": 18536.8,
    "fees_cum": 2461.04,
-   "fee_eth_cum": 0.854086,
-   "fee_eqty_cum": 631305.69,
+   "fee_eth_cum": 0.854085,
+   "fee_eqty_cum": 631305.53,
    "eth": 5.264368,
    "eqty": 5600989.95,
    "in_range": true
@@ -2827,7 +2827,7 @@
    "hodl_value": 18561.58,
    "fees_cum": 2465.92,
    "fee_eth_cum": 0.855373,
-   "fee_eqty_cum": 632802.92,
+   "fee_eqty_cum": 632802.76,
    "eth": 5.174732,
    "eqty": 5698009.32,
    "in_range": true
@@ -2838,7 +2838,7 @@
    "hodl_value": 18616.83,
    "fees_cum": 2475.72,
    "fee_eth_cum": 0.856008,
-   "fee_eqty_cum": 633371.46,
+   "fee_eqty_cum": 633371.29,
    "eth": 5.188626,
    "eqty": 5682751.42,
    "in_range": true
@@ -2848,8 +2848,8 @@
    "pos_value": 17894.62,
    "hodl_value": 18650.5,
    "fees_cum": 2481.47,
-   "fee_eth_cum": 0.856742,
-   "fee_eqty_cum": 634491.55,
+   "fee_eth_cum": 0.856741,
+   "fee_eqty_cum": 634491.39,
    "eth": 5.136907,
    "eqty": 5739966.83,
    "in_range": true
@@ -2860,7 +2860,7 @@
    "hodl_value": 17979.06,
    "fees_cum": 2393.53,
    "fee_eth_cum": 0.857071,
-   "fee_eqty_cum": 634671.26,
+   "fee_eqty_cum": 634671.1,
    "eth": 5.154333,
    "eqty": 5720559.91,
    "in_range": true
@@ -2871,7 +2871,7 @@
    "hodl_value": 17519.37,
    "fees_cum": 2334.3,
    "fee_eth_cum": 0.857538,
-   "fee_eqty_cum": 635271.12,
+   "fee_eqty_cum": 635270.96,
    "eth": 5.164316,
    "eqty": 5709501.73,
    "in_range": true
@@ -2882,7 +2882,7 @@
    "hodl_value": 17394.81,
    "fees_cum": 2322.79,
    "fee_eth_cum": 0.858557,
-   "fee_eqty_cum": 635569.04,
+   "fee_eqty_cum": 635568.87,
    "eth": 5.259132,
    "eqty": 5606566.91,
    "in_range": true
@@ -2893,7 +2893,7 @@
    "hodl_value": 17667.88,
    "fees_cum": 2380.02,
    "fee_eth_cum": 0.862442,
-   "fee_eqty_cum": 639080.25,
+   "fee_eqty_cum": 639080.09,
    "eth": 5.544875,
    "eqty": 5317644.04,
    "in_range": true
@@ -2904,7 +2904,7 @@
    "hodl_value": 17938.43,
    "fees_cum": 2418.09,
    "fee_eth_cum": 0.86315,
-   "fee_eqty_cum": 639583.53,
+   "fee_eqty_cum": 639583.37,
    "eth": 5.534936,
    "eqty": 5327192.74,
    "in_range": true
@@ -2915,7 +2915,7 @@
    "hodl_value": 19529.68,
    "fees_cum": 2721.98,
    "fee_eth_cum": 0.885357,
-   "fee_eqty_cum": 655993.15,
+   "fee_eqty_cum": 655992.98,
    "eth": 6.166076,
    "eqty": 4781918.52,
    "in_range": true
@@ -2926,7 +2926,7 @@
    "hodl_value": 19862.47,
    "fees_cum": 2932.42,
    "fee_eth_cum": 0.937051,
-   "fee_eqty_cum": 694361.21,
+   "fee_eqty_cum": 694361.03,
    "eth": 6.230294,
    "eqty": 4732629.77,
    "in_range": true
@@ -2936,8 +2936,8 @@
    "pos_value": 17732.76,
    "hodl_value": 18097.71,
    "fees_cum": 2689.02,
-   "fee_eth_cum": 0.947732,
-   "fee_eqty_cum": 706504.95,
+   "fee_eth_cum": 0.947731,
+   "fee_eqty_cum": 706504.77,
    "eth": 5.625984,
    "eqty": 5240980.99,
    "in_range": true
@@ -2948,7 +2948,7 @@
    "hodl_value": 17814.8,
    "fees_cum": 2663.18,
    "fee_eth_cum": 0.955101,
-   "fee_eqty_cum": 713840.32,
+   "fee_eqty_cum": 713840.14,
    "eth": 5.426442,
    "eqty": 5433702.43,
    "in_range": true
@@ -2959,7 +2959,7 @@
    "hodl_value": 17580.58,
    "fees_cum": 2627.25,
    "fee_eth_cum": 0.958344,
-   "fee_eqty_cum": 719772.55,
+   "fee_eqty_cum": 719772.37,
    "eth": 5.036334,
    "eqty": 5854591.07,
    "in_range": true
@@ -2970,7 +2970,7 @@
    "hodl_value": 18205.42,
    "fees_cum": 2738.53,
    "fee_eth_cum": 0.963943,
-   "fee_eqty_cum": 726104.2,
+   "fee_eqty_cum": 726104.01,
    "eth": 5.009424,
    "eqty": 5886041.05,
    "in_range": true
@@ -2981,7 +2981,7 @@
    "hodl_value": 18915.52,
    "fees_cum": 2858.51,
    "fee_eth_cum": 0.966562,
-   "fee_eqty_cum": 728527.72,
+   "fee_eqty_cum": 728527.53,
    "eth": 5.116229,
    "eqty": 5763165.53,
    "in_range": true
@@ -2992,7 +2992,7 @@
    "hodl_value": 19147.48,
    "fees_cum": 2905.83,
    "fee_eth_cum": 0.969327,
-   "fee_eqty_cum": 730623.17,
+   "fee_eqty_cum": 730622.98,
    "eth": 5.205152,
    "eqty": 5664709.54,
    "in_range": true
@@ -3003,7 +3003,7 @@
    "hodl_value": 20242.21,
    "fees_cum": 3116.04,
    "fee_eth_cum": 0.976966,
-   "fee_eqty_cum": 737782.5,
+   "fee_eqty_cum": 737782.31,
    "eth": 5.575234,
    "eqty": 5288688.06,
    "in_range": true
@@ -3014,7 +3014,7 @@
    "hodl_value": 21143.58,
    "fees_cum": 3318.13,
    "fee_eth_cum": 0.991539,
-   "fee_eqty_cum": 749492.14,
+   "fee_eqty_cum": 749491.95,
    "eth": 5.851363,
    "eqty": 5039112.07,
    "in_range": true
@@ -3024,8 +3024,8 @@
    "pos_value": 19432.95,
    "hodl_value": 19867.21,
    "fees_cum": 3130.24,
-   "fee_eth_cum": 0.998372,
-   "fee_eqty_cum": 756616.86,
+   "fee_eth_cum": 0.998371,
+   "fee_eqty_cum": 756616.66,
    "eth": 5.57553,
    "eqty": 5288407.33,
    "in_range": true
@@ -3036,7 +3036,7 @@
    "hodl_value": 19872.53,
    "fees_cum": 3141.86,
    "fee_eth_cum": 1.001272,
-   "fee_eqty_cum": 759602.05,
+   "fee_eqty_cum": 759601.86,
    "eth": 5.580533,
    "eqty": 5283666.26,
    "in_range": true
@@ -3047,7 +3047,7 @@
    "hodl_value": 19997.65,
    "fees_cum": 3160.73,
    "fee_eth_cum": 1.002588,
-   "fee_eqty_cum": 760918.72,
+   "fee_eqty_cum": 760918.52,
    "eth": 5.464286,
    "eqty": 5396070.84,
    "in_range": true
@@ -3058,7 +3058,7 @@
    "hodl_value": 19962.07,
    "fees_cum": 3152.16,
    "fee_eth_cum": 1.003274,
-   "fee_eqty_cum": 761466.31,
+   "fee_eqty_cum": 761466.11,
    "eth": 5.359645,
    "eqty": 5501423.15,
    "in_range": true
@@ -3068,8 +3068,8 @@
    "pos_value": 19611.05,
    "hodl_value": 20165.54,
    "fees_cum": 3191.51,
-   "fee_eth_cum": 1.004541,
-   "fee_eqty_cum": 762429.25,
+   "fee_eth_cum": 1.00454,
+   "fee_eqty_cum": 762429.06,
    "eth": 5.42377,
    "eqty": 5436379.91,
    "in_range": true
@@ -3080,7 +3080,7 @@
    "hodl_value": 21056.07,
    "fees_cum": 3394.09,
    "fee_eth_cum": 1.017017,
-   "fee_eqty_cum": 771876.46,
+   "fee_eqty_cum": 771876.26,
    "eth": 5.818264,
    "eqty": 5067778.59,
    "in_range": true
@@ -3091,7 +3091,7 @@
    "hodl_value": 22703.91,
    "fees_cum": 3711.8,
    "fee_eth_cum": 1.026744,
-   "fee_eqty_cum": 779268.02,
+   "fee_eqty_cum": 779267.82,
    "eth": 6.136256,
    "eqty": 4805157.15,
    "in_range": true
@@ -3102,7 +3102,7 @@
    "hodl_value": 23252.56,
    "fees_cum": 3812.17,
    "fee_eth_cum": 1.030311,
-   "fee_eqty_cum": 783088.87,
+   "fee_eqty_cum": 783088.67,
    "eth": 6.041322,
    "eqty": 4880665.57,
    "in_range": true
@@ -3113,7 +3113,7 @@
    "hodl_value": 21714.4,
    "fees_cum": 3545.4,
    "fee_eth_cum": 1.031898,
-   "fee_eqty_cum": 785031.78,
+   "fee_eqty_cum": 785031.58,
    "eth": 5.633993,
    "eqty": 5233529.9,
    "in_range": true
@@ -3124,7 +3124,7 @@
    "hodl_value": 21004.14,
    "fees_cum": 3429.52,
    "fee_eth_cum": 1.032525,
-   "fee_eqty_cum": 785627.73,
+   "fee_eqty_cum": 785627.53,
    "eth": 5.591843,
    "eqty": 5272979.57,
    "in_range": true
@@ -3135,7 +3135,7 @@
    "hodl_value": 20685.98,
    "fees_cum": 3374.92,
    "fee_eth_cum": 1.033415,
-   "fee_eqty_cum": 787161.61,
+   "fee_eqty_cum": 787161.41,
    "eth": 5.455948,
    "eqty": 5404317.24,
    "in_range": true
@@ -3146,7 +3146,7 @@
    "hodl_value": 20045.88,
    "fees_cum": 3271.61,
    "fee_eth_cum": 1.037464,
-   "fee_eqty_cum": 792694.18,
+   "fee_eqty_cum": 792693.97,
    "eth": 5.156244,
    "eqty": 5718439.91,
    "in_range": true
@@ -3156,8 +3156,8 @@
    "pos_value": 19237.15,
    "hodl_value": 20066.49,
    "fees_cum": 3275.66,
-   "fee_eth_cum": 1.038311,
-   "fee_eqty_cum": 793293.4,
+   "fee_eth_cum": 1.03831,
+   "fee_eqty_cum": 793293.2,
    "eth": 5.12133,
    "eqty": 5757424.84,
    "in_range": true
@@ -3168,7 +3168,7 @@
    "hodl_value": 20885.19,
    "fees_cum": 3424.72,
    "fee_eth_cum": 1.040677,
-   "fee_eqty_cum": 796078.02,
+   "fee_eqty_cum": 796077.82,
    "eth": 5.225212,
    "eqty": 5642962.06,
    "in_range": true
@@ -3179,7 +3179,7 @@
    "hodl_value": 20754.92,
    "fees_cum": 3409.11,
    "fee_eth_cum": 1.043392,
-   "fee_eqty_cum": 798396.75,
+   "fee_eqty_cum": 798396.55,
    "eth": 5.162813,
    "eqty": 5711164.12,
    "in_range": true
@@ -3190,7 +3190,7 @@
    "hodl_value": 20535.04,
    "fees_cum": 3382.78,
    "fee_eth_cum": 1.045448,
-   "fee_eqty_cum": 801204.0,
+   "fee_eqty_cum": 801203.8,
    "eth": 5.18057,
    "eqty": 5691588.45,
    "in_range": true
@@ -3201,7 +3201,7 @@
    "hodl_value": 20578.23,
    "fees_cum": 3410.0,
    "fee_eth_cum": 1.04897,
-   "fee_eqty_cum": 803977.39,
+   "fee_eqty_cum": 803977.18,
    "eth": 5.330225,
    "eqty": 5531788.26,
    "in_range": true
@@ -3212,7 +3212,7 @@
    "hodl_value": 20735.3,
    "fees_cum": 3445.66,
    "fee_eth_cum": 1.050355,
-   "fee_eqty_cum": 805387.58,
+   "fee_eqty_cum": 805387.37,
    "eth": 5.40832,
    "eqty": 5451910.18,
    "in_range": true
@@ -3223,7 +3223,7 @@
    "hodl_value": 21588.54,
    "fees_cum": 3680.4,
    "fee_eth_cum": 1.072602,
-   "fee_eqty_cum": 827164.2,
+   "fee_eqty_cum": 827163.99,
    "eth": 5.53525,
    "eqty": 5326890.92,
    "in_range": true
@@ -3234,7 +3234,7 @@
    "hodl_value": 22692.04,
    "fees_cum": 3983.98,
    "fee_eth_cum": 1.099623,
-   "fee_eqty_cum": 850150.36,
+   "fee_eqty_cum": 850150.14,
    "eth": 5.73785,
    "eqty": 5138801.48,
    "in_range": true
@@ -3245,7 +3245,7 @@
    "hodl_value": 22172.85,
    "fees_cum": 3903.04,
    "fee_eth_cum": 1.101519,
-   "fee_eqty_cum": 852343.16,
+   "fee_eqty_cum": 852342.94,
    "eth": 5.768068,
    "eqty": 5111880.21,
    "in_range": true
@@ -3256,7 +3256,7 @@
    "hodl_value": 20824.67,
    "fees_cum": 3645.11,
    "fee_eth_cum": 1.103604,
-   "fee_eqty_cum": 855297.43,
+   "fee_eqty_cum": 855297.21,
    "eth": 5.288697,
    "eqty": 5575224.2,
    "in_range": true
@@ -3267,7 +3267,7 @@
    "hodl_value": 20768.5,
    "fees_cum": 3636.72,
    "fee_eth_cum": 1.104855,
-   "fee_eqty_cum": 857032.31,
+   "fee_eqty_cum": 857032.09,
    "eth": 5.226307,
    "eqty": 5641780.19,
    "in_range": true
@@ -3278,7 +3278,7 @@
    "hodl_value": 20480.87,
    "fees_cum": 3591.81,
    "fee_eth_cum": 1.105994,
-   "fee_eqty_cum": 858000.89,
+   "fee_eqty_cum": 858000.67,
    "eth": 5.251371,
    "eqty": 5614853.0,
    "in_range": true
@@ -3288,8 +3288,8 @@
    "pos_value": 20012.6,
    "hodl_value": 20608.71,
    "fees_cum": 3627.98,
-   "fee_eth_cum": 1.107596,
-   "fee_eqty_cum": 859069.22,
+   "fee_eth_cum": 1.107595,
+   "fee_eqty_cum": 859069.0,
    "eth": 5.388567,
    "eqty": 5471894.65,
    "in_range": true
@@ -3300,7 +3300,7 @@
    "hodl_value": 20745.13,
    "fees_cum": 3653.52,
    "fee_eth_cum": 1.107932,
-   "fee_eqty_cum": 859544.32,
+   "fee_eqty_cum": 859544.1,
    "eth": 5.388837,
    "eqty": 5471620.9,
    "in_range": true
@@ -3311,7 +3311,7 @@
    "hodl_value": 20847.37,
    "fees_cum": 3681.5,
    "fee_eth_cum": 1.109367,
-   "fee_eqty_cum": 860686.5,
+   "fee_eqty_cum": 860686.28,
    "eth": 5.468853,
    "eqty": 5391564.85,
    "in_range": true
@@ -3322,7 +3322,7 @@
    "hodl_value": 20977.61,
    "fees_cum": 3713.44,
    "fee_eth_cum": 1.111504,
-   "fee_eqty_cum": 863035.91,
+   "fee_eqty_cum": 863035.69,
    "eth": 5.47646,
    "eqty": 5384075.25,
    "in_range": true
@@ -3333,7 +3333,7 @@
    "hodl_value": 21188.55,
    "fees_cum": 3752.56,
    "fee_eth_cum": 1.112066,
-   "fee_eqty_cum": 863309.53,
+   "fee_eqty_cum": 863309.3,
    "eth": 5.479487,
    "eqty": 5381100.8,
    "in_range": true
@@ -3343,8 +3343,8 @@
    "pos_value": 20914.02,
    "hodl_value": 21452.72,
    "fees_cum": 3801.34,
-   "fee_eth_cum": 1.112437,
-   "fee_eqty_cum": 863773.36,
+   "fee_eth_cum": 1.112436,
+   "fee_eqty_cum": 863773.13,
    "eth": 5.48527,
    "eqty": 5375427.81,
    "in_range": true
@@ -3355,7 +3355,7 @@
    "hodl_value": 21259.26,
    "fees_cum": 3762.63,
    "fee_eth_cum": 1.112677,
-   "fee_eqty_cum": 864132.93,
+   "fee_eqty_cum": 864132.71,
    "eth": 5.401186,
    "eqty": 5459110.46,
    "in_range": true
@@ -3366,7 +3366,7 @@
    "hodl_value": 21452.94,
    "fees_cum": 3800.99,
    "fee_eth_cum": 1.113055,
-   "fee_eqty_cum": 864402.96,
+   "fee_eqty_cum": 864402.74,
    "eth": 5.443521,
    "eqty": 5416655.08,
    "in_range": true
@@ -3377,7 +3377,7 @@
    "hodl_value": 21284.18,
    "fees_cum": 3769.91,
    "fee_eth_cum": 1.1136,
-   "fee_eqty_cum": 865271.3,
+   "fee_eqty_cum": 865271.08,
    "eth": 5.385445,
    "eqty": 5475066.79,
    "in_range": true
@@ -3388,7 +3388,7 @@
    "hodl_value": 21661.64,
    "fees_cum": 3856.06,
    "fee_eth_cum": 1.115659,
-   "fee_eqty_cum": 866526.62,
+   "fee_eqty_cum": 866526.4,
    "eth": 5.575979,
    "eqty": 5287981.61,
    "in_range": true
@@ -3399,7 +3399,7 @@
    "hodl_value": 20517.1,
    "fees_cum": 3653.39,
    "fee_eth_cum": 1.120733,
-   "fee_eqty_cum": 872274.1,
+   "fee_eqty_cum": 872273.87,
    "eth": 5.285584,
    "eqty": 5578508.1,
    "in_range": true
@@ -3410,7 +3410,7 @@
    "hodl_value": 21213.59,
    "fees_cum": 3805.83,
    "fee_eth_cum": 1.125177,
-   "fee_eqty_cum": 876562.71,
+   "fee_eqty_cum": 876562.49,
    "eth": 5.459385,
    "eqty": 5400914.63,
    "in_range": true
@@ -3421,7 +3421,7 @@
    "hodl_value": 20796.71,
    "fees_cum": 3738.38,
    "fee_eth_cum": 1.128902,
-   "fee_eqty_cum": 880769.98,
+   "fee_eqty_cum": 880769.75,
    "eth": 5.349266,
    "eqty": 5512096.79,
    "in_range": true
@@ -3432,7 +3432,7 @@
    "hodl_value": 20415.04,
    "fees_cum": 3681.6,
    "fee_eth_cum": 1.133634,
-   "fee_eqty_cum": 886391.29,
+   "fee_eqty_cum": 886391.06,
    "eth": 5.246577,
    "eqty": 5619983.46,
    "in_range": true
@@ -3442,8 +3442,8 @@
    "pos_value": 19693.95,
    "hodl_value": 20423.34,
    "fees_cum": 3699.44,
-   "fee_eth_cum": 1.138254,
-   "fee_eqty_cum": 891227.05,
+   "fee_eth_cum": 1.138253,
+   "fee_eqty_cum": 891226.82,
    "eth": 5.234912,
    "eqty": 5632506.01,
    "in_range": true
@@ -3454,7 +3454,7 @@
    "hodl_value": 20211.05,
    "fees_cum": 3673.97,
    "fee_eth_cum": 1.142927,
-   "fee_eqty_cum": 896388.73,
+   "fee_eqty_cum": 896388.5,
    "eth": 5.16846,
    "eqty": 5704924.14,
    "in_range": true
@@ -3465,7 +3465,7 @@
    "hodl_value": 20254.01,
    "fees_cum": 3686.26,
    "fee_eth_cum": 1.145135,
-   "fee_eqty_cum": 899276.99,
+   "fee_eqty_cum": 899276.76,
    "eth": 5.103722,
    "eqty": 5777288.13,
    "in_range": true
@@ -3476,7 +3476,7 @@
    "hodl_value": 19551.65,
    "fees_cum": 3551.5,
    "fee_eth_cum": 1.147829,
-   "fee_eqty_cum": 903641.66,
+   "fee_eqty_cum": 903641.43,
    "eth": 4.835703,
    "eqty": 6097494.8,
    "in_range": true
@@ -3487,7 +3487,7 @@
    "hodl_value": 21042.91,
    "fees_cum": 3827.14,
    "fee_eth_cum": 1.151497,
-   "fee_eqty_cum": 909688.64,
+   "fee_eqty_cum": 909688.41,
    "eth": 4.676269,
    "eqty": 6305384.87,
    "in_range": true
@@ -3498,7 +3498,7 @@
    "hodl_value": 22759.1,
    "fees_cum": 4140.74,
    "fee_eth_cum": 1.153309,
-   "fee_eqty_cum": 912104.91,
+   "fee_eqty_cum": 912104.67,
    "eth": 4.598999,
    "eqty": 6411323.67,
    "in_range": true
@@ -3508,8 +3508,8 @@
    "pos_value": 21969.86,
    "hodl_value": 23818.93,
    "fees_cum": 4337.06,
-   "fee_eth_cum": 1.154697,
-   "fee_eqty_cum": 914557.41,
+   "fee_eth_cum": 1.154696,
+   "fee_eqty_cum": 914557.17,
    "eth": 4.554886,
    "eqty": 6473415.97,
    "in_range": true
@@ -3519,8 +3519,8 @@
    "pos_value": 22557.96,
    "hodl_value": 24368.35,
    "fees_cum": 4450.76,
-   "fee_eth_cum": 1.156733,
-   "fee_eqty_cum": 917137.88,
+   "fee_eth_cum": 1.156732,
+   "fee_eqty_cum": 917137.65,
    "eth": 4.598766,
    "eqty": 6411648.3,
    "in_range": true
@@ -3531,7 +3531,7 @@
    "hodl_value": 24068.6,
    "fees_cum": 4397.11,
    "fee_eth_cum": 1.157445,
-   "fee_eqty_cum": 918191.52,
+   "fee_eqty_cum": 918191.29,
    "eth": 4.572582,
    "eqty": 6448364.12,
    "in_range": true
@@ -3542,7 +3542,7 @@
    "hodl_value": 24444.1,
    "fees_cum": 4470.22,
    "fee_eth_cum": 1.158728,
-   "fee_eqty_cum": 920012.52,
+   "fee_eqty_cum": 920012.28,
    "eth": 4.55325,
    "eqty": 6475741.82,
    "in_range": true
@@ -3553,7 +3553,7 @@
    "hodl_value": 24478.71,
    "fees_cum": 4477.89,
    "fee_eth_cum": 1.158946,
-   "fee_eqty_cum": 920295.39,
+   "fee_eqty_cum": 920295.15,
    "eth": 4.556498,
    "eqty": 6471125.52,
    "in_range": true
@@ -3564,7 +3564,7 @@
    "hodl_value": 24019.7,
    "fees_cum": 4399.24,
    "fee_eth_cum": 1.161609,
-   "fee_eqty_cum": 924934.04,
+   "fee_eqty_cum": 924933.81,
    "eth": 4.46169,
    "eqty": 6608633.41,
    "in_range": true
@@ -3575,7 +3575,7 @@
    "hodl_value": 24551.66,
    "fees_cum": 4507.44,
    "fee_eth_cum": 1.163527,
-   "fee_eqty_cum": 927097.5,
+   "fee_eqty_cum": 927097.26,
    "eth": 4.484606,
    "eqty": 6574863.73,
    "in_range": true
@@ -3586,7 +3586,7 @@
    "hodl_value": 24440.87,
    "fees_cum": 4495.56,
    "fee_eth_cum": 1.164025,
-   "fee_eqty_cum": 927601.06,
+   "fee_eqty_cum": 927600.82,
    "eth": 4.549333,
    "eqty": 6481317.87,
    "in_range": true
@@ -3597,7 +3597,7 @@
    "hodl_value": 24179.73,
    "fees_cum": 4451.38,
    "fee_eth_cum": 1.164318,
-   "fee_eqty_cum": 928239.65,
+   "fee_eqty_cum": 928239.41,
    "eth": 4.570223,
    "eqty": 6451692.86,
    "in_range": true
@@ -3608,7 +3608,7 @@
    "hodl_value": 24450.05,
    "fees_cum": 4503.65,
    "fee_eth_cum": 1.165003,
-   "fee_eqty_cum": 928869.64,
+   "fee_eqty_cum": 928869.41,
    "eth": 4.567288,
    "eqty": 6455837.78,
    "in_range": true
@@ -3619,7 +3619,7 @@
    "hodl_value": 24425.72,
    "fees_cum": 4506.46,
    "fee_eth_cum": 1.165337,
-   "fee_eqty_cum": 929164.1,
+   "fee_eqty_cum": 929163.86,
    "eth": 4.627994,
    "eqty": 6371156.77,
    "in_range": true
@@ -3630,7 +3630,7 @@
    "hodl_value": 24547.46,
    "fees_cum": 4538.41,
    "fee_eth_cum": 1.166118,
-   "fee_eqty_cum": 930047.6,
+   "fee_eqty_cum": 930047.36,
    "eth": 4.688708,
    "eqty": 6288656.16,
    "in_range": true
@@ -3641,7 +3641,7 @@
    "hodl_value": 23966.53,
    "fees_cum": 4431.48,
    "fee_eth_cum": 1.166802,
-   "fee_eqty_cum": 931415.17,
+   "fee_eqty_cum": 931414.93,
    "eth": 4.651623,
    "eqty": 6338792.12,
    "in_range": true
@@ -3652,7 +3652,7 @@
    "hodl_value": 23938.07,
    "fees_cum": 4414.01,
    "fee_eth_cum": 1.167691,
-   "fee_eqty_cum": 933644.3,
+   "fee_eqty_cum": 933644.06,
    "eth": 4.465223,
    "eqty": 6603403.96,
    "in_range": true
@@ -3663,7 +3663,7 @@
    "hodl_value": 23861.13,
    "fees_cum": 4390.09,
    "fee_eth_cum": 1.167866,
-   "fee_eqty_cum": 933906.77,
+   "fee_eqty_cum": 933906.53,
    "eth": 4.357561,
    "eqty": 6766554.8,
    "in_range": true
@@ -3674,7 +3674,7 @@
    "hodl_value": 24022.46,
    "fees_cum": 4430.26,
    "fee_eth_cum": 1.168285,
-   "fee_eqty_cum": 934086.77,
+   "fee_eqty_cum": 934086.53,
    "eth": 4.449958,
    "eqty": 6626056.29,
    "in_range": true
@@ -3685,7 +3685,7 @@
    "hodl_value": 23853.72,
    "fees_cum": 4392.51,
    "fee_eth_cum": 1.169549,
-   "fee_eqty_cum": 936981.79,
+   "fee_eqty_cum": 936981.55,
    "eth": 4.304356,
    "eqty": 6850194.23,
    "in_range": true
@@ -3696,7 +3696,7 @@
    "hodl_value": 24130.56,
    "fees_cum": 4456.58,
    "fee_eth_cum": 1.17037,
-   "fee_eqty_cum": 937777.52,
+   "fee_eqty_cum": 937777.28,
    "eth": 4.401007,
    "eqty": 6699755.73,
    "in_range": true
@@ -3707,7 +3707,7 @@
    "hodl_value": 24052.55,
    "fees_cum": 4444.56,
    "fee_eth_cum": 1.170696,
-   "fee_eqty_cum": 938227.52,
+   "fee_eqty_cum": 938227.27,
    "eth": 4.409423,
    "eqty": 6686968.59,
    "in_range": true
@@ -3718,7 +3718,7 @@
    "hodl_value": 23713.55,
    "fees_cum": 4372.25,
    "fee_eth_cum": 1.171249,
-   "fee_eqty_cum": 939875.58,
+   "fee_eqty_cum": 939875.34,
    "eth": 4.272521,
    "eqty": 6901235.1,
    "in_range": true
@@ -3729,7 +3729,7 @@
    "hodl_value": 23361.48,
    "fees_cum": 4308.8,
    "fee_eth_cum": 1.171528,
-   "fee_eqty_cum": 940115.58,
+   "fee_eqty_cum": 940115.34,
    "eth": 4.276751,
    "eqty": 6894409.43,
    "in_range": true
@@ -3740,7 +3740,7 @@
    "hodl_value": 23750.84,
    "fees_cum": 4374.17,
    "fee_eth_cum": 1.171781,
-   "fee_eqty_cum": 940925.57,
+   "fee_eqty_cum": 940925.33,
    "eth": 4.194161,
    "eqty": 7030171.82,
    "in_range": true
@@ -3751,7 +3751,7 @@
    "hodl_value": 24063.36,
    "fees_cum": 4442.73,
    "fee_eth_cum": 1.172158,
-   "fee_eqty_cum": 941105.57,
+   "fee_eqty_cum": 941105.33,
    "eth": 4.289793,
    "eqty": 6873449.65,
    "in_range": true
@@ -3761,8 +3761,8 @@
    "pos_value": 21326.62,
    "hodl_value": 23742.18,
    "fees_cum": 4382.01,
-   "fee_eth_cum": 1.172216,
-   "fee_eqty_cum": 941465.57,
+   "fee_eth_cum": 1.172215,
+   "fee_eqty_cum": 941465.33,
    "eth": 4.268654,
    "eqty": 6907487.36,
    "in_range": true
@@ -3773,7 +3773,7 @@
    "hodl_value": 23794.67,
    "fees_cum": 4386.5,
    "fee_eth_cum": 1.172247,
-   "fee_eqty_cum": 941735.57,
+   "fee_eqty_cum": 941735.33,
    "eth": 4.212435,
    "eqty": 6999674.55,
    "in_range": true
@@ -3784,7 +3784,7 @@
    "hodl_value": 23117.19,
    "fees_cum": 4264.78,
    "fee_eth_cum": 1.172431,
-   "fee_eqty_cum": 941735.57,
+   "fee_eqty_cum": 941735.33,
    "eth": 4.240159,
    "eqty": 6953907.48,
    "in_range": true
@@ -3795,7 +3795,7 @@
    "hodl_value": 22819.6,
    "fees_cum": 4214.98,
    "fee_eth_cum": 1.172738,
-   "fee_eqty_cum": 942294.94,
+   "fee_eqty_cum": 942294.7,
    "eth": 4.27655,
    "eqty": 6894733.86,
    "in_range": true
@@ -3806,7 +3806,7 @@
    "hodl_value": 23119.35,
    "fees_cum": 4266.01,
    "fee_eth_cum": 1.172793,
-   "fee_eqty_cum": 942654.94,
+   "fee_eqty_cum": 942654.7,
    "eth": 4.225726,
    "eqty": 6977659.16,
    "in_range": true
@@ -3817,7 +3817,7 @@
    "hodl_value": 23969.93,
    "fees_cum": 4420.65,
    "fee_eth_cum": 1.172908,
-   "fee_eqty_cum": 942834.94,
+   "fee_eqty_cum": 942834.69,
    "eth": 4.197686,
    "eqty": 7024268.56,
    "in_range": true
@@ -3827,8 +3827,8 @@
    "pos_value": 21845.66,
    "hodl_value": 24630.81,
    "fees_cum": 4541.05,
-   "fee_eth_cum": 1.173497,
-   "fee_eqty_cum": 944205.67,
+   "fee_eth_cum": 1.173496,
+   "fee_eqty_cum": 944205.43,
    "eth": 4.148923,
    "eqty": 7106825.54,
    "in_range": true
@@ -3839,7 +3839,7 @@
    "hodl_value": 24373.1,
    "fees_cum": 4493.13,
    "fee_eth_cum": 1.173549,
-   "fee_eqty_cum": 944205.67,
+   "fee_eqty_cum": 944205.43,
    "eth": 4.143706,
    "eqty": 7115773.14,
    "in_range": true
@@ -3849,8 +3849,8 @@
    "pos_value": 22362.12,
    "hodl_value": 25347.5,
    "fees_cum": 4668.83,
-   "fee_eth_cum": 1.173563,
-   "fee_eqty_cum": 944618.49,
+   "fee_eth_cum": 1.173562,
+   "fee_eqty_cum": 944618.25,
    "eth": 4.101486,
    "eqty": 7189022.5,
    "in_range": true
@@ -3861,7 +3861,7 @@
    "hodl_value": 25606.15,
    "fees_cum": 4720.34,
    "fee_eth_cum": 1.173913,
-   "fee_eqty_cum": 944840.14,
+   "fee_eqty_cum": 944839.9,
    "eth": 4.124582,
    "eqty": 7148766.04,
    "in_range": true
@@ -3872,7 +3872,7 @@
    "hodl_value": 25709.12,
    "fees_cum": 4761.47,
    "fee_eth_cum": 1.175463,
-   "fee_eqty_cum": 946282.27,
+   "fee_eqty_cum": 946282.03,
    "eth": 4.26503,
    "eqty": 6913356.55,
    "in_range": true
@@ -3883,7 +3883,7 @@
    "hodl_value": 26727.05,
    "fees_cum": 5006.93,
    "fee_eth_cum": 1.178409,
-   "fee_eqty_cum": 949457.04,
+   "fee_eqty_cum": 949456.8,
    "eth": 4.639898,
    "eqty": 6354811.06,
    "in_range": true
@@ -3894,7 +3894,7 @@
    "hodl_value": 26468.86,
    "fees_cum": 4946.15,
    "fee_eth_cum": 1.178535,
-   "fee_eqty_cum": 949765.67,
+   "fee_eqty_cum": 949765.42,
    "eth": 4.52224,
    "eqty": 6520148.3,
    "in_range": true
@@ -3905,7 +3905,7 @@
    "hodl_value": 27278.65,
    "fees_cum": 5140.33,
    "fee_eth_cum": 1.181771,
-   "fee_eqty_cum": 953231.18,
+   "fee_eqty_cum": 953230.93,
    "eth": 4.75415,
    "eqty": 6202092.0,
    "in_range": true
@@ -3916,7 +3916,7 @@
    "hodl_value": 26926.06,
    "fees_cum": 5063.08,
    "fee_eth_cum": 1.18208,
-   "fee_eqty_cum": 954288.24,
+   "fee_eqty_cum": 954287.99,
    "eth": 4.635257,
    "eqty": 6361173.55,
    "in_range": true
@@ -3927,7 +3927,7 @@
    "hodl_value": 26195.35,
    "fees_cum": 4914.29,
    "fee_eth_cum": 1.183072,
-   "fee_eqty_cum": 955754.79,
+   "fee_eqty_cum": 955754.55,
    "eth": 4.488055,
    "eqty": 6569811.76,
    "in_range": true
@@ -3937,8 +3937,8 @@
    "pos_value": 24679.46,
    "hodl_value": 26700.16,
    "fees_cum": 5020.7,
-   "fee_eth_cum": 1.183246,
-   "fee_eqty_cum": 956012.88,
+   "fee_eth_cum": 1.183245,
+   "fee_eqty_cum": 956012.63,
    "eth": 4.580365,
    "eqty": 6437407.06,
    "in_range": true
@@ -3949,7 +3949,7 @@
    "hodl_value": 26704.75,
    "fees_cum": 5027.29,
    "fee_eth_cum": 1.183767,
-   "fee_eqty_cum": 956544.04,
+   "fee_eqty_cum": 956543.8,
    "eth": 4.60873,
    "eqty": 6397787.03,
    "in_range": true
@@ -3959,8 +3959,8 @@
    "pos_value": 24523.21,
    "hodl_value": 26592.76,
    "fees_cum": 5002.73,
-   "fee_eth_cum": 1.184301,
-   "fee_eqty_cum": 957400.12,
+   "fee_eth_cum": 1.1843,
+   "fee_eqty_cum": 957399.88,
    "eth": 4.552379,
    "eqty": 6476981.65,
    "in_range": true
@@ -3971,7 +3971,7 @@
    "hodl_value": 26937.83,
    "fees_cum": 5071.13,
    "fee_eth_cum": 1.184544,
-   "fee_eqty_cum": 957710.38,
+   "fee_eqty_cum": 957710.13,
    "eth": 4.571239,
    "eqty": 6450257.99,
    "in_range": true
@@ -3982,7 +3982,7 @@
    "hodl_value": 26528.26,
    "fees_cum": 4994.78,
    "fee_eth_cum": 1.184718,
-   "fee_eqty_cum": 957966.17,
+   "fee_eqty_cum": 957965.92,
    "eth": 4.569549,
    "eqty": 6452644.24,
    "in_range": true
@@ -3992,8 +3992,8 @@
    "pos_value": 24776.97,
    "hodl_value": 26795.17,
    "fees_cum": 5047.5,
-   "fee_eth_cum": 1.184846,
-   "fee_eqty_cum": 958113.86,
+   "fee_eth_cum": 1.184845,
+   "fee_eqty_cum": 958113.61,
    "eth": 4.585135,
    "eqty": 6430709.81,
    "in_range": true
@@ -4003,8 +4003,8 @@
    "pos_value": 24840.7,
    "hodl_value": 26882.57,
    "fees_cum": 5063.21,
-   "fee_eth_cum": 1.184846,
-   "fee_eqty_cum": 958234.25,
+   "fee_eth_cum": 1.184845,
+   "fee_eqty_cum": 958234.01,
    "eth": 4.576754,
    "eqty": 6442485.87,
    "in_range": true
@@ -4014,8 +4014,8 @@
    "pos_value": 24257.71,
    "hodl_value": 26468.6,
    "fees_cum": 4977.14,
-   "fee_eth_cum": 1.185307,
-   "fee_eqty_cum": 959257.54,
+   "fee_eth_cum": 1.185306,
+   "fee_eqty_cum": 959257.29,
    "eth": 4.480172,
    "eqty": 6581370.46,
    "in_range": true
@@ -4026,7 +4026,7 @@
    "hodl_value": 25652.39,
    "fees_cum": 4835.86,
    "fee_eth_cum": 1.185794,
-   "fee_eqty_cum": 959568.46,
+   "fee_eqty_cum": 959568.21,
    "eth": 4.571773,
    "eqty": 6449505.08,
    "in_range": true
@@ -4037,7 +4037,7 @@
    "hodl_value": 24914.75,
    "fees_cum": 4701.84,
    "fee_eth_cum": 1.186429,
-   "fee_eqty_cum": 960327.36,
+   "fee_eqty_cum": 960327.11,
    "eth": 4.59077,
    "eqty": 6422816.08,
    "in_range": true
@@ -4048,7 +4048,7 @@
    "hodl_value": 25017.24,
    "fees_cum": 4735.33,
    "fee_eth_cum": 1.187523,
-   "fee_eqty_cum": 961206.67,
+   "fee_eqty_cum": 961206.42,
    "eth": 4.679971,
    "eqty": 6300396.15,
    "in_range": true
@@ -4058,8 +4058,8 @@
    "pos_value": 23355.69,
    "hodl_value": 25076.26,
    "fees_cum": 4749.22,
-   "fee_eth_cum": 1.188039,
-   "fee_eqty_cum": 962193.95,
+   "fee_eth_cum": 1.188038,
+   "fee_eqty_cum": 962193.7,
    "eth": 4.676395,
    "eqty": 6305214.85,
    "in_range": true
@@ -4069,8 +4069,8 @@
    "pos_value": 23565.76,
    "hodl_value": 25292.42,
    "fees_cum": 4792.24,
-   "fee_eth_cum": 1.188394,
-   "fee_eqty_cum": 962541.93,
+   "fee_eth_cum": 1.188393,
+   "fee_eqty_cum": 962541.68,
    "eth": 4.681245,
    "eqty": 6298682.37,
    "in_range": true
@@ -4081,7 +4081,7 @@
    "hodl_value": 25559.71,
    "fees_cum": 4852.05,
    "fee_eth_cum": 1.189133,
-   "fee_eqty_cum": 963476.47,
+   "fee_eqty_cum": 963476.22,
    "eth": 4.730248,
    "eqty": 6233431.24,
    "in_range": true
@@ -4092,7 +4092,7 @@
    "hodl_value": 25595.27,
    "fees_cum": 4873.07,
    "fee_eth_cum": 1.190157,
-   "fee_eqty_cum": 964062.88,
+   "fee_eqty_cum": 964062.63,
    "eth": 4.824367,
    "eqty": 6111822.42,
    "in_range": true
@@ -4103,7 +4103,7 @@
    "hodl_value": 25153.48,
    "fees_cum": 4787.45,
    "fee_eth_cum": 1.190497,
-   "fee_eqty_cum": 965047.23,
+   "fee_eqty_cum": 965046.98,
    "eth": 4.785897,
    "eqty": 6160949.73,
    "in_range": true
@@ -4113,8 +4113,8 @@
    "pos_value": 22775.52,
    "hodl_value": 24290.3,
    "fees_cum": 4625.26,
-   "fee_eth_cum": 1.191271,
-   "fee_eqty_cum": 966297.83,
+   "fee_eth_cum": 1.19127,
+   "fee_eqty_cum": 966297.58,
    "eth": 4.766707,
    "eqty": 6185752.94,
    "in_range": true
@@ -4125,7 +4125,7 @@
    "hodl_value": 24458.9,
    "fees_cum": 4647.76,
    "fee_eth_cum": 1.191454,
-   "fee_eqty_cum": 966591.93,
+   "fee_eqty_cum": 966591.69,
    "eth": 4.66904,
    "eqty": 6315146.28,
    "in_range": true
@@ -4136,7 +4136,7 @@
    "hodl_value": 24168.75,
    "fees_cum": 4593.92,
    "fee_eth_cum": 1.191883,
-   "fee_eqty_cum": 967168.21,
+   "fee_eqty_cum": 967167.96,
    "eth": 4.661922,
    "eqty": 6324789.03,
    "in_range": true
@@ -4147,7 +4147,7 @@
    "hodl_value": 24007.05,
    "fees_cum": 4565.24,
    "fee_eth_cum": 1.19216,
-   "fee_eqty_cum": 967450.96,
+   "fee_eqty_cum": 967450.71,
    "eth": 4.670222,
    "eqty": 6313548.89,
    "in_range": true
@@ -4158,7 +4158,7 @@
    "hodl_value": 24195.14,
    "fees_cum": 4601.13,
    "fee_eth_cum": 1.19216,
-   "fee_eqty_cum": 967830.54,
+   "fee_eqty_cum": 967830.3,
    "eth": 4.665075,
    "eqty": 6320513.92,
    "in_range": true
@@ -4169,7 +4169,7 @@
    "hodl_value": 23950.23,
    "fees_cum": 4546.73,
    "fee_eth_cum": 1.192315,
-   "fee_eqty_cum": 968365.86,
+   "fee_eqty_cum": 968365.62,
    "eth": 4.580037,
    "eqty": 6437867.85,
    "in_range": true
@@ -4180,7 +4180,7 @@
    "hodl_value": 24652.73,
    "fees_cum": 4687.27,
    "fee_eth_cum": 1.192995,
-   "fee_eqty_cum": 969187.59,
+   "fee_eqty_cum": 969187.35,
    "eth": 4.616359,
    "eqty": 6387214.07,
    "in_range": true
@@ -4191,7 +4191,7 @@
    "hodl_value": 23999.82,
    "fees_cum": 4563.37,
    "fee_eth_cum": 1.193157,
-   "fee_eqty_cum": 969187.59,
+   "fee_eqty_cum": 969187.35,
    "eth": 4.614942,
    "eqty": 6389174.6,
    "in_range": true
@@ -4202,7 +4202,7 @@
    "hodl_value": 23950.31,
    "fees_cum": 4556.9,
    "fee_eth_cum": 1.193159,
-   "fee_eqty_cum": 969187.59,
+   "fee_eqty_cum": 969187.35,
    "eth": 4.64232,
    "eqty": 6351495.65,
    "in_range": true
@@ -4213,7 +4213,7 @@
    "hodl_value": 23396.25,
    "fees_cum": 4449.97,
    "fee_eth_cum": 1.193501,
-   "fee_eqty_cum": 969564.47,
+   "fee_eqty_cum": 969564.23,
    "eth": 4.614215,
    "eqty": 6390182.13,
    "in_range": true
@@ -4223,8 +4223,8 @@
    "pos_value": 21776.96,
    "hodl_value": 23422.61,
    "fees_cum": 4459.73,
-   "fee_eth_cum": 1.193593,
-   "fee_eqty_cum": 969795.18,
+   "fee_eth_cum": 1.193592,
+   "fee_eqty_cum": 969794.94,
    "eth": 4.653494,
    "eqty": 6336243.77,
    "in_range": true
@@ -4235,7 +4235,7 @@
    "hodl_value": 22902.25,
    "fees_cum": 4353.38,
    "fee_eth_cum": 1.193987,
-   "fee_eqty_cum": 970674.28,
+   "fee_eqty_cum": 970674.03,
    "eth": 4.56014,
    "eqty": 6465957.28,
    "in_range": true
@@ -4246,7 +4246,7 @@
    "hodl_value": 23017.08,
    "fees_cum": 4376.97,
    "fee_eth_cum": 1.194175,
-   "fee_eqty_cum": 971081.09,
+   "fee_eqty_cum": 971080.84,
    "eth": 4.566451,
    "eqty": 6457022.16,
    "in_range": true
@@ -4257,7 +4257,7 @@
    "hodl_value": 23250.39,
    "fees_cum": 4424.92,
    "fee_eth_cum": 1.195117,
-   "fee_eqty_cum": 972075.54,
+   "fee_eqty_cum": 972075.29,
    "eth": 4.56375,
    "eqty": 6460843.21,
    "in_range": true
@@ -4268,7 +4268,7 @@
    "hodl_value": 23038.79,
    "fees_cum": 4394.77,
    "fee_eth_cum": 1.195963,
-   "fee_eqty_cum": 973099.08,
+   "fee_eqty_cum": 973098.83,
    "eth": 4.625509,
    "eqty": 6374579.11,
    "in_range": true
@@ -4278,8 +4278,8 @@
    "pos_value": 20498.02,
    "hodl_value": 22135.05,
    "fees_cum": 4221.91,
-   "fee_eth_cum": 1.19623,
-   "fee_eqty_cum": 973835.83,
+   "fee_eth_cum": 1.196229,
+   "fee_eqty_cum": 973835.58,
    "eth": 4.603256,
    "eqty": 6405394.49,
    "in_range": true
@@ -4290,7 +4290,7 @@
    "hodl_value": 22080.23,
    "fees_cum": 4209.67,
    "fee_eth_cum": 1.197666,
-   "fee_eqty_cum": 975954.26,
+   "fee_eqty_cum": 975954.01,
    "eth": 4.520779,
    "eqty": 6522255.24,
    "in_range": true
@@ -4300,8 +4300,8 @@
    "pos_value": 20248.99,
    "hodl_value": 22112.09,
    "fees_cum": 4211.59,
-   "fee_eth_cum": 1.197727,
-   "fee_eqty_cum": 976450.37,
+   "fee_eth_cum": 1.197726,
+   "fee_eqty_cum": 976450.12,
    "eth": 4.471181,
    "eqty": 6594605.34,
    "in_range": true
@@ -4312,7 +4312,7 @@
    "hodl_value": 21834.76,
    "fees_cum": 4149.66,
    "fee_eth_cum": 1.198553,
-   "fee_eqty_cum": 978019.17,
+   "fee_eqty_cum": 978018.92,
    "eth": 4.340087,
    "eqty": 6793797.03,
    "in_range": true
@@ -4323,7 +4323,7 @@
    "hodl_value": 21738.96,
    "fees_cum": 4133.71,
    "fee_eth_cum": 1.199639,
-   "fee_eqty_cum": 979490.27,
+   "fee_eqty_cum": 979490.02,
    "eth": 4.317205,
    "eqty": 6829806.7,
    "in_range": true
@@ -4333,8 +4333,8 @@
    "pos_value": 20243.07,
    "hodl_value": 22448.62,
    "fees_cum": 4272.34,
-   "fee_eth_cum": 1.200489,
-   "fee_eqty_cum": 981341.07,
+   "fee_eth_cum": 1.200488,
+   "fee_eqty_cum": 981340.82,
    "eth": 4.307238,
    "eqty": 6845609.82,
    "in_range": true
@@ -4345,7 +4345,7 @@
    "hodl_value": 22330.83,
    "fees_cum": 4259.29,
    "fee_eth_cum": 1.201162,
-   "fee_eqty_cum": 981670.02,
+   "fee_eqty_cum": 981669.77,
    "eth": 4.376696,
    "eqty": 6736970.96,
    "in_range": true
@@ -4356,7 +4356,7 @@
    "hodl_value": 21539.83,
    "fees_cum": 4111.2,
    "fee_eth_cum": 1.201374,
-   "fee_eqty_cum": 982421.02,
+   "fee_eqty_cum": 982420.76,
    "eth": 4.388651,
    "eqty": 6718618.76,
    "in_range": true
@@ -4367,7 +4367,7 @@
    "hodl_value": 21609.48,
    "fees_cum": 4124.17,
    "fee_eth_cum": 1.201374,
-   "fee_eqty_cum": 982437.47,
+   "fee_eqty_cum": 982437.22,
    "eth": 4.385287,
    "eqty": 6723773.14,
    "in_range": true
@@ -4378,7 +4378,7 @@
    "hodl_value": 21097.1,
    "fees_cum": 4026.43,
    "fee_eth_cum": 1.201433,
-   "fee_eqty_cum": 982519.08,
+   "fee_eqty_cum": 982518.82,
    "eth": 4.38324,
    "eqty": 6726912.91,
    "in_range": true
@@ -4388,8 +4388,8 @@
    "pos_value": 18455.86,
    "hodl_value": 20383.63,
    "fees_cum": 3888.94,
-   "fee_eth_cum": 1.201781,
-   "fee_eqty_cum": 983446.62,
+   "fee_eth_cum": 1.20178,
+   "fee_eqty_cum": 983446.37,
    "eth": 4.348777,
    "eqty": 6780222.13,
    "in_range": true
@@ -4400,7 +4400,7 @@
    "hodl_value": 19594.22,
    "fees_cum": 3730.71,
    "fee_eth_cum": 1.202017,
-   "fee_eqty_cum": 984524.3,
+   "fee_eqty_cum": 984524.05,
    "eth": 4.247002,
    "eqty": 6942703.71,
    "in_range": true
@@ -4411,7 +4411,7 @@
    "hodl_value": 19231.03,
    "fees_cum": 3650.77,
    "fee_eth_cum": 1.202224,
-   "fee_eqty_cum": 985142.36,
+   "fee_eqty_cum": 985142.1,
    "eth": 4.117106,
    "eqty": 7161748.08,
    "in_range": true
@@ -4422,7 +4422,7 @@
    "hodl_value": 18743.53,
    "fees_cum": 3556.09,
    "fee_eth_cum": 1.202386,
-   "fee_eqty_cum": 985657.82,
+   "fee_eqty_cum": 985657.57,
    "eth": 4.08321,
    "eqty": 7221199.75,
    "in_range": true
@@ -4433,7 +4433,7 @@
    "hodl_value": 18148.28,
    "fees_cum": 3447.54,
    "fee_eth_cum": 1.202747,
-   "fee_eqty_cum": 986042.57,
+   "fee_eqty_cum": 986042.32,
    "eth": 4.120445,
    "eqty": 7155943.91,
    "in_range": true
@@ -4443,8 +4443,8 @@
    "pos_value": 15230.43,
    "hodl_value": 17159.89,
    "fees_cum": 3264.31,
-   "fee_eth_cum": 1.203279,
-   "fee_eqty_cum": 986664.62,
+   "fee_eth_cum": 1.203278,
+   "fee_eqty_cum": 986664.37,
    "eth": 4.155439,
    "eqty": 7095681.38,
    "in_range": true
@@ -4455,7 +4455,7 @@
    "hodl_value": 16770.68,
    "fees_cum": 3188.62,
    "fee_eth_cum": 1.20333,
-   "fee_eqty_cum": 987082.0,
+   "fee_eqty_cum": 987081.75,
    "eth": 4.128491,
    "eqty": 7141998.12,
    "in_range": true
@@ -4466,7 +4466,7 @@
    "hodl_value": 16924.0,
    "fees_cum": 3216.84,
    "fee_eth_cum": 1.203353,
-   "fee_eqty_cum": 987153.38,
+   "fee_eqty_cum": 987153.13,
    "eth": 4.115728,
    "eqty": 7164145.56,
    "in_range": true
@@ -4477,7 +4477,7 @@
    "hodl_value": 16895.47,
    "fees_cum": 3214.74,
    "fee_eth_cum": 1.203566,
-   "fee_eqty_cum": 987231.84,
+   "fee_eqty_cum": 987231.59,
    "eth": 4.150617,
    "eqty": 7103926.08,
    "in_range": true
@@ -4488,7 +4488,7 @@
    "hodl_value": 16702.47,
    "fees_cum": 3178.92,
    "fee_eth_cum": 1.203636,
-   "fee_eqty_cum": 987321.84,
+   "fee_eqty_cum": 987321.59,
    "eth": 4.159129,
    "eqty": 7089387.02,
    "in_range": true
@@ -4499,7 +4499,7 @@
    "hodl_value": 16838.29,
    "fees_cum": 3210.52,
    "fee_eth_cum": 1.203923,
-   "fee_eqty_cum": 987410.15,
+   "fee_eqty_cum": 987409.9,
    "eth": 4.22243,
    "eqty": 6983104.64,
    "in_range": true
@@ -4509,8 +4509,8 @@
    "pos_value": 14107.35,
    "hodl_value": 15828.7,
    "fees_cum": 3018.87,
-   "fee_eth_cum": 1.204729,
-   "fee_eqty_cum": 989096.07,
+   "fee_eth_cum": 1.204728,
+   "fee_eqty_cum": 989095.82,
    "eth": 4.193698,
    "eqty": 7030948.58,
    "in_range": true
@@ -4521,7 +4521,7 @@
    "hodl_value": 15387.86,
    "fees_cum": 2938.06,
    "fee_eth_cum": 1.205068,
-   "fee_eqty_cum": 989710.08,
+   "fee_eqty_cum": 989709.83,
    "eth": 4.221953,
    "eqty": 6983894.48,
    "in_range": true
@@ -4532,7 +4532,7 @@
    "hodl_value": 15626.05,
    "fees_cum": 2970.75,
    "fee_eth_cum": 1.205202,
-   "fee_eqty_cum": 990944.65,
+   "fee_eqty_cum": 990944.4,
    "eth": 4.035326,
    "eqty": 7306887.98,
    "in_range": true
@@ -4543,7 +4543,7 @@
    "hodl_value": 16172.34,
    "fees_cum": 3079.73,
    "fee_eth_cum": 1.205917,
-   "fee_eqty_cum": 991674.03,
+   "fee_eqty_cum": 991673.78,
    "eth": 4.075226,
    "eqty": 7235346.82,
    "in_range": true
@@ -4554,7 +4554,7 @@
    "hodl_value": 15503.1,
    "fees_cum": 2949.63,
    "fee_eth_cum": 1.206509,
-   "fee_eqty_cum": 993235.4,
+   "fee_eqty_cum": 993235.15,
    "eth": 4.00824,
    "eqty": 7356263.97,
    "in_range": true
@@ -4564,8 +4564,8 @@
    "pos_value": 13480.91,
    "hodl_value": 15329.26,
    "fees_cum": 2922.95,
-   "fee_eth_cum": 1.20695,
-   "fee_eqty_cum": 994000.85,
+   "fee_eth_cum": 1.206949,
+   "fee_eqty_cum": 994000.6,
    "eth": 4.073817,
    "eqty": 7237849.0,
    "in_range": true
@@ -4576,7 +4576,7 @@
    "hodl_value": 15916.51,
    "fees_cum": 3045.95,
    "fee_eth_cum": 1.208331,
-   "fee_eqty_cum": 994948.37,
+   "fee_eqty_cum": 994948.11,
    "eth": 4.172371,
    "eqty": 7066886.81,
    "in_range": true
@@ -4587,7 +4587,7 @@
    "hodl_value": 16430.13,
    "fees_cum": 3167.87,
    "fee_eth_cum": 1.209811,
-   "fee_eqty_cum": 996498.22,
+   "fee_eqty_cum": 996497.96,
    "eth": 4.412719,
    "eqty": 6681974.14,
    "in_range": true
@@ -4597,8 +4597,8 @@
    "pos_value": 14789.71,
    "hodl_value": 16140.47,
    "fees_cum": 3121.01,
-   "fee_eth_cum": 1.211152,
-   "fee_eqty_cum": 997920.61,
+   "fee_eth_cum": 1.211151,
+   "fee_eqty_cum": 997920.36,
    "eth": 4.478203,
    "eqty": 6584264.53,
    "in_range": true
@@ -4609,7 +4609,7 @@
    "hodl_value": 16338.57,
    "fees_cum": 3181.83,
    "fee_eth_cum": 1.215215,
-   "fee_eqty_cum": 1002870.88,
+   "fee_eqty_cum": 1002870.62,
    "eth": 4.603286,
    "eqty": 6405353.98,
    "in_range": true
@@ -4620,7 +4620,7 @@
    "hodl_value": 16316.7,
    "fees_cum": 3177.92,
    "fee_eth_cum": 1.216032,
-   "fee_eqty_cum": 1004939.65,
+   "fee_eqty_cum": 1004939.39,
    "eth": 4.560878,
    "eqty": 6464912.34,
    "in_range": true
@@ -4630,8 +4630,8 @@
    "pos_value": 15460.92,
    "hodl_value": 16734.88,
    "fees_cum": 3263.22,
-   "fee_eth_cum": 1.216935,
-   "fee_eqty_cum": 1005936.47,
+   "fee_eth_cum": 1.216934,
+   "fee_eqty_cum": 1005936.21,
    "eth": 4.574506,
    "eqty": 6445651.59,
    "in_range": true
@@ -4642,7 +4642,7 @@
    "hodl_value": 17199.1,
    "fees_cum": 3386.29,
    "fee_eth_cum": 1.21971,
-   "fee_eqty_cum": 1007937.38,
+   "fee_eqty_cum": 1007937.12,
    "eth": 4.872418,
    "eqty": 6051547.86,
    "in_range": true
@@ -4653,7 +4653,7 @@
    "hodl_value": 16652.67,
    "fees_cum": 3303.45,
    "fee_eth_cum": 1.222099,
-   "fee_eqty_cum": 1009877.14,
+   "fee_eqty_cum": 1009876.88,
    "eth": 5.099963,
    "eqty": 5781546.73,
    "in_range": true
@@ -4664,7 +4664,7 @@
    "hodl_value": 16015.69,
    "fees_cum": 3182.39,
    "fee_eth_cum": 1.223192,
-   "fee_eqty_cum": 1011303.2,
+   "fee_eqty_cum": 1011302.94,
    "eth": 5.122894,
    "eqty": 5755666.77,
    "in_range": true
@@ -4675,7 +4675,7 @@
    "hodl_value": 14313.43,
    "fees_cum": 2845.21,
    "fee_eth_cum": 1.22501,
-   "fee_eqty_cum": 1013106.44,
+   "fee_eqty_cum": 1013106.18,
    "eth": 5.072074,
    "eqty": 5813336.48,
    "in_range": true
@@ -4686,7 +4686,7 @@
    "hodl_value": 15189.49,
    "fees_cum": 3034.28,
    "fee_eth_cum": 1.227751,
-   "fee_eqty_cum": 1015659.44,
+   "fee_eqty_cum": 1015659.18,
    "eth": 5.178396,
    "eqty": 5693977.98,
    "in_range": true
@@ -4697,7 +4697,7 @@
    "hodl_value": 16226.84,
    "fees_cum": 3259.22,
    "fee_eth_cum": 1.228804,
-   "fee_eqty_cum": 1016512.38,
+   "fee_eqty_cum": 1016512.11,
    "eth": 5.371523,
    "eqty": 5489257.17,
    "in_range": true
@@ -4708,7 +4708,7 @@
    "hodl_value": 15917.37,
    "fees_cum": 3199.23,
    "fee_eth_cum": 1.229115,
-   "fee_eqty_cum": 1016988.18,
+   "fee_eqty_cum": 1016987.92,
    "eth": 5.38548,
    "eqty": 5475032.03,
    "in_range": true
@@ -4719,7 +4719,7 @@
    "hodl_value": 16226.64,
    "fees_cum": 3261.27,
    "fee_eth_cum": 1.229906,
-   "fee_eqty_cum": 1018157.99,
+   "fee_eqty_cum": 1018157.73,
    "eth": 5.346995,
    "eqty": 5514438.0,
    "in_range": true
@@ -4730,7 +4730,7 @@
    "hodl_value": 16142.87,
    "fees_cum": 3242.22,
    "fee_eth_cum": 1.230282,
-   "fee_eqty_cum": 1018199.99,
+   "fee_eqty_cum": 1018199.73,
    "eth": 5.310304,
    "eqty": 5552539.29,
    "in_range": true
@@ -4740,8 +4740,8 @@
    "pos_value": 15549.78,
    "hodl_value": 16014.03,
    "fees_cum": 3222.39,
-   "fee_eth_cum": 1.230429,
-   "fee_eqty_cum": 1018199.99,
+   "fee_eth_cum": 1.230428,
+   "fee_eqty_cum": 1018199.73,
    "eth": 5.386996,
    "eqty": 5473490.38,
    "in_range": true
@@ -4752,7 +4752,7 @@
    "hodl_value": 16340.38,
    "fees_cum": 3305.38,
    "fee_eth_cum": 1.234737,
-   "fee_eqty_cum": 1022838.15,
+   "fee_eqty_cum": 1022837.89,
    "eth": 5.441632,
    "eqty": 5418534.91,
    "in_range": true
@@ -4763,7 +4763,7 @@
    "hodl_value": 16109.01,
    "fees_cum": 3246.89,
    "fee_eth_cum": 1.235389,
-   "fee_eqty_cum": 1023614.03,
+   "fee_eqty_cum": 1023613.77,
    "eth": 5.263665,
    "eqty": 5601738.57,
    "in_range": true
@@ -4774,7 +4774,7 @@
    "hodl_value": 15904.82,
    "fees_cum": 3212.39,
    "fee_eth_cum": 1.236062,
-   "fee_eqty_cum": 1024008.92,
+   "fee_eqty_cum": 1024008.66,
    "eth": 5.330591,
    "eqty": 5531407.8,
    "in_range": true
@@ -4785,7 +4785,7 @@
    "hodl_value": 15071.67,
    "fees_cum": 3041.56,
    "fee_eth_cum": 1.237363,
-   "fee_eqty_cum": 1025489.72,
+   "fee_eqty_cum": 1025489.46,
    "eth": 5.244362,
    "eqty": 5622356.38,
    "in_range": true
@@ -4795,8 +4795,8 @@
    "pos_value": 14378.61,
    "hodl_value": 14879.78,
    "fees_cum": 3007.77,
-   "fee_eth_cum": 1.238148,
-   "fee_eqty_cum": 1026567.96,
+   "fee_eth_cum": 1.238147,
+   "fee_eqty_cum": 1026567.7,
    "eth": 5.278802,
    "eqty": 5585675.27,
    "in_range": true
@@ -4807,7 +4807,7 @@
    "hodl_value": 15534.55,
    "fees_cum": 3136.11,
    "fee_eth_cum": 1.239117,
-   "fee_eqty_cum": 1027613.49,
+   "fee_eqty_cum": 1027613.23,
    "eth": 5.189148,
    "eqty": 5682180.59,
    "in_range": true
@@ -4818,7 +4818,7 @@
    "hodl_value": 15912.67,
    "fees_cum": 3216.16,
    "fee_eth_cum": 1.23946,
-   "fee_eqty_cum": 1028123.44,
+   "fee_eqty_cum": 1028123.17,
    "eth": 5.221526,
    "eqty": 5646945.34,
    "in_range": true
@@ -4829,20 +4829,31 @@
    "hodl_value": 16986.59,
    "fees_cum": 3438.33,
    "fee_eth_cum": 1.239993,
-   "fee_eqty_cum": 1028619.83,
+   "fee_eqty_cum": 1028619.57,
    "eth": 5.264323,
    "eqty": 5601038.02,
    "in_range": true
   },
   {
    "date": "2026-12-20",
-   "pos_value": 16237.62,
-   "hodl_value": 16836.43,
-   "fees_cum": 3405.51,
-   "fee_eth_cum": 1.239993,
-   "fee_eqty_cum": 1028619.83,
-   "eth": 5.238042,
-   "eqty": 5629140.01,
+   "pos_value": 16068.06,
+   "hodl_value": 16692.7,
+   "fees_cum": 3375.22,
+   "fee_eth_cum": 1.240511,
+   "fee_eqty_cum": 1029253.52,
+   "eth": 5.199279,
+   "eqty": 5671108.22,
+   "in_range": true
+  },
+  {
+   "date": "2026-12-21",
+   "pos_value": 15839.85,
+   "hodl_value": 16415.27,
+   "fees_cum": 3323.54,
+   "fee_eth_cum": 1.240778,
+   "fee_eqty_cum": 1029433.52,
+   "eth": 5.248983,
+   "eqty": 5617407.27,
    "in_range": true
   }
  ]
