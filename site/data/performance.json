@@ -1,42 +1,36 @@
 {
- "updated_at": "2026-12-27T11:24:21+00:00",
+ "updated_at": "2026-12-28T13:38:01+00:00",
  "price": {
-  "eqty_usd": 0.001369064,
-  "eqty_eth": 8.593493205706353e-07,
-  "eth_usd": 1593.14,
+  "eqty_usd": 0.0012230837,
+  "eqty_eth": 7.90471863009124e-07,
+  "eth_usd": 1547.28,
   "source": "live pool price (Uniswap StateView) \u00d7 latest ETH/USD swap",
-  "eth_usd_time": "2026-12-27 11:24:31.000"
+  "eth_usd_time": "2026-12-28 13:38:15.000"
  },
  "changes": [
   {
    "days": 1,
-   "ref_date": "2026-12-26",
-   "ref_usd": 0.0013557233,
-   "usd_pct": 0.984,
-   "eth_pct": 0.0
+   "ref_date": "2026-12-27",
+   "ref_usd": 0.0013616841,
+   "usd_pct": -10.179,
+   "eth_pct": -8.429
   },
   {
    "days": 7,
-   "ref_date": "2026-12-20",
-   "ref_usd": 0.0014217657,
-   "usd_pct": -3.707,
-   "eth_pct": -6.897
+   "ref_date": "2026-12-21",
+   "ref_usd": 0.0012494533,
+   "usd_pct": -2.11,
+   "eth_pct": -5.969
   },
   {
    "days": 30,
-   "ref_date": "2026-11-27",
-   "ref_usd": 0.0011030264,
-   "usd_pct": 24.119,
-   "eth_pct": 29.428
+   "ref_date": "2026-11-28",
+   "ref_usd": 0.0011549577,
+   "usd_pct": 5.899,
+   "eth_pct": 12.63
   }
  ],
  "closes": [
-  {
-   "date": "2026-11-27",
-   "eqty_usd": 0.0011030264,
-   "eqty_eth": 6.63961536079486e-07,
-   "eth_usd": 1661.28
-  },
   {
    "date": "2026-11-28",
    "eqty_usd": 0.0011549577,
@@ -213,13 +207,19 @@
   },
   {
    "date": "2026-12-27",
-   "eqty_usd": 0.001369064,
-   "eqty_eth": 8.593493205706353e-07,
-   "eth_usd": 1593.14
+   "eqty_usd": 0.0013616841,
+   "eqty_eth": 8.632338503465731e-07,
+   "eth_usd": 1577.42
+  },
+  {
+   "date": "2026-12-28",
+   "eqty_usd": 0.0012230837,
+   "eqty_eth": 7.90471863009124e-07,
+   "eth_usd": 1547.28
   }
  ],
  "impact": {
-  "quoted_at": "2026-12-27T11:24:36+00:00",
+  "quoted_at": "2026-12-28T13:38:16+00:00",
   "quoter": "0xe1a6c5803e3c44368b171bd680c7d32dfc92ca47",
   "lp_fee_pct": 0.3,
   "protocol_fee_pct": {
@@ -233,46 +233,46 @@
   "dao_only_liquidity": true,
   "quote_vs_math_max_diff_pct": 0.0,
   "moves_published": true,
-  "buy_2pct_usd": 80.08,
-  "sell_2pct_usd": 81.7,
-  "pool_eth": 5.0337,
-  "pool_eqty": 5857612.74,
+  "buy_2pct_usd": 74.59,
+  "sell_2pct_usd": 76.11,
+  "pool_eth": 4.8278,
+  "pool_eqty": 6107483.71,
   "rows": [
    {
     "usd": 100,
-    "buy_receive_eqty": 71893.67,
-    "buy_cost_pct": 1.598,
-    "sell_receive_usd": 98.43,
-    "sell_cost_pct": 1.573,
-    "buy_move_pct": 2.501,
-    "sell_move_pct": -2.44
+    "buy_receive_eqty": 80401.9,
+    "buy_cost_pct": 1.69,
+    "sell_receive_usd": 98.34,
+    "sell_cost_pct": 1.662,
+    "buy_move_pct": 2.686,
+    "sell_move_pct": -2.616
    },
    {
     "usd": 500,
-    "buy_receive_eqty": 342646.42,
-    "buy_cost_pct": 6.586,
-    "sell_receive_usd": 469.1,
-    "sell_cost_pct": 6.179,
-    "buy_move_pct": 12.812,
-    "sell_move_pct": -11.357
+    "buy_receive_eqty": 381899.46,
+    "buy_cost_pct": 7.045,
+    "sell_receive_usd": 467.1,
+    "sell_cost_pct": 6.581,
+    "buy_move_pct": 13.785,
+    "sell_move_pct": -12.115
    },
    {
     "usd": 1000,
-    "buy_receive_eqty": 647421.34,
-    "buy_cost_pct": 12.821,
-    "sell_receive_usd": 886.36,
-    "sell_cost_pct": 11.364,
-    "buy_move_pct": 26.396,
-    "sell_move_pct": -20.884
+    "buy_receive_eqty": 718849.45,
+    "buy_cost_pct": 13.738,
+    "sell_receive_usd": 879.21,
+    "sell_cost_pct": 12.079,
+    "buy_move_pct": 28.46,
+    "sell_move_pct": -22.155
    },
    {
     "usd": 5000,
-    "buy_receive_eqty": 2244707.97,
-    "buy_cost_pct": 62.7,
-    "sell_receive_usd": 3073.15,
-    "sell_cost_pct": 38.537,
-    "buy_move_pct": 162.862,
-    "sell_move_pct": -61.957
+    "buy_receive_eqty": 2443737.73,
+    "buy_cost_pct": 67.286,
+    "sell_receive_usd": 2988.9,
+    "sell_cost_pct": 40.222,
+    "buy_move_pct": 177.891,
+    "sell_move_pct": -64.015
    }
   ]
  }

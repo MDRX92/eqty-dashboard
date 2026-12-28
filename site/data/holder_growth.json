@@ -1,11 +1,17 @@
 {
- "updated_at": "2026-12-27T11:24:21+00:00",
+ "updated_at": "2026-12-28T13:38:01+00:00",
  "rows": [
   {
-   "date": "2026-12-27",
-   "exited_holders": 1,
+   "date": "2026-12-28",
+   "exited_holders": 3,
    "new_holders": 0,
    "total_holders": 1419
+  },
+  {
+   "date": "2026-12-27",
+   "exited_holders": 2,
+   "new_holders": 4,
+   "total_holders": 1422
   },
   {
    "date": "2026-12-26",
