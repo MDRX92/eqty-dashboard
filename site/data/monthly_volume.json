@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:38:01+00:00",
+ "updated_at": "2026-12-29T12:59:04+00:00",
  "rows": [
   {
    "month": "2025-12-01",
@@ -63,8 +63,8 @@
   },
   {
    "month": "2026-12-01",
-   "monthly_transfers": 1501,
-   "monthly_volume_tokens": 127036373.61
+   "monthly_transfers": 1558,
+   "monthly_volume_tokens": 128543184.2
   }
  ]
 }
