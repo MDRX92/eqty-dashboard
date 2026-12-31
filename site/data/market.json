@@ -1,58 +1,58 @@
 {
- "updated_at": "2026-12-30T12:11:25+00:00",
+ "updated_at": "2026-12-31T12:40:15+00:00",
  "kpis": {
-  "price_usd": 0.00130029309926548,
-  "price_eur": 0.00122546,
+  "price_usd": 0.00136290973343761,
+  "price_eur": 0.0012873,
   "price_source": "GeckoTerminal",
-  "change_24h_pct": 2.544,
-  "liquidity_usd": 15400.35,
-  "fdv_usd": 378681.0,
-  "volume_30d_usd": 31504.74,
-  "buy_30d_usd": 16143.34,
-  "sell_30d_usd": 15361.39,
-  "trades_30d": 831,
-  "traders_30d": 64,
-  "trades_all": 74027,
-  "volume_all_usd": 1984150.3,
+  "change_24h_pct": 4.473,
+  "liquidity_usd": 16254.71,
+  "fdv_usd": 396917.0,
+  "volume_30d_usd": 30851.57,
+  "buy_30d_usd": 15790.49,
+  "sell_30d_usd": 15061.08,
+  "trades_30d": 818,
+  "traders_30d": 63,
+  "trades_all": 74038,
+  "volume_all_usd": 1984403.24,
   "liquidity_source": "on-chain (Uniswap v4 position)"
  },
  "leaderboard": {
   "30d": {
-   "traders": 64,
-   "top5_share_pct": 59.9,
+   "traders": 63,
+   "top5_share_pct": 59.7,
    "rows": [
     {
      "trader": "0x2b253a24600ccd524a7264c2360cae49679a9495",
      "label": "Automated trader",
-     "trades": 375,
-     "volume_usd": 10731.24,
-     "buy_usd": 4101.83,
-     "sell_usd": 6629.4,
-     "net_usd": -2527.57,
-     "net_eqty": -1999301.0,
-     "share_pct": 34.06
+     "trades": 371,
+     "volume_usd": 10599.23,
+     "buy_usd": 4129.28,
+     "sell_usd": 6469.95,
+     "net_usd": -2340.66,
+     "net_eqty": -1844857.0,
+     "share_pct": 34.36
     },
     {
      "trader": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
      "label": "",
-     "trades": 56,
-     "volume_usd": 2785.19,
-     "buy_usd": 2453.6,
+     "trades": 50,
+     "volume_usd": 2538.03,
+     "buy_usd": 2206.45,
      "sell_usd": 331.59,
-     "net_usd": 2122.02,
-     "net_eqty": 1651006.22,
-     "share_pct": 8.84
+     "net_usd": 1874.86,
+     "net_eqty": 1437296.97,
+     "share_pct": 8.23
     },
     {
      "trader": "0x0216de0aff9ed847375a76cfcde5a83bd8ea99c2",
      "label": "",
-     "trades": 33,
-     "volume_usd": 2118.45,
+     "trades": 32,
+     "volume_usd": 2040.49,
      "buy_usd": 542.65,
-     "sell_usd": 1575.8,
-     "net_usd": -1033.14,
-     "net_eqty": -730001.52,
-     "share_pct": 6.72
+     "sell_usd": 1497.84,
+     "net_usd": -955.19,
+     "net_eqty": -665631.14,
+     "share_pct": 6.61
     },
     {
      "trader": "0x1bcab26a921918e8c44a805ff95017ba69e1be18",
@@ -63,18 +63,18 @@
      "sell_usd": 1018.59,
      "net_usd": -358.29,
      "net_eqty": -292764.06,
-     "share_pct": 5.33
+     "share_pct": 5.44
     },
     {
      "trader": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
      "label": "",
-     "trades": 116,
-     "volume_usd": 1553.0,
-     "buy_usd": 812.05,
-     "sell_usd": 740.95,
-     "net_usd": 71.1,
-     "net_eqty": 50317.23,
-     "share_pct": 4.93
+     "trades": 117,
+     "volume_usd": 1563.43,
+     "buy_usd": 822.27,
+     "sell_usd": 741.16,
+     "net_usd": 81.11,
+     "net_eqty": 58102.08,
+     "share_pct": 5.07
     },
     {
      "trader": "0xe453c1d709614afc630e6ab93dbcde49c6f2b9b0",
@@ -85,7 +85,7 @@
      "sell_usd": 0.0,
      "net_usd": 1385.16,
      "net_eqty": 1096306.61,
-     "share_pct": 4.4
+     "share_pct": 4.49
     },
     {
      "trader": "0xf8d7467c822e53209bdba7fe6a35adbe54129f7e",
@@ -96,7 +96,7 @@
      "sell_usd": 278.36,
      "net_usd": 671.31,
      "net_eqty": 520962.08,
-     "share_pct": 3.9
+     "share_pct": 3.98
     },
     {
      "trader": "0xa95157266e0f53d2762fd8a885d4cdb2409eb29e",
@@ -107,18 +107,7 @@
      "sell_usd": 1008.52,
      "net_usd": -1008.52,
      "net_eqty": -843282.14,
-     "share_pct": 3.2
-    },
-    {
-     "trader": "0x2f6c24fcace697f8f52d14c94a57e9eb1e2666a1",
-     "label": "",
-     "trades": 58,
-     "volume_usd": 943.63,
-     "buy_usd": 528.09,
-     "sell_usd": 415.54,
-     "net_usd": 112.56,
-     "net_eqty": 72273.88,
-     "share_pct": 3.0
+     "share_pct": 3.27
     },
     {
      "trader": "0xbdbebd58cc8153ce74530bb342427579315915b2",
@@ -129,7 +118,18 @@
      "sell_usd": 663.52,
      "net_usd": -401.31,
      "net_eqty": -255919.56,
-     "share_pct": 2.94
+     "share_pct": 3.0
+    },
+    {
+     "trader": "0x2f6c24fcace697f8f52d14c94a57e9eb1e2666a1",
+     "label": "",
+     "trades": 54,
+     "volume_usd": 843.4,
+     "buy_usd": 518.02,
+     "sell_usd": 325.38,
+     "net_usd": 192.64,
+     "net_eqty": 139893.89,
+     "share_pct": 2.73
     },
     {
      "trader": "0x4b5c33c3c7a31bd108f5a99b64683b0056a62226",
@@ -140,7 +140,7 @@
      "sell_usd": 280.35,
      "net_usd": 253.32,
      "net_eqty": 194283.64,
-     "share_pct": 2.58
+     "share_pct": 2.64
     },
     {
      "trader": "0xef8bd0c5fa34b610b6f9f4c14c980aefdf5deb25",
@@ -151,7 +151,7 @@
      "sell_usd": 0.0,
      "net_usd": 631.89,
      "net_eqty": 507793.5,
-     "share_pct": 2.01
+     "share_pct": 2.05
     },
     {
      "trader": "0x8d47ba07ff9ccccf58c7e8810ee42c0dc8b8b123",
@@ -162,29 +162,18 @@
      "sell_usd": 263.34,
      "net_usd": -0.48,
      "net_eqty": -3196.63,
-     "share_pct": 1.67
+     "share_pct": 1.71
     },
     {
      "trader": "0xbbc2e8d0d555861d15e035253f98c8c89f7af87b",
      "label": "",
-     "trades": 13,
-     "volume_usd": 428.68,
-     "buy_usd": 200.92,
-     "sell_usd": 227.76,
-     "net_usd": -26.83,
-     "net_eqty": -35343.74,
-     "share_pct": 1.36
-    },
-    {
-     "trader": "0x329ca263df30c3e506c39081403ec95d5942ece8",
-     "label": "",
-     "trades": 3,
-     "volume_usd": 378.08,
-     "buy_usd": 210.06,
-     "sell_usd": 168.03,
-     "net_usd": 42.03,
-     "net_eqty": 37889.29,
-     "share_pct": 1.2
+     "trades": 15,
+     "volume_usd": 479.27,
+     "buy_usd": 226.23,
+     "sell_usd": 253.04,
+     "net_usd": -26.81,
+     "net_eqty": -34828.63,
+     "share_pct": 1.55
     },
     {
      "trader": "0x049b9ca3397fdea38fddb5dae931196c62c08d3c",
@@ -195,7 +184,7 @@
      "sell_usd": 0.0,
      "net_usd": 360.18,
      "net_eqty": 301926.42,
-     "share_pct": 1.14
+     "share_pct": 1.17
     },
     {
      "trader": "0xb42f812a44c22cc6b861478900401ee759ebead6",
@@ -206,7 +195,7 @@
      "sell_usd": 316.15,
      "net_usd": -316.15,
      "net_eqty": -240044.01,
-     "share_pct": 1.0
+     "share_pct": 1.02
     },
     {
      "trader": "0x04d9634df20aa66b23f114d37c45fa6c6ab76d56",
@@ -217,7 +206,7 @@
      "sell_usd": 0.0,
      "net_usd": 298.93,
      "net_eqty": 199718.62,
-     "share_pct": 0.95
+     "share_pct": 0.97
     },
     {
      "trader": "0x6c1fdfd566a0aa53e08ff5de0d064d301711dd78",
@@ -228,7 +217,7 @@
      "sell_usd": 275.96,
      "net_usd": -275.96,
      "net_eqty": -200000.0,
-     "share_pct": 0.88
+     "share_pct": 0.89
     },
     {
      "trader": "0x768fb85fe1c89502e49440c54ade996930c49604",
@@ -239,7 +228,18 @@
      "sell_usd": 0.0,
      "net_usd": 247.56,
      "net_eqty": 195963.36,
-     "share_pct": 0.79
+     "share_pct": 0.8
+    },
+    {
+     "trader": "0x329ca263df30c3e506c39081403ec95d5942ece8",
+     "label": "",
+     "trades": 2,
+     "volume_usd": 217.79,
+     "buy_usd": 49.76,
+     "sell_usd": 168.03,
+     "net_usd": -118.26,
+     "net_eqty": -93695.8,
+     "share_pct": 0.71
     },
     {
      "trader": "0x344daadde53a81f95bcc46a99d39107a509251a1",
@@ -250,7 +250,7 @@
      "sell_usd": 0.0,
      "net_usd": 216.93,
      "net_eqty": 142404.86,
-     "share_pct": 0.69
+     "share_pct": 0.7
     },
     {
      "trader": "0x728f51950ff096dc03a48f5e83f45ac8bb75f500",
@@ -261,7 +261,7 @@
      "sell_usd": 0.0,
      "net_usd": 216.93,
      "net_eqty": 135794.79,
-     "share_pct": 0.69
+     "share_pct": 0.7
     },
     {
      "trader": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
@@ -272,7 +272,7 @@
      "sell_usd": 0.0,
      "net_usd": 184.18,
      "net_eqty": 124344.86,
-     "share_pct": 0.58
+     "share_pct": 0.6
     },
     {
      "trader": "0x555ce236c0220695b68341bc48c68d52210cc35b",
@@ -283,7 +283,7 @@
      "sell_usd": 0.0,
      "net_usd": 184.06,
      "net_eqty": 129730.73,
-     "share_pct": 0.58
+     "share_pct": 0.6
     },
     {
      "trader": "0x6dd340305a78e5f76681b581c60f83e58b07d930",
@@ -294,35 +294,35 @@
      "sell_usd": 156.12,
      "net_usd": -156.12,
      "net_eqty": -119265.14,
-     "share_pct": 0.5
+     "share_pct": 0.51
     }
    ]
   },
   "90d": {
    "traders": 160,
-   "top5_share_pct": 54.5,
+   "top5_share_pct": 54.4,
    "rows": [
     {
      "trader": "0x2b253a24600ccd524a7264c2360cae49679a9495",
      "label": "Automated trader",
      "trades": 714,
-     "volume_usd": 22562.58,
-     "buy_usd": 8588.35,
-     "sell_usd": 13974.22,
-     "net_usd": -5385.87,
-     "net_eqty": -4043455.58,
-     "share_pct": 29.73
+     "volume_usd": 22483.02,
+     "buy_usd": 8582.48,
+     "sell_usd": 13900.55,
+     "net_usd": -5318.07,
+     "net_eqty": -4005466.79,
+     "share_pct": 29.69
     },
     {
      "trader": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
      "label": "",
-     "trades": 142,
-     "volume_usd": 8555.41,
-     "buy_usd": 8223.83,
+     "trades": 139,
+     "volume_usd": 8459.62,
+     "buy_usd": 8128.04,
      "sell_usd": 331.59,
-     "net_usd": 7892.24,
-     "net_eqty": 5545057.86,
-     "share_pct": 11.27
+     "net_usd": 7796.45,
+     "net_eqty": 5509788.23,
+     "share_pct": 11.17
     },
     {
      "trader": "0x0216de0aff9ed847375a76cfcde5a83bd8ea99c2",
@@ -333,7 +333,7 @@
      "sell_usd": 2422.67,
      "net_usd": -861.28,
      "net_eqty": -628758.29,
-     "share_pct": 5.25
+     "share_pct": 5.26
     },
     {
      "trader": "0xf8d7467c822e53209bdba7fe6a35adbe54129f7e",
@@ -344,7 +344,7 @@
      "sell_usd": 1526.06,
      "net_usd": 429.13,
      "net_eqty": 479356.34,
-     "share_pct": 4.59
+     "share_pct": 4.6
     },
     {
      "trader": "0x1bcab26a921918e8c44a805ff95017ba69e1be18",
@@ -366,7 +366,7 @@
      "sell_usd": 1212.84,
      "net_usd": 27.92,
      "net_eqty": 57594.57,
-     "share_pct": 3.23
+     "share_pct": 3.24
     },
     {
      "trader": "0x4b5c33c3c7a31bd108f5a99b64683b0056a62226",
@@ -377,7 +377,7 @@
      "sell_usd": 1213.4,
      "net_usd": -406.08,
      "net_eqty": -359786.1,
-     "share_pct": 2.66
+     "share_pct": 2.67
     },
     {
      "trader": "0xf89c5af7fb1c3b8409aa1cf2e1a1841295f7158a",
@@ -388,7 +388,7 @@
      "sell_usd": 1943.95,
      "net_usd": -1943.95,
      "net_eqty": -1162005.38,
-     "share_pct": 2.56
+     "share_pct": 2.57
     },
     {
      "trader": "0x329ca263df30c3e506c39081403ec95d5942ece8",
@@ -399,7 +399,7 @@
      "sell_usd": 168.92,
      "net_usd": 1530.96,
      "net_eqty": 1308701.9,
-     "share_pct": 2.46
+     "share_pct": 2.47
     },
     {
      "trader": "0xbdbebd58cc8153ce74530bb342427579315915b2",
@@ -410,7 +410,7 @@
      "sell_usd": 1522.08,
      "net_usd": -1259.87,
      "net_eqty": -1005637.86,
-     "share_pct": 2.35
+     "share_pct": 2.36
     },
     {
      "trader": "0x6c1fdfd566a0aa53e08ff5de0d064d301711dd78",
@@ -421,29 +421,29 @@
      "sell_usd": 1754.36,
      "net_usd": -1754.36,
      "net_eqty": -1417411.9,
-     "share_pct": 2.31
+     "share_pct": 2.32
     },
     {
      "trader": "0xb80d90fcf2ed0e4febe02d2a209109bf1f62df95",
      "label": "",
-     "trades": 24,
-     "volume_usd": 1688.05,
+     "trades": 23,
+     "volume_usd": 1605.28,
      "buy_usd": 0.0,
-     "sell_usd": 1688.05,
-     "net_usd": -1688.05,
-     "net_eqty": -965948.51,
-     "share_pct": 2.22
+     "sell_usd": 1605.28,
+     "net_usd": -1605.28,
+     "net_eqty": -922816.64,
+     "share_pct": 2.12
     },
     {
      "trader": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
      "label": "",
-     "trades": 116,
-     "volume_usd": 1553.0,
-     "buy_usd": 812.05,
-     "sell_usd": 740.95,
-     "net_usd": 71.1,
-     "net_eqty": 50317.23,
-     "share_pct": 2.05
+     "trades": 117,
+     "volume_usd": 1563.43,
+     "buy_usd": 822.27,
+     "sell_usd": 741.16,
+     "net_usd": 81.11,
+     "net_eqty": 58102.08,
+     "share_pct": 2.06
     },
     {
      "trader": "0xe453c1d709614afc630e6ab93dbcde49c6f2b9b0",
@@ -509,7 +509,7 @@
      "sell_usd": 0.0,
      "net_usd": 777.67,
      "net_eqty": 469540.21,
-     "share_pct": 1.02
+     "share_pct": 1.03
     },
     {
      "trader": "0x049b9ca3397fdea38fddb5dae931196c62c08d3c",
@@ -520,7 +520,7 @@
      "sell_usd": 0.0,
      "net_usd": 656.36,
      "net_eqty": 601236.84,
-     "share_pct": 0.86
+     "share_pct": 0.87
     },
     {
      "trader": "0x501ef174b66883ba40f92e6fb24bfb49331d4d4c",
@@ -553,7 +553,18 @@
      "sell_usd": 353.02,
      "net_usd": -171.77,
      "net_eqty": -162391.0,
-     "share_pct": 0.7
+     "share_pct": 0.71
+    },
+    {
+     "trader": "0xbbc2e8d0d555861d15e035253f98c8c89f7af87b",
+     "label": "",
+     "trades": 15,
+     "volume_usd": 479.27,
+     "buy_usd": 226.23,
+     "sell_usd": 253.04,
+     "net_usd": -26.81,
+     "net_eqty": -34828.63,
+     "share_pct": 0.63
     },
     {
      "trader": "0xcfdee1e80f67d45761f321f3c9ecb28aae769810",
@@ -564,18 +575,7 @@
      "sell_usd": 19.65,
      "net_usd": 419.37,
      "net_eqty": 215978.8,
-     "share_pct": 0.6
-    },
-    {
-     "trader": "0xd05078f410d92b6b3ef08a789d1b1c624703df7d",
-     "label": "",
-     "trades": 9,
-     "volume_usd": 444.96,
-     "buy_usd": 444.96,
-     "sell_usd": 0.0,
-     "net_usd": 444.96,
-     "net_eqty": 265674.21,
-     "share_pct": 0.59
+     "share_pct": 0.61
     }
    ]
   }
@@ -718,22 +718,15 @@
   },
   {
    "month": "2026-12",
-   "buy_usd": 16143.34,
-   "sell_usd": 15361.39,
-   "buy_eqty": 12140878.51,
-   "sell_eqty": 11614048.46,
-   "trades": 831,
-   "avg_price": 0.00132624
+   "buy_usd": 16298.71,
+   "sell_usd": 15458.96,
+   "buy_eqty": 12255613.31,
+   "sell_eqty": 11686485.26,
+   "trades": 842,
+   "avg_price": 0.00132644
   }
  ],
  "daily_90d": [
-  {
-   "date": "2026-10-02",
-   "price": 0.00192864,
-   "buy_usd": 221.17,
-   "sell_usd": 198.63,
-   "trades": 12
-  },
   {
    "date": "2026-10-03",
    "price": 0.00189835,
@@ -1352,10 +1345,17 @@
   },
   {
    "date": "2026-12-30",
-   "price": 0.00130535,
-   "buy_usd": 188.99,
-   "sell_usd": 268.56,
-   "trades": 22
+   "price": 0.00130932,
+   "buy_usd": 225.12,
+   "sell_usd": 300.24,
+   "trades": 26
+  },
+  {
+   "date": "2026-12-31",
+   "price": 0.00135677,
+   "buy_usd": 119.23,
+   "sell_usd": 65.88,
+   "trades": 7
   }
  ],
  "price_history": [
@@ -3145,24 +3145,28 @@
   },
   {
    "date": "2026-12-30",
-   "price": 0.00130535
+   "price": 0.00130932
+  },
+  {
+   "date": "2026-12-31",
+   "price": 0.00135677
   }
  ],
  "buckets_all": [
   {
    "bucket": "Micro (under $10)",
-   "trades": 50190,
-   "usd": 186739.3
+   "trades": 50191,
+   "usd": 186741.4
   },
   {
    "bucket": "Small ($10\u201350)",
-   "trades": 12628,
-   "usd": 314682.15
+   "trades": 12637,
+   "usd": 314867.51
   },
   {
    "bucket": "Medium ($50\u2013250)",
-   "trades": 10248,
-   "usd": 985907.85
+   "trades": 10249,
+   "usd": 985973.32
   },
   {
    "bucket": "Large ($250\u20131k)",
@@ -3178,18 +3182,18 @@
  "buckets_30d": [
   {
    "bucket": "Micro (under $10)",
-   "trades": 101,
-   "usd": 694.99
+   "trades": 99,
+   "usd": 687.91
   },
   {
    "bucket": "Small ($10\u201350)",
-   "trades": 608,
-   "usd": 16514.07
+   "trades": 600,
+   "usd": 16142.13
   },
   {
    "bucket": "Medium ($50\u2013250)",
-   "trades": 111,
-   "usd": 10341.28
+   "trades": 108,
+   "usd": 10067.11
   },
   {
    "bucket": "Large ($250\u20131k)",
@@ -3204,11 +3208,121 @@
  ],
  "recent_trades": [
   {
+   "time": "2026-12-31T10:29:07.000Z",
+   "side": "buy",
+   "eqty": 17976.0,
+   "usd": 24.61,
+   "price": 0.0013693,
+   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
+   "tx_hash": "0xec3128aebdc96554da4f4997b6619445f90e4bfb48611dfd3ff4e899d454ba27",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T09:57:24.000Z",
+   "side": "buy",
+   "eqty": 19968.0,
+   "usd": 27.17,
+   "price": 0.00136061,
+   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
+   "tx_hash": "0x61838e002008800bdb72ac9e7b3f182e92da6771d36233e36738b9603601c1b6",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T08:41:59.000Z",
+   "side": "sell",
+   "eqty": 8310.0,
+   "usd": 11.21,
+   "price": 0.00134846,
+   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
+   "tx_hash": "0xa99fb99b316056cac0ff826df034678765423f0febed14eeddd86123ad187067",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T08:11:36.000Z",
+   "side": "sell",
+   "eqty": 21690.0,
+   "usd": 29.4,
+   "price": 0.00135524,
+   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
+   "tx_hash": "0x1ba4dcdabd532f7d32ff54192a58763b976038d91d4897e207af9a11e71b1141",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T01:11:44.000Z",
+   "side": "buy",
+   "eqty": 48186.83,
+   "usd": 65.47,
+   "price": 0.00135872,
+   "taker": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
+   "tx_hash": "0xdc6b68c766f33b18be10e44fc4de7bbf7920f86a8d4c9b6815b60e4e9d44f96e",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T00:49:01.000Z",
+   "side": "buy",
+   "eqty": 1463.41,
+   "usd": 1.97,
+   "price": 0.00134747,
+   "taker": "0xd460b4182ed80992d498290bcbc6b60e95de181b",
+   "tx_hash": "0xd0aed602c25fe4affae5e1c84fbbb2b270f6d01fd2b7fe687d584dff9407ebfa",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-31T00:37:37.000Z",
+   "side": "sell",
+   "eqty": 18840.6,
+   "usd": 25.28,
+   "price": 0.00134193,
+   "taker": "0xbbc2e8d0d555861d15e035253f98c8c89f7af87b",
+   "tx_hash": "0x4520731aaa994b835c9c44d4b9eeb798a0d96b462962960363ec8166bd96b46b",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-30T21:11:05.000Z",
+   "side": "sell",
+   "eqty": 13596.2,
+   "usd": 17.58,
+   "price": 0.00129336,
+   "taker": "0xc5064823a8759b9535be47d224e8061cc8094bef",
+   "tx_hash": "0x785dde914e85dc2f307a98d2598e0edd7038a805cbb5be31789e1f007fe137aa",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-30T17:52:44.000Z",
+   "side": "buy",
+   "eqty": 19355.71,
+   "usd": 25.19,
+   "price": 0.00130119,
+   "taker": "0xbbc2e8d0d555861d15e035253f98c8c89f7af87b",
+   "tx_hash": "0x5637713ecc0f67c0805f3f23143578384b0b7c1a6b29971cf5001155b5666ba2",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-30T17:52:36.000Z",
+   "side": "buy",
+   "eqty": 7784.85,
+   "usd": 10.08,
+   "price": 0.0012953,
+   "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
+   "tx_hash": "0x3e8ba09fd70316fb941c33794d6bf500b772d030c18be1cd4027c6ab55b2114c",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
+   "time": "2026-12-30T14:22:01.000Z",
+   "side": "sell",
+   "eqty": 10000.0,
+   "usd": 12.87,
+   "price": 0.00128672,
+   "taker": "0x4fa6948295405a13c67dd74554aa7ee6419eb3b6",
+   "tx_hash": "0x7dc718ca61896b126e78f92b8a21a4b8e28a2fa089d89797c041e8ed3972ee7d",
+   "pool": "ETH/EQTY (Dune pool)"
+  },
+  {
    "time": "2026-12-30T10:31:15.000Z",
    "side": "buy",
    "eqty": 7696.17,
-   "usd": 9.93,
-   "price": 0.00129034,
+   "usd": 9.98,
+   "price": 0.00129626,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0xdac6d396645f1c78a6ceea610e6fdf0c477928a6bb7800169ff065b233262241",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3217,8 +3331,8 @@
    "time": "2026-12-30T10:15:01.000Z",
    "side": "buy",
    "eqty": 7707.83,
-   "usd": 9.92,
-   "price": 0.00128702,
+   "usd": 9.97,
+   "price": 0.00129293,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0xc65dc036a26f6ef1171b4c5553975ae2ea034c4b64372ff9e26e94413867fd54",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3227,8 +3341,8 @@
    "time": "2026-12-30T06:49:53.000Z",
    "side": "buy",
    "eqty": 17500.0,
-   "usd": 22.43,
-   "price": 0.00128163,
+   "usd": 22.53,
+   "price": 0.00128751,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xf922c3b2531b0a84fc1dba10f11a19681af00c6bc67f2c4d36e95f5330afb6ae",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3237,8 +3351,8 @@
    "time": "2026-12-30T06:35:38.000Z",
    "side": "sell",
    "eqty": 16461.0,
-   "usd": 20.95,
-   "price": 0.00127244,
+   "usd": 21.04,
+   "price": 0.00127828,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x05bd2136525824a7f8c374fdd6fb05d157a6bb5d34deb36967900adf61b006e3",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3247,8 +3361,8 @@
    "time": "2026-12-30T06:31:14.000Z",
    "side": "sell",
    "eqty": 15528.89,
-   "usd": 19.86,
-   "price": 0.00127922,
+   "usd": 19.96,
+   "price": 0.0012851,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0x849fa4ea8792ccc9d8fdf34f3c4278ee67bb1575bb51428df747b7e81298943b",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3257,8 +3371,8 @@
    "time": "2026-12-30T06:25:28.000Z",
    "side": "sell",
    "eqty": 16563.0,
-   "usd": 21.3,
-   "price": 0.00128608,
+   "usd": 21.4,
+   "price": 0.00129199,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x836556e6dcadf14ba690bf5bdb0e023ae62f671ed84935a1d453220611601ad6",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3267,8 +3381,8 @@
    "time": "2026-12-30T06:24:40.000Z",
    "side": "sell",
    "eqty": 4239.89,
-   "usd": 5.47,
-   "price": 0.00129055,
+   "usd": 5.5,
+   "price": 0.00129648,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0x3efedd23fa216ad60356348ea397d99deef0adb1abca21c8f9b03ea154b816cb",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3277,8 +3391,8 @@
    "time": "2026-12-30T06:24:12.000Z",
    "side": "sell",
    "eqty": 17296.0,
-   "usd": 22.4,
-   "price": 0.00129521,
+   "usd": 22.5,
+   "price": 0.00130116,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x699478b9cc1bcb28bdca5128170ae7b15effdd9ab4a30dac070f2d035d76d3cb",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3287,8 +3401,8 @@
    "time": "2026-12-30T05:29:39.000Z",
    "side": "sell",
    "eqty": 15292.89,
-   "usd": 19.92,
-   "price": 0.00130231,
+   "usd": 20.01,
+   "price": 0.00130829,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0xdf46ff60bca51c557137451deba1ef63496f6023217c6537b40f114b0a6b2768",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3297,8 +3411,8 @@
    "time": "2026-12-30T03:22:16.000Z",
    "side": "sell",
    "eqty": 23379.0,
-   "usd": 30.65,
-   "price": 0.00131081,
+   "usd": 30.79,
+   "price": 0.00131682,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x6fa92aeac75ac586fa9f166be8fae481593560f8af9bd46a65986a46648dae86",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3307,8 +3421,8 @@
    "time": "2026-12-30T03:15:13.000Z",
    "side": "buy",
    "eqty": 30000.0,
-   "usd": 39.56,
-   "price": 0.00131854,
+   "usd": 39.74,
+   "price": 0.00132459,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xde19aa95f32fb06bac45402c922e42e8e85b330e92a821e5c91f13a9efa7210f",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3317,8 +3431,8 @@
    "time": "2026-12-30T03:03:03.000Z",
    "side": "sell",
    "eqty": 11314.0,
-   "usd": 14.77,
-   "price": 0.00130519,
+   "usd": 14.83,
+   "price": 0.00131118,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x8204f566c1544e792778e8c819223af83486f6566d468ea3271c6910b19ddd29",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3327,8 +3441,8 @@
    "time": "2026-12-30T02:48:06.000Z",
    "side": "sell",
    "eqty": 18686.0,
-   "usd": 24.51,
-   "price": 0.00131179,
+   "usd": 24.62,
+   "price": 0.00131782,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xcddd8489961151dcce76bcbb4f61ee5db1337338ac701f193c86fe8703442ae6",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3337,8 +3451,8 @@
    "time": "2026-12-30T01:47:48.000Z",
    "side": "sell",
    "eqty": 15565.0,
-   "usd": 20.54,
-   "price": 0.0013194,
+   "usd": 20.63,
+   "price": 0.00132545,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x0b7dcd4d4b7b8f95c4356a5dbf0e262060a8fb8e390783577f39a9971c88a743",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3347,8 +3461,8 @@
    "time": "2026-12-30T01:38:24.000Z",
    "side": "buy",
    "eqty": 18530.0,
-   "usd": 24.61,
-   "price": 0.001328,
+   "usd": 24.72,
+   "price": 0.0013341,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x845a44aafad01e5b737b0441548444bcddf56ee16f4b44761be918c127c93ac4",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3357,8 +3471,8 @@
    "time": "2026-12-30T01:37:46.000Z",
    "side": "buy",
    "eqty": 19199.23,
-   "usd": 25.33,
-   "price": 0.00131955,
+   "usd": 25.45,
+   "price": 0.0013256,
    "taker": "0xbbc2e8d0d555861d15e035253f98c8c89f7af87b",
    "tx_hash": "0xd8fea84b27a2b754cb564cbb98b0f16d0260f00e761c6444ddc43379dac8a08b",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3367,8 +3481,8 @@
    "time": "2026-12-30T01:27:41.000Z",
    "side": "sell",
    "eqty": 16351.0,
-   "usd": 21.41,
-   "price": 0.00130968,
+   "usd": 21.51,
+   "price": 0.0013157,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x5bdc41cd3fcf8dc5cbb7b6e117caf4559fd6f4b1713f6c0757ab11e7bc4467ff",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3377,8 +3491,8 @@
    "time": "2026-12-30T01:15:51.000Z",
    "side": "buy",
    "eqty": 19026.0,
-   "usd": 25.08,
-   "price": 0.00131829,
+   "usd": 25.2,
+   "price": 0.00132434,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xf21e1be5cbc8b3658955634ea3b4abeae66787e8756f893bb5125e814280b02b",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3387,8 +3501,8 @@
    "time": "2026-12-30T01:12:30.000Z",
    "side": "sell",
    "eqty": 18280.0,
-   "usd": 23.93,
-   "price": 0.0013089,
+   "usd": 24.04,
+   "price": 0.00131491,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0x026495373b347f44b1ccabae8cca54097d60000fae5c26830610306dba6cc4cd",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3397,8 +3511,8 @@
    "time": "2026-12-30T00:29:16.000Z",
    "side": "buy",
    "eqty": 7693.74,
-   "usd": 10.16,
-   "price": 0.00132045,
+   "usd": 10.21,
+   "price": 0.00132651,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0x3c2ad2585e4d2a86b65c21327c3c8708bd9270223375f04f1f66a201a29ca2bd",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3407,8 +3521,8 @@
    "time": "2026-12-30T00:27:45.000Z",
    "side": "buy",
    "eqty": 16705.0,
-   "usd": 21.97,
-   "price": 0.00131503,
+   "usd": 22.07,
+   "price": 0.00132106,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xc68ab1e9c122c34d5a48915dcfcd67ce79625ef3360aa5f8080226521aa97476",
    "pool": "ETH/EQTY (Dune pool)"
@@ -3417,8 +3531,8 @@
    "time": "2026-12-30T00:20:46.000Z",
    "side": "sell",
    "eqty": 17500.0,
-   "usd": 22.86,
-   "price": 0.001306,
+   "usd": 22.96,
+   "price": 0.001312,
    "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
    "tx_hash": "0xca3eeb9313e6a0f537467b47c581f39f29e3995e33eaa174c1adfdc13ada3963",
    "pool": "ETH/EQTY (Dune pool)"
@@ -4091,116 +4205,6 @@
    "price": 0.00124258,
    "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
    "tx_hash": "0x4d71c1e7a6f2a1bf51fc942f9cdcf205a37e78025bf79981273bc9f944c4034f",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T06:32:40.000Z",
-   "side": "sell",
-   "eqty": 17049.0,
-   "usd": 21.06,
-   "price": 0.00123528,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0xf056c8c844c89cfdc7597dab768c4b268f6fd83759e70450641fd2b5a35113df",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T06:32:40.000Z",
-   "side": "buy",
-   "eqty": 1075.94,
-   "usd": 1.33,
-   "price": 0.00124071,
-   "taker": "0xd6fffb81cdd27cb7adc7c6dbb0ab5f32741c799e",
-   "tx_hash": "0x3951bdcfb012273de43b5dcb971225100ed0e6a7054ab0a6777bdb23615ccb53",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T05:01:16.000Z",
-   "side": "sell",
-   "eqty": 13568.0,
-   "usd": 16.84,
-   "price": 0.00124151,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0xd5d337f0632975c5ab2e814aab14d3f9d296c55767ecbcbe41132745d8676c09",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:51:16.000Z",
-   "side": "sell",
-   "eqty": 16432.0,
-   "usd": 20.5,
-   "price": 0.00124766,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0x23158fffe2c57c3a42482a4bc1391e3808750dea111a2530b58188c9fedc12d3",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:46:35.000Z",
-   "side": "sell",
-   "eqty": 18299.0,
-   "usd": 22.96,
-   "price": 0.00125484,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0xdd8f3a3e729835838a76c7c2ddb41ed3761023f86865ea93bcff5b8d44b42024",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:45:07.000Z",
-   "side": "sell",
-   "eqty": 17866.0,
-   "usd": 22.55,
-   "price": 0.00126239,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0x38c4009653563db5fa6c9ef2a05e29c514f8e49109db0d53f7d2014ce547aa4d",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:25:07.000Z",
-   "side": "buy",
-   "eqty": 7777.57,
-   "usd": 9.9,
-   "price": 0.00127339,
-   "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
-   "tx_hash": "0x410aa11067bda7363962baebfad94aa2362c0588aa2e22457081bb63e5989862",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:15:04.000Z",
-   "side": "sell",
-   "eqty": 10129.21,
-   "usd": 12.81,
-   "price": 0.00126498,
-   "taker": "0x8265d9e572810860583236662155b32f7961e9df",
-   "tx_hash": "0xd99e7c51841aeb018e535d3beb92de0d0cd6ee7231bfe139b3f809b012583faf",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T02:07:06.000Z",
-   "side": "buy",
-   "eqty": 3500.0,
-   "usd": 4.46,
-   "price": 0.00127528,
-   "taker": "0x0216de0aff9ed847375a76cfcde5a83bd8ea99c2",
-   "tx_hash": "0x5b694bc37134fc9a4a436844e25a094d89813d187c12dc18d3427a3b5bec6b91",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T01:52:37.000Z",
-   "side": "buy",
-   "eqty": 7791.79,
-   "usd": 9.92,
-   "price": 0.00127288,
-   "taker": "0xb6ff6531094d36c0f5b79d85836f2805993c1653",
-   "tx_hash": "0x77a6450958761e204c409c9c7646c8b3cacead9c5b37ae09e59c16b344e38115",
-   "pool": "ETH/EQTY (Dune pool)"
-  },
-  {
-   "time": "2026-12-28T01:41:38.000Z",
-   "side": "buy",
-   "eqty": 17851.0,
-   "usd": 22.63,
-   "price": 0.00126746,
-   "taker": "0x2b253a24600ccd524a7264c2360cae49679a9495",
-   "tx_hash": "0xdd074a4201d2f815c056d115978855b00cd27371e9057bd6db6afebe0e7a7c0e",
    "pool": "ETH/EQTY (Dune pool)"
   }
  ]
