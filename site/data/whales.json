@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T12:40:15+00:00",
+ "updated_at": "2027-01-01T13:07:26+00:00",
  "kpis": {
-  "large_30d": 1,
-  "large_30d_eqty": 74510365.21,
-  "large_all": 124,
+  "large_30d": 3,
+  "large_30d_eqty": 78610365.21,
+  "large_all": 126,
   "largest_30d": {
    "time": "2026-12-10T10:36:06.000Z",
    "tx_hash": "0x1b4d3e8d388e98e347c739470759dff4db30078654244606e3ea720871d8cdd1",
@@ -18,6 +18,28 @@
   "threshold_eqty": 728069.0
  },
  "latest": [
+  {
+   "time": "2026-12-31T22:56:37.000Z",
+   "tx_hash": "0xf076b52f80d0b781d607c2cbe34fab10b22a7d73163ca4d06ff12847dfba9689",
+   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
+   "sender_label": "",
+   "recipient": "0x3965b67c4f48ddc53794f322613690535fbc00d9",
+   "recipient_label": "",
+   "eqty": 1900000.0,
+   "pct_supply": 0.652,
+   "usd": 2540.95
+  },
+  {
+   "time": "2026-12-31T22:40:18.000Z",
+   "tx_hash": "0x6132b635fd6e9646561abb4fc4d54f3cbd45e38ab59101ac1c77f54903a97550",
+   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
+   "sender_label": "",
+   "recipient": "0xd0559266e84d5a3f25386de02180e2146ec86bd2",
+   "recipient_label": "",
+   "eqty": 2200000.0,
+   "pct_supply": 0.755,
+   "usd": 2942.16
+  },
   {
    "time": "2026-12-10T10:36:06.000Z",
    "tx_hash": "0x1b4d3e8d388e98e347c739470759dff4db30078654244606e3ea720871d8cdd1",
@@ -1095,28 +1117,6 @@
    "eqty": 20992400.21,
    "pct_supply": 7.208,
    "usd": 71592.38
-  },
-  {
-   "time": "2025-12-21T00:50:53.000Z",
-   "tx_hash": "0x7f1198d294e345b4f62b969f586d0059312ff5bfab8098c8532c1f0d6e916fd4",
-   "sender": "0x74ed0d2e128c819bdd55658dd2022ad2d7159de1",
-   "sender_label": "",
-   "recipient": "0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f",
-   "recipient_label": "Distribution wallet",
-   "eqty": 818331.8,
-   "pct_supply": 0.281,
-   "usd": 2832.56
-  },
-  {
-   "time": "2025-12-21T00:41:19.000Z",
-   "tx_hash": "0xb232db96380cf2fc82aee8867fba9b24c5e8ee12a107b8038e1c3cd52f161b5f",
-   "sender": "0xabec1b4b9333df1b5fca1b4330a92de602571b54",
-   "sender_label": "",
-   "recipient": "0x74ed0d2e128c819bdd55658dd2022ad2d7159de1",
-   "recipient_label": "",
-   "eqty": 818331.8,
-   "pct_supply": 0.281,
-   "usd": 2832.56
   }
  ],
  "monthly": [
@@ -1192,8 +1192,8 @@
   },
   {
    "month": "2026-12",
-   "count": 1,
-   "eqty": 74510365.21
+   "count": 3,
+   "eqty": 78610365.21
   }
  ],
  "pivot": [
@@ -1223,6 +1223,15 @@
    "avg_eqty": 6139513.03,
    "recipients": 1,
    "last": "2026-06-02T07:20:59.000Z"
+  },
+  {
+   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
+   "label": "",
+   "count": 4,
+   "total_eqty": 8245000.0,
+   "avg_eqty": 2061250.0,
+   "recipients": 4,
+   "last": "2026-12-31T22:56:37.000Z"
   },
   {
    "sender": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
@@ -1286,15 +1295,6 @@
    "avg_eqty": 2470130.5,
    "recipients": 1,
    "last": "2025-11-26T01:00:49.000Z"
-  },
-  {
-   "sender": "0x03f6bda9bf191a2e841ae3a80dd2bbeb5de62fbf",
-   "label": "",
-   "count": 2,
-   "total_eqty": 4145000.0,
-   "avg_eqty": 2072500.0,
-   "recipients": 2,
-   "last": "2026-10-31T22:29:29.000Z"
   },
   {
    "sender": "0xabc1071756710162547cb82c714b6fc01d465010",
@@ -1438,7 +1438,7 @@
   "usd_min": 10000
  },
  "coverage": {
-  "candidates": 843,
+  "candidates": 846,
   "limit": 5000,
   "truncated": false
  }
