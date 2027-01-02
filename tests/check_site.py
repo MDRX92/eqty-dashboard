@@ -138,6 +138,20 @@ for page, required in pages:
     if r.returncode:
         problems.append(r.stderr.strip()[:1500])
 
+# Search and link previews: tags present, the preview image and every sitemap page exist
+BASE = "https://mdrx92.github.io/eqty-dashboard/"
+for page in (SITE / "index.html", SITE / "mini" / "index.html"):
+    html = page.read_text() if page.exists() else ""
+    for tag in ('name="description"', 'rel="canonical"', 'property="og:title"', 'property="og:image"'):
+        check(tag in html, f"{page.relative_to(ROOT)}: {tag} missing")
+    for img in re.findall(r'property="og:image" content="([^"]+)"', html):
+        check(img.startswith(BASE) and (SITE / img[len(BASE):]).is_file(), f"preview image not found: {img}")
+sitemap = SITE / "sitemap.xml"
+locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.read_text()) if sitemap.exists() else []
+check(bool(locs), "sitemap.xml missing or empty")
+for loc in locs:
+    check(loc.startswith(BASE) and (SITE / loc[len(BASE):] / "index.html").is_file(), f"sitemap page not found: {loc}")
+
 if problems:
     print("SITE CHECK FAILED – not publishing:\n- " + "\n- ".join(problems))
     sys.exit(1)
