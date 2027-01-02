@@ -167,12 +167,12 @@
     <summary>About this dashboard</summary>
     <p>A free, open-source view of EQTY's on-chain activity on Base, built for the EQTY DAO community. Data is pulled directly from the Base blockchain via the Coinbase CDP SQL API and refreshed once a day (around 05:20 UTC).</p>
     <ul>
-      <li><b>Holders</b> – how many wallets hold EQTY, how that changed over time, which wallets started or stopped holding, and how active they are.</li>
+      <li><a href="#eqty-holders"><b>Holders</b></a> – how many wallets hold EQTY, how that changed over time, which wallets started or stopped holding, and how active they are.</li>
       <li><b>Activity</b> – daily and monthly transfer counts and the amount of EQTY moved.</li>
       <li><b>Distribution</b> – holders by balance size and how concentrated the supply is across the 50 largest wallets.</li>
       <li><b>Market</b> – price (USD/EUR), buy/sell volume on Uniswap and Gate.io, trade sizes, the latest trades and a trader leaderboard.</li>
       <li><b>Price performance</b> – price change since the previous close, over 7 and 30 days (on-chain closing prices), and exact Uniswap quotes for one trade of $100–$5,000.</li>
-      <li><b>Whale tracker</b> – large wallet-to-wallet transfers and the most active large senders.</li>
+      <li><a href="#eqty-whales"><b>Whale tracker</b></a> – large wallet-to-wallet transfers and the most active large senders.</li>
       <li><b>DAO liquidity</b> – the EQTY DAO's own liquidity in the main Uniswap pool: its value, the fees it earned and how it compares with simply holding the tokens.</li>
     </ul>
     <p><b>Wallet labels.</b> Some wallets carry a label so you can see who is who. Labels without a mark are verified (detected from the contract itself, or a well-known address). Labels marked <b>≈</b> are an estimate based on on-chain behaviour – useful context, but not yet confirmed. Community input is very welcome: suggest or correct a label via GitHub.</p>
@@ -312,7 +312,7 @@
     <p class="note">The trade walks through the orders of the snapshot, from the best price outwards, and stops at 50% from the mid price; orders further away (some sit at almost zero) are ignored. <b>Price after</b> = the price of the last order the trade reaches. Uniswap and Gate.io are shown separately; how a trade split across both venues would turn out is not calculated.</p>
   </section>
 
-  <h3>Holders</h3>
+  <h3 id="eqty-holders">EQTY holders on Base</h3>
   <p class="sectext">Growth and retention of holder wallets since launch (30 Aug 2025). Each holder is a wallet, not a person. A steady upward line suggests growing adoption; spikes in exits can signal sell-offs or wallet consolidation.</p>
   <section class="card">
     <h2>Holders over time</h2>
@@ -376,7 +376,7 @@
   </section>
 
   <section class="card">
-    <h2>Top 50 holders</h2>
+    <h2>Top 50 EQTY holders</h2>
     <p class="note">Who holds the top-50 share, by type of wallet. Exchange wallets hold tokens on behalf of many customers. The Uniswap v4 PoolManager holds the tokens of every v4 pool (mostly the DAO's own liquidity, see <a href="#lp">DAO liquidity</a>) and does not own them. <b>Private / unidentified</b> means an address we have not identified &ndash; not a verified individual; it includes wallets with an estimated (≈) label, such as automated traders. The categories follow the wallet labels, so a new label updates these figures automatically. Scroll the table to see all 50.</p>
     <div id="top50-mix"></div>
 <p class="label-key">Wallet labels: <span class="tag">Verified</span> confirmed on-chain or by the community · <span class="tag est">≈ Estimated</span> our best guess from on-chain behaviour, not yet confirmed. Hover a label for details or open the <a class="guide-link" href="#label-guide" onclick="openGuide()">label guide</a> – and if you know who is behind a wallet, you are welcome to <a href="https://github.com/mdrx92/eqty-dashboard/blob/main/labels.csv">suggest a label</a>.</p>
@@ -391,7 +391,7 @@
     </div>
   </section>
 
-  <h3>Whale tracker</h3>
+  <h3 id="eqty-whales">EQTY whale tracker: large transfers</h3>
   <p class="sectext">Large wallet-to-wallet transfers (swaps, liquidity moves, mints and burns excluded). A transfer counts as large when it is at least 0.25% of the current total supply or worth $10k+ at that day's price. Supply has been stable since the last mint in Oct 2025, so earlier percentages are slightly understated. Large inflows to exchanges can precede selling; transfers between known wallets are often internal moves.</p>
   <div class="kpis">
     <div class="card kpi"><div class="label">Large transfers (30 days)</div><div class="value" id="w-30">–</div><div class="delta" id="w-30e"></div></div>
@@ -407,7 +407,7 @@
   </section>
 
   <section class="card">
-    <h2>Latest large transfers</h2>
+    <h2>Latest large EQTY transfers</h2>
     <p class="note">Most recent 100. Click a time to open the transaction on Basescan.</p>
     <p class="label-key">Wallet labels: <span class="tag">Verified</span> confirmed on-chain or by the community · <span class="tag est">≈ Estimated</span> our best guess from on-chain behaviour, not yet confirmed. Hover a label for details or open the <a class="guide-link" href="#label-guide" onclick="openGuide()">label guide</a> – and if you know who is behind a wallet, you are welcome to <a href="https://github.com/mdrx92/eqty-dashboard/blob/main/labels.csv">suggest a label</a>.</p>
     <div class="tablebox">
