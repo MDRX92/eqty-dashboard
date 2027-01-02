@@ -45,8 +45,8 @@
   .kpi .delta { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
   .pos { color: var(--up); } .neg { color: var(--down); }
   section.card { margin-bottom: 16px; }
-  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
-  .grid2 section.card { margin-bottom: 0; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px; }
+  .grid2 section.card { margin-bottom: 0; min-width: 0; }
   table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
   th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
   th { color: var(--muted); font-weight: 500; font-size: 13px; }
@@ -148,6 +148,11 @@
   .life-grid { display: grid; grid-template-columns: minmax(260px, 1fr) 2fr; gap: 24px; align-items: start; }
   .life-grid .donut-wrap { margin-bottom: 0; }
   @media (max-width: 760px) { .life-grid { grid-template-columns: 1fr; } }
+  .srcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px 16px; }
+  .srcs h4 { margin: 0 0 6px; font-size: 14px; }
+  .srcs ul { list-style: none; margin: 0; padding: 0; }
+  .srcs li { padding: 5px 0; }
+  .srcs li span { display: block; color: var(--muted); font-size: 13px; }
   footer { color: var(--muted); font-size: 13px; margin-top: 32px; }
   @media (max-width: 520px) { .grid2 { grid-template-columns: 1fr; } }
 </style>
@@ -156,7 +161,7 @@
 <main>
   <h1>EQTY on Base</h1>
   <div id="stale" class="card" style="display:none;border-color:var(--down);color:var(--down);margin-bottom:16px"></div>
-  <p class="sub">Community dashboard for the EQTY DAO · data: Base blockchain (Coinbase CDP, Uniswap) · Gate.io API · <a href="#methodology">methodology</a> · <span id="updated">loading…</span> · <a href="mini/">At a glance (mobile)</a></p>
+  <p class="sub">Community dashboard for the EQTY DAO · data: Base blockchain (Coinbase CDP, Uniswap) · Gate.io API · <a href="#methodology">methodology</a> · <a href="#sources">official sources</a> · <span id="updated">loading…</span> · <a href="mini/">At a glance (mobile)</a></p>
 
   <details class="card about">
     <summary>About this dashboard</summary>
@@ -455,6 +460,39 @@
       <li id="lp-cav-src" style="margin:4px 0"></li>
     </ul>
   </details>
+
+  <h3 id="sources">Official sources</h3>
+  <p class="sectext">Where to find EQTY and Ownables themselves. This dashboard is a community project and is not run by the DAO. Links checked on 2 January 2027.</p>
+  <section class="card">
+    <div class="srcs">
+      <div><h4>EQTY DAO</h4><ul>
+        <li><a href="https://eqty.me/">eqty.me</a><span>official website</span></li>
+        <li><a href="https://eqty.me/treasury/">Treasury</a><span>what the DAO holds</span></li>
+        <li><a href="https://snapshot.box/#/s:eqty-dao.eth">Snapshot</a><span>proposals and votes</span></li>
+        <li><a href="https://eqty.me/EQTY%20Litepaper.pdf">Litepaper</a><span>the idea behind EQTY (PDF)</span></li>
+      </ul></div>
+      <div><h4>Ownables</h4><ul>
+        <li><a href="https://ownables.me/">ownables.me</a><span>official website</span></li>
+        <li><a href="https://docs.ownables.me/">Documentation</a><span>tutorials and SDK guide</span></li>
+        <li><a href="https://demo.ownables.me/">Demo wallet</a><span>try Ownables (testnet)</span></li>
+        <li><a href="https://faucet.eqty.me/">Faucet</a><span>free test ETH and test EQTY, no real value</span></li>
+      </ul></div>
+      <div><h4>Community</h4><ul>
+        <li><a href="https://x.com/EQTYDAO">X: @EQTYDAO</a><span>EQTY DAO</span></li>
+        <li><a href="https://x.com/MyOwnables">X: @MyOwnables</a><span>Ownables</span></li>
+        <li><a href="https://t.me/EQTY_DAO">Telegram</a><span>EQTY DAO community chat</span></li>
+        <li><a href="https://t.me/eqtydaodevelopers">Telegram for developers</a><span>working group</span></li>
+        <li><a href="https://discord.gg/JGHzqr334F">Discord</a><span>Ownables server</span></li>
+      </ul></div>
+      <div><h4>Code and token</h4><ul>
+        <li><a href="https://github.com/eqty-dao">GitHub</a><span>all source code</span></li>
+        <li><a href="https://github.com/eqty-dao/eqty-contracts">Smart contracts</a><span>code and deployed addresses</span></li>
+        <li><a href="https://basescan.org/token/0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29">Token contract</a><span>EQTY on BaseScan</span></li>
+        <li><a href="https://hacken.io/audits/eqty/">Security audit</a><span>EQTY token, by Hacken</span></li>
+      </ul></div>
+    </div>
+    <p class="note" style="margin:14px 0 0">Always compare the token address before you trade: <code style="overflow-wrap:anywhere">0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29</code>. Never share your seed phrase or private key with anyone, also not in these channels.</p>
+  </section>
 
   <details class="card about" id="methodology" style="margin-top:16px">
     <summary>Methodology – sources, definitions and limitations</summary>
